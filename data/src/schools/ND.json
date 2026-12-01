@@ -1,0 +1,69 @@
+{
+  "state": "ND",
+  "edits": [
+    { "id": 200280, "aliases": ["UND", "North Dakota", "University of ND", "UND Aerospace", "Odegard School of Aerospace Sciences", "UND School of Medicine & Health Sciences"] },
+    { "id": 200253, "aliases": ["MSU", "MiSU", "Minot State"] },
+    { "id": 200466, "aliases": ["SBC", "Standing Rock College", "Standing Rock Community College"] },
+    { "id": 200013, "aliases": ["Rasmussen", "Rasmussen University", "Rasmussen College", "Rasmussen Fargo", "Aakers College"] },
+    { "id": 200332, "name": "North Dakota State University", "aliases": ["NDSU", "North Dakota State", "Sanford College of Nursing", "Medcenter One College of Nursing"] },
+    { "id": 200217, "aliases": ["UMary", "U-Mary", "Mary College"] },
+    { "id": 200022, "aliases": ["BSC", "Bismarck State", "Bismarck Junior College"] },
+    { "id": 200305, "aliases": ["NDSCS", "State College of Science", "NDSCS Fargo", "North Dakota State School of Science"] },
+    { "id": 200156, "aliases": ["UJ", "Jamestown College"] },
+    { "id": 200226, "aliases": ["MaSU", "Mayville State"] },
+    { "id": 200341, "aliases": ["WSC", "Williston State", "UND-Williston"] },
+    { "id": 200314, "aliases": ["DCB", "MSU-Bottineau", "Minot State University-Bottineau", "North Dakota School of Forestry"] },
+    { "id": 200554, "aliases": ["UTTC"] },
+    { "id": 200208, "aliases": ["CCCC", "Little Hoop Community College"] },
+    { "id": 200484, "aliases": ["TBC", "Trinity Bible College"] },
+    { "id": 200086, "aliases": ["NHSC", "Fort Berthold Community College"] }
+  ],
+  "add": [],
+  "programEdits": [
+    {
+      "id": 200280,
+      "add": [["Commercial Aviation", "B"], ["Space Studies", "M"], ["Space Studies", "D"], ["Aerospace Sciences", "D"], ["Business Analytics", "B"], ["Cybersecurity Engineering", "B"], ["Helicopter Operations", "B"], ["Music Therapy", "B"], ["Real Estate", "B"], ["Banking and Financial Economics", "B"], ["Engineering", "B"]],
+      "rename": [
+        ["05.0202", "American Indian Studies"],
+        ["49.0104", "Aviation Management"],
+        ["49.0105", "Air Traffic Management"],
+        ["49.0109", "Unmanned Aircraft Systems Operations"]
+      ]
+    },
+    {
+      "id": 200332,
+      "add": [["Precision Agriculture", "B"], ["Data Science", "B"], ["Data Science", "M"], ["Artificial Intelligence", "B"], ["Information Technology", "B"], ["Materials Science and Engineering", "B"], ["Robotics and Automation", "B"], ["Business Analytics", "B"], ["Business Analytics", "M"], ["Management", "B"], ["Project Management", "M"], ["Accounting", "M"]],
+      "remove": [["52.1201", "B"]],
+      "rename": [
+        ["15.1001", "Construction Management"],
+        ["30.9999", "University Studies"],
+        ["01.0201", "Agricultural Systems Management"],
+        ["01.8301", "Veterinary Technology"],
+        ["51.0911", "Radiologic Sciences"]
+      ]
+    },
+    {
+      "id": 200217,
+      "add": [["Computer Information Systems", "B"], ["Construction Engineering", "B"], ["Environmental Engineering", "B"], ["Financial Services and Banking", "B"], ["Occupational Performance", "B"], ["Project Management", "B"], ["Sacred Music", "B"], ["Special Education", "B"]],
+      "remove": [["45.0601", "B"], ["16.0905", "B"]],
+      "rename": [["38.0203", "Catholic Studies"]]
+    },
+    {
+      "id": 200305,
+      "add": [["Aviation Maintenance Technology", "A"], ["Surgical Technology", "A"], ["Cybersecurity", "A"], ["Software Engineering", "A"], ["Computer Science", "A"], ["Unmanned Aircraft Systems", "A"], ["Mechatronics Engineering Technology", "A"], ["Precision Agriculture", "A"]],
+      "remove": [["47.0606", "A"]]
+    },
+    {
+      "id": 200253,
+      "rename": [["11.0101", "Computer Science"]]
+    },
+    {
+      "id": 200022,
+      "add": [["Power Plant Technology", "A"], ["Process Plant Technology", "A"]],
+      "rename": [
+        ["52.0205", "Energy Management"],
+        ["11.1003", "Cybersecurity and Information Technology"]
+      ]
+    }
+  ]
+}

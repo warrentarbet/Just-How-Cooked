@@ -1,0 +1,129 @@
+{
+  "base": 74,
+  "stats": [
+    {
+      "value": "{n:58-76}%",
+      "label": "Est. share of recruiting coordination automated",
+      "detail": "Scheduling interviews, chasing interviewers and updating candidate status now run inside the ATS. It does all three and never needed onboarding."
+    },
+    {
+      "value": "−{n:32-48}%",
+      "label": "Modeled recruiting coordinator postings vs 2022",
+      "detail": "Coordinator postings fell while interviews per {role} hire rose. The ATS now books every round and never tires of rescheduling."
+    },
+    {
+      "value": "{n:260-690}",
+      "label": "Est. applicants per entry-level recruiting job",
+      "detail": "Applicants to recruiting jobs understand resume screening better than anyone. The screener extends them no professional courtesy."
+    },
+    {
+      "value": "{n:76-92}%",
+      "label": "Est. HR teams using AI to write job descriptions",
+      "detail": "Generated postings now draw generated resumes, and software scores the match. No {role} reads either side, which the dashboard reports as efficiency."
+    },
+    {
+      "value": "−{n:8-17}%",
+      "label": "Modeled real recruiter base pay vs 2021",
+      "detail": "{role} offers are set by a pay data tool that sees every band in the market. It recommends the bottom of the band, for consistency."
+    },
+    {
+      "value": "{n:3-6}×",
+      "label": "Modeled cost, in-house recruiter vs RPO plus AI",
+      "detail": "Outsourced recruiting quotes a fixed fee per hire and screens with software. Its recruiters sit on someone else's headcount, the only kind finance likes."
+    },
+    {
+      "value": "{n:29-46}%",
+      "label": "Est. junior HR postings asking for a certification",
+      "detail": "Generalist certifications used to be mid-career credentials. Entry-level {role} postings now list one as preferred, a word screening software reads as required."
+    },
+    {
+      "value": "{n:14-29} mo",
+      "label": "Projected time to automate tier-one HR questions",
+      "detail": "PTO balances, open enrollment questions and handbook lookups go first. The {role} handbook can now answer for itself."
+    },
+    {
+      "value": "{n:2-4} yrs",
+      "label": "Est. experience asked of entry-level HR hires",
+      "detail": "Entry-level {role} postings ask for years of employee relations experience. Yours is a group project and a peer review form."
+    },
+    {
+      "value": "{n:3-6}:1",
+      "label": "Est. HR assistants one generalist now covers",
+      "detail": "The generalist takes the conversations that need a person, and software takes the rest. The rest was an entry-level {role} salary."
+    },
+    {
+      "value": "{n:2-4}.{n:1-9}×",
+      "label": "Est. requisitions per recruiter vs 2022",
+      "detail": "Each recruiter now carries more open roles because sourcing and screening run themselves. Nobody opened a requisition for another recruiter."
+    },
+    {
+      "value": "{n:13-25} mo",
+      "label": "Est. half-life of boolean sourcing skills",
+      "detail": "Recruiters spent careers perfecting search strings with AND, OR and a bracket in the right place. The search now takes a sentence, and anyone can write a sentence."
+    },
+    {
+      "value": "{n:1-3}.{n:1-9}%",
+      "label": "Est. callback rate, HR applicants with no referral",
+      "detail": "Applicants for {role} openings know a referral skips the queue. That knowledge is not, itself, a referral."
+    },
+    {
+      "value": "{n:23-39}%",
+      "label": "Est. recruiting work moved to contract recruiters",
+      "detail": "Contract recruiters are brought in for hiring surges and let go when they end. {role} work now arrives as surges, and so does the paycheck."
+    },
+    {
+      "value": "{n:86-98}%",
+      "label": "Est. {role} resumes first read by the ATS",
+      "detail": "{role} applicants are screened by the tool they would be hired to configure. Its settings prefer candidates who already know its settings."
+    },
+    {
+      "value": "{n:24-42}%",
+      "label": "Est. recruiter postings retitled talent intelligence",
+      "detail": "Talent intelligence means relaying what the sourcing software found to the hiring manager. The hiring manager has the same dashboard."
+    },
+    {
+      "value": "{n:19-35}%",
+      "label": "Est. junior HR applicants with senior titles",
+      "detail": "Recruiters cut in the last hiring slowdown now apply for coordinator roles. They have run the exact interview you are about to sit, from the other chair."
+    },
+    {
+      "value": "{n:18-33}%",
+      "label": "Est. HR openings closed by HR without a hire",
+      "detail": "The headcount plan that cancelled the {role} opening was drafted in HR. HR applies its plans consistently, including to HR."
+    },
+    {
+      "value": "{n:5-9} mo",
+      "label": "Modeled search length, first HR job",
+      "detail": "HR grads spend those months being rejected by the systems they studied. It is the most hands-on part of the curriculum."
+    },
+    {
+      "value": "{n:61-79}%",
+      "label": "Est. layoff memos first drafted by a model",
+      "detail": "HR used to write the separation letters, the talking points and the FAQ. The model writes them now, including the version addressed to HR."
+    }
+  ],
+  "locked": [
+    "HR roles near {role} still hiring juniors",
+    "How the ATS ranks you, field by field",
+    "The HR tasks software still escalates to a person",
+    "When recruiting coordinator jobs end, by quarter",
+    "{role} pay after the next headcount plan",
+    "In-house or agency recruiting: which hires juniors",
+    "Keywords your resume needs for {company}",
+    "Employee relations roles still open to new grads",
+    "Where {degree} grads aiming at HR landed",
+    "Your odds of passing the screen at {company}",
+    "Which HR certifications recruiters still weigh"
+  ],
+  "processing": [
+    "Parsing your resume the way the ATS will",
+    "Rescheduling {n:40-120} phone screens: no apologies sent",
+    "Answering {n:300-900} PTO questions from the handbook",
+    "Running a boolean string the model no longer needs",
+    "Headcount plan for {role}: on hold",
+    "Onboarding a new hire with nobody from HR present",
+    "Drafting {n:200-600} offer letters in one pass",
+    "Generating a job description and the replies to it",
+    "Checking employee relations for an entry-level seat"
+  ]
+}

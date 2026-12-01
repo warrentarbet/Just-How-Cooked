@@ -1,0 +1,127 @@
+{
+  "base": 68,
+  "stats": [
+    {
+      "value": "{n:54-71}%",
+      "label": "Est. junior {role} deliverables a model drafts",
+      "detail": "Specs, user stories and release notes now start as model drafts. A senior edits in an hour what a junior {role} wrote in a week."
+    },
+    {
+      "value": "−{n:32-49}%",
+      "label": "Modeled seats in rotational product programs vs 2022",
+      "detail": "The rotational program was how product people without a network got in. The network requirement is back."
+    },
+    {
+      "value": "{n:450-1200}",
+      "label": "Est. applicants per {role} opening, week one",
+      "detail": "Most of them redesigned the same meditation app for a case study. The hiring panel knows the persona by name."
+    },
+    {
+      "value": "{n:71-88}%",
+      "label": "Est. {role} teams prototyping from prompts",
+      "detail": "A clickable prototype now exists before the kickoff ends. The week it used to take now goes to arguing about the button label."
+    },
+    {
+      "value": "−{n:8-16}%",
+      "label": "Modeled real junior {role} comp vs 2021",
+      "detail": "Junior {role} pay was set when someone had to turn a meeting into a spec. Meetings now come with a spec attached."
+    },
+    {
+      "value": "{n:3-6}",
+      "label": "Est. case studies per junior {role} portfolio",
+      "detail": "Each one wants research, three iterations and a measurable outcome. Reviewers give it about ninety seconds, most of them on the cover image."
+    },
+    {
+      "value": "{n:31-47}%",
+      "label": "Est. {role} hires holding an MBA or master's",
+      "detail": "The graduate degree was optional for product work in 2019. A degree in {degree} now gets you as far as the tiebreaker."
+    },
+    {
+      "value": "{n:22-38} mo",
+      "label": "Projected time to automate {role} first drafts",
+      "detail": "Roughly two roadmap cycles. The model expects junior {role} hiring to move to a later quarter, then off the roadmap."
+    },
+    {
+      "value": "{n:2-4} yrs",
+      "label": "Est. tenure asked of junior {role} applicants",
+      "detail": "The posting wants someone who has owned a roadmap and shipped to customers. Your roadmap was a class project, with a grade instead of customers."
+    },
+    {
+      "value": "{n:3-5}:1",
+      "label": "Est. squads covered by one senior {role}",
+      "detail": "One senior {role} and a model now cover several squads. The squads were merged on a slide first, then in the org chart."
+    },
+    {
+      "value": "{n:2-4}.{n:1-9}×",
+      "label": "Est. specs and screens per {role} vs 2022",
+      "detail": "Output per {role} went up and the roadmap stayed the same length. The difference shipped as features, not hires."
+    },
+    {
+      "value": "{n:12-24} mo",
+      "label": "Est. half-life of a junior {role} toolkit",
+      "detail": "School spent a term on auto layout and component variants. Both now come preinstalled."
+    },
+    {
+      "value": "{n:1-3}.{n:1-9}%",
+      "label": "Est. portfolio callback rate, cold applications",
+      "detail": "Everyone else gets an automated thank-you praising their attention to detail. The same email went to every {role} applicant."
+    },
+    {
+      "value": "{n:23-39}%",
+      "label": "Est. {role} work moved to freelance projects",
+      "detail": "Freelance {role} work is scoped as one redesign and offboarded in a sprint. Nobody invites the freelancer to the launch."
+    },
+    {
+      "value": "{n:81-95}%",
+      "label": "Est. {role} applications screened by software",
+      "detail": "The screen parses the portfolio as a link and the case study as keywords. Nobody reviewed the kerning."
+    },
+    {
+      "value": "{n:19-36}%",
+      "label": "Est. {role} postings merged with engineering",
+      "detail": "The merged posting wants a spec, a design and working code from one hire. The salary was benchmarked against the spec."
+    },
+    {
+      "value": "{n:54-73}%",
+      "label": "Est. {role} postings asking for AI prototyping",
+      "detail": "The {role} posting wants you to prototype with the tool that made the posting rare. Expertise in your replacement is a preferred qualification."
+    },
+    {
+      "value": "{n:14-29}%",
+      "label": "Est. product teams testing on synthetic users",
+      "detail": "Synthetic participants never no-show and never claim the gift card. They also agree with the hypothesis, a feature nobody has filed as a bug."
+    },
+    {
+      "value": "{n:6-11} mo",
+      "label": "Modeled search length, first {role} job",
+      "detail": "Long enough to redesign your portfolio site twice. The second redesign tested better with nobody."
+    },
+    {
+      "value": "{n:24-41}%",
+      "label": "Est. {role} applicants switching careers",
+      "detail": "Product is where displaced office workers pivot, because the title requires no license. Nobody checks a license that does not exist."
+    }
+  ],
+  "locked": [
+    "The case studies hiring panels still read to the end",
+    "Rotational programs still taking a full class, ranked",
+    "Junior product seats at {company}, by team",
+    "Junior {role} comp through {n:2028-2030}, by level",
+    "The portfolio format that survives the parser",
+    "{role} tasks still done by hand, ranked",
+    "Your odds with an MBA, priced against the tuition",
+    "{school} grads in product roles, by title",
+    "The case question that sinks most product loops",
+    "Adjacent titles where design skills still pay",
+    "The quarter prototyping tools absorb junior design"
+  ],
+  "processing": [
+    "Generating {n:40-90} wireframes from one sentence",
+    "Synthesizing {n:12-40} user interviews: no sticky notes used",
+    "Prioritizing the backlog: junior hiring is below the line",
+    "Running {n:300-900} synthetic users through your case study",
+    "Checking the design system for components that need you",
+    "Benchmarking your product sense against a model",
+    "Writing release notes for a team of one"
+  ]
+}

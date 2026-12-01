@@ -1,0 +1,491 @@
+{
+ "about": "Names people use for places that no federal list carries. Each maps to a state, a CBSA (July 2023 codes), or both. An alias marked first outranks a state name or code of the same spelling (LA reads Los Angeles; Louisiana is reached by its name or after a comma).",
+ "aliases": {
+  "nyc": {
+   "display": "New York City, NY",
+   "state": "NY",
+   "cbsa": "35620"
+  },
+  "new york city": {
+   "display": "New York City, NY",
+   "state": "NY",
+   "cbsa": "35620"
+  },
+  "manhattan": {
+   "display": "Manhattan, New York, NY",
+   "state": "NY",
+   "cbsa": "35620"
+  },
+  "brooklyn": {
+   "display": "Brooklyn, New York, NY",
+   "state": "NY",
+   "cbsa": "35620"
+  },
+  "queens": {
+   "display": "Queens, New York, NY",
+   "state": "NY",
+   "cbsa": "35620"
+  },
+  "the bronx": {
+   "display": "The Bronx, New York, NY",
+   "state": "NY",
+   "cbsa": "35620"
+  },
+  "bronx": {
+   "display": "The Bronx, New York, NY",
+   "state": "NY",
+   "cbsa": "35620"
+  },
+  "staten island": {
+   "display": "Staten Island, New York, NY",
+   "state": "NY",
+   "cbsa": "35620"
+  },
+  "tri state area": {
+   "display": "New York metro area",
+   "state": "NY",
+   "cbsa": "35620"
+  },
+  "long island": {
+   "display": "Long Island, NY",
+   "state": "NY",
+   "cbsa": "35620"
+  },
+  "north jersey": {
+   "display": "Northern New Jersey",
+   "state": "NJ",
+   "cbsa": "35620"
+  },
+  "sf": {
+   "display": "San Francisco, CA",
+   "state": "CA",
+   "cbsa": "41860"
+  },
+  "san fran": {
+   "display": "San Francisco, CA",
+   "state": "CA",
+   "cbsa": "41860"
+  },
+  "bay area": {
+   "display": "San Francisco Bay Area, CA",
+   "state": "CA",
+   "cbsa": "41860"
+  },
+  "sf bay area": {
+   "display": "San Francisco Bay Area, CA",
+   "state": "CA",
+   "cbsa": "41860"
+  },
+  "san francisco bay area": {
+   "display": "San Francisco Bay Area, CA",
+   "state": "CA",
+   "cbsa": "41860"
+  },
+  "east bay": {
+   "display": "East Bay, CA",
+   "state": "CA",
+   "cbsa": "41860"
+  },
+  "silicon valley": {
+   "display": "Silicon Valley, CA",
+   "state": "CA",
+   "cbsa": "41940"
+  },
+  "south bay": {
+   "display": "South Bay, CA",
+   "state": "CA",
+   "cbsa": "41940"
+  },
+  "la": {
+   "display": "Los Angeles, CA",
+   "state": "CA",
+   "cbsa": "31080",
+   "first": true
+  },
+  "l a": {
+   "display": "Los Angeles, CA",
+   "state": "CA",
+   "cbsa": "31080"
+  },
+  "socal": {
+   "display": "Southern California",
+   "state": "CA",
+   "cbsa": "31080"
+  },
+  "southern california": {
+   "display": "Southern California",
+   "state": "CA",
+   "cbsa": "31080"
+  },
+  "norcal": {
+   "display": "Northern California",
+   "state": "CA",
+   "cbsa": "41860"
+  },
+  "northern california": {
+   "display": "Northern California",
+   "state": "CA",
+   "cbsa": "41860"
+  },
+  "orange county": {
+   "display": "Orange County, CA",
+   "state": "CA",
+   "cbsa": "31080"
+  },
+  "oc": {
+   "display": "Orange County, CA",
+   "state": "CA",
+   "cbsa": "31080"
+  },
+  "inland empire": {
+   "display": "Inland Empire, CA",
+   "state": "CA",
+   "cbsa": "40140"
+  },
+  "dc": {
+   "display": "Washington, DC",
+   "state": "DC",
+   "cbsa": "47900"
+  },
+  "d c": {
+   "display": "Washington, DC",
+   "state": "DC",
+   "cbsa": "47900"
+  },
+  "washington dc": {
+   "display": "Washington, DC",
+   "state": "DC",
+   "cbsa": "47900"
+  },
+  "washington d c": {
+   "display": "Washington, DC",
+   "state": "DC",
+   "cbsa": "47900"
+  },
+  "dmv": {
+   "display": "Washington, DC metro area",
+   "state": "DC",
+   "cbsa": "47900"
+  },
+  "nova": {
+   "display": "Northern Virginia",
+   "state": "VA",
+   "cbsa": "47900"
+  },
+  "northern virginia": {
+   "display": "Northern Virginia",
+   "state": "VA",
+   "cbsa": "47900"
+  },
+  "philly": {
+   "display": "Philadelphia, PA",
+   "state": "PA",
+   "cbsa": "37980"
+  },
+  "chicagoland": {
+   "display": "Chicago metro area, IL",
+   "state": "IL",
+   "cbsa": "16980"
+  },
+  "chi": {
+   "display": "Chicago, IL",
+   "state": "IL",
+   "cbsa": "16980"
+  },
+  "dfw": {
+   "display": "Dallas-Fort Worth, TX",
+   "state": "TX",
+   "cbsa": "19100"
+  },
+  "dallas fort worth": {
+   "display": "Dallas-Fort Worth, TX",
+   "state": "TX",
+   "cbsa": "19100"
+  },
+  "atx": {
+   "display": "Austin, TX",
+   "state": "TX",
+   "cbsa": "12420"
+  },
+  "htx": {
+   "display": "Houston, TX",
+   "state": "TX",
+   "cbsa": "26420"
+  },
+  "atl": {
+   "display": "Atlanta, GA",
+   "state": "GA",
+   "cbsa": "12060"
+  },
+  "vegas": {
+   "display": "Las Vegas, NV",
+   "state": "NV",
+   "cbsa": "29820"
+  },
+  "nola": {
+   "display": "New Orleans, LA",
+   "state": "LA",
+   "cbsa": "35380"
+  },
+  "twin cities": {
+   "display": "Minneapolis-St. Paul, MN",
+   "state": "MN",
+   "cbsa": "33460"
+  },
+  "msp": {
+   "display": "Minneapolis-St. Paul, MN",
+   "state": "MN",
+   "cbsa": "33460"
+  },
+  "research triangle": {
+   "display": "Research Triangle, NC",
+   "state": "NC",
+   "cbsa": "39580"
+  },
+  "the triangle": {
+   "display": "Research Triangle, NC",
+   "state": "NC",
+   "cbsa": "39580"
+  },
+  "rtp": {
+   "display": "Research Triangle Park, NC",
+   "state": "NC",
+   "cbsa": "20500"
+  },
+  "south florida": {
+   "display": "South Florida",
+   "state": "FL",
+   "cbsa": "33100"
+  },
+  "sofla": {
+   "display": "South Florida",
+   "state": "FL",
+   "cbsa": "33100"
+  },
+  "tampa bay": {
+   "display": "Tampa Bay, FL",
+   "state": "FL",
+   "cbsa": "45300"
+  },
+  "pdx": {
+   "display": "Portland, OR",
+   "state": "OR",
+   "cbsa": "38900"
+  },
+  "sea": {
+   "display": "Seattle, WA",
+   "state": "WA",
+   "cbsa": "42660"
+  },
+  "puget sound": {
+   "display": "Seattle metro area, WA",
+   "state": "WA",
+   "cbsa": "42660"
+  },
+  "slc": {
+   "display": "Salt Lake City, UT",
+   "state": "UT",
+   "cbsa": "41620"
+  },
+  "silicon slopes": {
+   "display": "Silicon Slopes, UT",
+   "state": "UT",
+   "cbsa": "39340"
+  },
+  "kc": {
+   "display": "Kansas City, MO",
+   "state": "MO",
+   "cbsa": "28140"
+  },
+  "stl": {
+   "display": "St. Louis, MO",
+   "state": "MO",
+   "cbsa": "41180"
+  },
+  "saint louis": {
+   "display": "St. Louis, MO",
+   "state": "MO",
+   "cbsa": "41180"
+  },
+  "saint paul": {
+   "display": "St. Paul, MN",
+   "state": "MN",
+   "cbsa": "33460"
+  },
+  "motor city": {
+   "display": "Detroit, MI",
+   "state": "MI",
+   "cbsa": "19820"
+  },
+  "metro detroit": {
+   "display": "Detroit metro area, MI",
+   "state": "MI",
+   "cbsa": "19820"
+  },
+  "boston area": {
+   "display": "Boston metro area, MA",
+   "state": "MA",
+   "cbsa": "14460"
+  },
+  "greater boston": {
+   "display": "Boston metro area, MA",
+   "state": "MA",
+   "cbsa": "14460"
+  },
+  "cambridge ma": {
+   "display": "Cambridge, MA",
+   "state": "MA",
+   "cbsa": "14460"
+  },
+  "hampton roads": {
+   "display": "Hampton Roads, VA",
+   "state": "VA",
+   "cbsa": "47260"
+  },
+  "the valley": {
+   "display": "Phoenix metro area, AZ",
+   "state": "AZ",
+   "cbsa": "38060"
+  },
+  "phx": {
+   "display": "Phoenix, AZ",
+   "state": "AZ",
+   "cbsa": "38060"
+  },
+  "mile high city": {
+   "display": "Denver, CO",
+   "state": "CO",
+   "cbsa": "19740"
+  },
+  "front range": {
+   "display": "Front Range, CO",
+   "state": "CO",
+   "cbsa": "19740"
+  },
+  "western mass": {
+   "display": "Western Massachusetts",
+   "state": "MA",
+   "cbsa": "44140"
+  },
+  "upstate new york": {
+   "display": "Upstate New York",
+   "state": "NY",
+   "cbsa": ""
+  },
+  "upstate ny": {
+   "display": "Upstate New York",
+   "state": "NY",
+   "cbsa": ""
+  },
+  "new england": {
+   "display": "New England",
+   "state": "MA",
+   "cbsa": ""
+  },
+  "pnw": {
+   "display": "Pacific Northwest",
+   "state": "WA",
+   "cbsa": ""
+  },
+  "pacific northwest": {
+   "display": "Pacific Northwest",
+   "state": "WA",
+   "cbsa": ""
+  },
+  "honolulu": {
+   "display": "Honolulu, HI",
+   "state": "HI",
+   "cbsa": "46520"
+  },
+  "honolulu hi": {
+   "display": "Honolulu, HI",
+   "state": "HI",
+   "cbsa": "46520"
+  },
+  "honolulu hawaii": {
+   "display": "Honolulu, HI",
+   "state": "HI",
+   "cbsa": "46520"
+  },
+  "southwest florida": {
+   "display": "Southwest Florida",
+   "state": "FL",
+   "cbsa": "15980"
+  },
+  "sw florida": {
+   "display": "Southwest Florida",
+   "state": "FL",
+   "cbsa": "15980"
+  },
+  "swfl": {
+   "display": "Southwest Florida",
+   "state": "FL",
+   "cbsa": "15980"
+  },
+  "central florida": {
+   "display": "Central Florida",
+   "state": "FL",
+   "cbsa": "36740"
+  },
+  "st pete": {
+   "display": "St. Petersburg, FL",
+   "state": "FL",
+   "cbsa": "45300"
+  },
+  "minneapolis st paul": {
+   "display": "Minneapolis-St. Paul, MN",
+   "state": "MN",
+   "cbsa": "33460"
+  },
+  "raleigh durham": {
+   "display": "Raleigh-Durham, NC",
+   "state": "NC",
+   "cbsa": "39580"
+  },
+  "washington state": {
+   "display": "Washington",
+   "state": "WA",
+   "cbsa": ""
+  },
+  "new york state": {
+   "display": "New York",
+   "state": "NY",
+   "cbsa": ""
+  },
+  "north texas": {
+   "display": "North Texas",
+   "state": "TX",
+   "cbsa": "19100"
+  },
+  "south jersey": {
+   "display": "South Jersey",
+   "state": "NJ",
+   "cbsa": "37980"
+  },
+  "the bay": {
+   "display": "San Francisco Bay Area, CA",
+   "state": "CA",
+   "cbsa": "41860"
+  },
+  "bay area ca": {
+   "display": "San Francisco Bay Area, CA",
+   "state": "CA",
+   "cbsa": "41860"
+  },
+  "space coast": {
+   "display": "Space Coast, FL",
+   "state": "FL",
+   "cbsa": "37340"
+  },
+  "treasure coast": {
+   "display": "Treasure Coast, FL",
+   "state": "FL",
+   "cbsa": "38940"
+  },
+  "the villages": {
+   "display": "The Villages, FL",
+   "state": "FL",
+   "cbsa": "48680"
+  }
+ }
+}

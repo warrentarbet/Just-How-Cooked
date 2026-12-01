@@ -1,0 +1,166 @@
+{
+  "state": "NE",
+  "edits": [
+    { "id": 181464, "aliases": ["UNL", "Nebraska", "Nebraska-Lincoln", "Nebraska Lincoln", "U of Nebraska", "University of Nebraska", "UNL Lincoln", "Nebraska Law", "Nebraska College of Law", "Raikes School", "Jeffrey S. Raikes School of Computer Science and Management", "Nebraska College of Business", "Huskers"] },
+    { "id": 181394, "aliases": ["UNO", "UNOmaha", "Nebraska Omaha", "Nebraska-Omaha", "University of Nebraska-Omaha", "University of Nebraska Omaha", "U of Nebraska Omaha"] },
+    { "id": 180814, "aliases": ["BU", "Bellevue"] },
+    { "id": 181002, "aliases": ["Creighton", "CU", "Creighton U", "Heider College of Business", "Creighton Law", "Creighton School of Law", "Creighton Medical School", "Creighton School of Medicine", "Creighton School of Dentistry"] },
+    { "id": 181303, "name": "Metropolitan Community College", "aliases": ["MCC", "Metro", "Metro Community College", "MCC Omaha", "Metropolitan Community College Area", "Metro CC", "Metropolitan CC", "Metro Omaha", "Metropolitan Community College Omaha"] },
+    { "id": 181215, "aliases": ["UNK", "Nebraska Kearney", "Nebraska-Kearney", "University of Nebraska-Kearney", "University of Nebraska Kearney", "Kearney State College", "Kearney State"] },
+    { "id": 181428, "aliases": ["UNMC", "Nebraska Medical Center", "UNMC College of Medicine", "UNMC College of Nursing", "UNMC College of Dentistry"] },
+    { "id": 181640, "name": "Southeast Community College", "aliases": ["SCC", "Southeast CC", "SCC Lincoln", "Southeast Community College Area"] },
+    { "id": 181783, "aliases": ["WSC", "Wayne State", "Wayne State Nebraska", "Wayne State College Nebraska"] },
+    { "id": 181491, "aliases": ["NECC", "Northeast", "Northeast CC", "Northeast Nebraska Community College"] },
+    { "id": 180902, "aliases": ["CCC", "Central Community College Nebraska", "Central CC"] },
+    { "id": 180948, "aliases": ["CSC", "Chadron State", "Chadron"] },
+    { "id": 181020, "aliases": ["Doane", "Doane College"] },
+    { "id": 180984, "name": "Concordia University, Nebraska", "aliases": ["CUNE", "Concordia Nebraska", "Concordia University Nebraska", "Concordia Seward", "Concordia Teachers College"] },
+    { "id": 181297, "name": "Nebraska Methodist College", "aliases": ["NMC", "Nebraska Methodist", "Nebraska Methodist College of Nursing and Allied Health"] },
+    { "id": 181446, "aliases": ["NWU", "Nebraska Wesleyan"] },
+    { "id": 181330, "aliases": ["Midland", "MidlandU", "Midland Lutheran College"] },
+    { "id": 181534, "aliases": ["PSC", "Peru State", "Peru"] },
+    { "id": 181312, "aliases": ["MPCC", "Mid-Plains", "Mid-Plains CC"] },
+    { "id": 181127, "aliases": ["Hastings"] },
+    { "id": 181604, "aliases": ["CSM", "College of St. Mary", "College of St Mary"] },
+    { "id": 181853, "aliases": ["York College", "York College Nebraska", "York University Nebraska"] },
+    { "id": 181817, "aliases": ["WNCC", "Western Nebraska", "Western Nebraska CC"] },
+    { "id": 181738, "aliases": ["Union College", "UAU", "Union Adventist", "Union College Nebraska"] },
+    { "id": 180878, "aliases": ["Bryan College", "Bryan", "Bryan Health College", "BryanLGH College of Health Sciences"] },
+    { "id": 181765, "aliases": ["NCTA"] },
+    { "id": 181419, "aliases": ["NICC", "Nebraska Indian"] },
+    { "id": 434016, "aliases": ["LPTC", "Little Priest"] },
+    { "id": 181543, "aliases": ["Summit Christian"] },
+    { "id": 499811, "aliases": ["Ricketts", "Ricketts College"] }
+  ],
+  "add": [
+    { "id": 918303, "name": "Saint Gregory the Great Seminary", "city": "Seward", "aliases": ["St. Gregory the Great Seminary", "SGGS", "St. Gregory Seminary", "Saint Gregory Seminary"], "programs": [["Philosophy", "B"]] }
+  ],
+  "programEdits": [
+    {
+      "id": 181464,
+      "add": [["Management", "B"], ["Business Analytics", "B"], ["Fisheries and Wildlife", "B"], ["Nutrition, Exercise and Health Science", "B"], ["Art", "B"], ["Business and Law", "B"], ["Criminology and Criminal Justice", "B"], ["Entertainment Design and Production", "B"], ["Environmental Science", "B"], ["Integrated Science", "B"], ["Modern Languages", "B"], ["PGA Golf Management", "B"], ["Robotics Engineering", "B"]],
+      "remove": [["51.1101", "B"], ["51.1102", "B"], ["51.1103", "B"], ["50.0702", "B"]],
+      "rename": [
+        ["01.0101", "Agribusiness"],
+        ["01.0201", "Agricultural Systems Technology"],
+        ["01.0802", "Agricultural Leadership, Education and Communication"],
+        ["01.0901", "Animal Science"],
+        ["01.1001", "Food Science and Technology"],
+        ["01.1102", "Agronomy"],
+        ["01.1302", "Veterinary Science"],
+        ["01.0605", "Plant and Landscape Systems"],
+        ["04.0902", "Architecture"],
+        ["04.0501", "Interior Design"],
+        ["09.0101", "Communication Studies"],
+        ["09.0402", "Broadcasting"],
+        ["09.0499", "Journalism"],
+        ["09.0900", "Advertising and Public Relations"],
+        ["09.0906", "Sports Media and Communication"],
+        ["14.4501", "Biological Systems Engineering"],
+        ["15.1001", "Construction Management"],
+        ["52.2001", "Construction Management"],
+        ["19.0499", "Child, Youth and Family Studies"],
+        ["19.0501", "Nutrition and Health Sciences"],
+        ["19.0901", "Textiles, Merchandising and Fashion Design"],
+        ["26.0101", "Biological Sciences"],
+        ["30.2001", "Global Studies"],
+        ["30.2201", "Classics and Religious Studies"],
+        ["45.0603", "Economics"],
+        ["50.0102", "Emerging Media Arts"],
+        ["51.0203", "Communication Sciences and Disorders"],
+        ["52.0901", "Hospitality, Restaurant and Tourism Management"],
+        ["05.0299", "Ethnic Studies"],
+        ["01.1106", "Grassland Systems"],
+        ["03.0508", "Regional and Community Forestry"],
+        ["13.1099", "Special Education"]
+      ]
+    },
+    {
+      "id": 181394,
+      "add": [["Communication Disorders", "B"], ["Applied Computing and Informatics", "B"], ["Applied Leadership Studies", "B"], ["Artificial Intelligence", "B"], ["Management and Leadership", "B"], ["Medical Humanities", "B"], ["Molecular and Biomedical Biology", "B"], ["Pharmaceutical Sciences", "B"], ["Women's and Gender Studies", "B"]],
+      "remove": [["13.1012", "B"]],
+      "rename": [
+        ["43.0104", "Criminology and Criminal Justice"],
+        ["11.0401", "Management Information Systems"],
+        ["11.0199", "IT Innovation"],
+        ["11.1003", "Cybersecurity"],
+        ["43.0302", "Emergency Management and Disaster Science"],
+        ["49.0101", "Aviation"],
+        ["52.0803", "Banking and Financial Markets"],
+        ["52.0807", "Investment Science and Portfolio Management"],
+        ["52.1501", "Real Estate and Land Use Economics"],
+        ["52.0203", "Supply Chain Management"],
+        ["52.1001", "Human Resource Management"],
+        ["09.9999", "Journalism and Media Communication"],
+        ["09.0101", "Communication Studies"],
+        ["31.0505", "Kinesiology"],
+        ["24.0102", "Multidisciplinary Studies"],
+        ["05.0201", "Black Studies"],
+        ["30.1801", "Natural and Physical Sciences"],
+        ["16.0101", "World Languages and Literature"],
+        ["50.0702", "Studio Art"],
+        ["52.0703", "Entrepreneurship"],
+        ["05.0107", "Latino/Latin American Studies"]
+      ]
+    },
+    {
+      "id": 181002,
+      "add": [["Biomedical Physics", "B"], ["Management", "B"], ["Financial Technology (FinTech)", "B"], ["Applied Chemistry", "B"], ["Applied Physics and Pre-Engineering", "B"], ["Justice and Society", "B"], ["Interdisciplinary Health Studies", "B"]],
+      "remove": [["22.0001", "B"], ["51.2205", "B"]],
+      "rename": [
+        ["42.2799", "Psychology"],
+        ["26.0908", "Exercise Science and Pre-Health Professions"],
+        ["51.0701", "Health Administration and Policy"],
+        ["51.0904", "Emergency Medical Services"],
+        ["52.1301", "Business Intelligence and Analytics"],
+        ["15.1701", "Sustainable Energy"],
+        ["30.2201", "Classical and Near Eastern Civilizations"],
+        ["16.1200", "Classical Languages"],
+        ["43.0103", "Criminal Justice"],
+        ["50.0702", "Studio Art"],
+        ["50.0409", "Graphic Design and Film"],
+        ["16.0901", "French and Francophone Studies"],
+        ["16.0501", "German Studies"],
+        ["16.0905", "Spanish and Hispanic Studies"],
+        ["51.2299", "Public Health"]
+      ]
+    },
+    {
+      "id": 181215,
+      "rename": [
+        ["42.2799", "Psychology"],
+        ["52.0205", "Industrial Distribution"],
+        ["51.0999", "Health Sciences"],
+        ["49.0101", "Aviation"]
+      ]
+    },
+    {
+      "id": 181428,
+      "rename": [
+        ["51.0911", "Radiography"],
+        ["51.1005", "Medical Laboratory Science"],
+        ["51.0907", "Radiation Therapy"],
+        ["51.0910", "Diagnostic Medical Sonography"],
+        ["51.0901", "Cardiovascular Interventional Technology"],
+        ["51.0920", "Magnetic Resonance Imaging"],
+        ["51.0906", "Perfusion Science"],
+        ["51.0912", "Physician Assistant Studies"]
+      ]
+    },
+    {
+      "id": 181303,
+      "rename": [
+        ["47.0606", "Powersports and Outdoor Power Technology"],
+        ["46.0303", "Utility Line Technician"],
+        ["50.0406", "Photography"],
+        ["50.0702", "Studio Art"],
+        ["15.1303", "Architectural Design Technology"],
+        ["47.0603", "Auto Collision Technology"],
+        ["50.0402", "Design, Interactivity and Media Arts"],
+        ["50.0699", "Video/Audio Communication Arts"],
+        ["52.0401", "Administrative Technology"],
+        ["48.0000", "Precision Machine Technology"]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+.ui-sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+
+.ui-eyebrow { font-size: var(--fs-micro); font-weight: var(--fw-med); line-height: 1; letter-spacing: var(--tr-caps); text-transform: uppercase; color: var(--tx-3); }
+.ui-eyebrow-red { color: var(--red); }
+
+.ui-dot { display: inline-block; flex: 0 0 auto; width: 6px; height: 6px; border-radius: 50%; background: var(--red); box-shadow: var(--glow-dot); }
+
+.ui-hair { height: 1px; background: var(--line); }
+
+.ui-panel { position: relative; border-radius: var(--r-xl); border: 1px solid var(--line-soft); background: var(--sheen), var(--s-2); box-shadow: var(--sh-card); }
+.ui-panel::before { content: ""; position: absolute; left: 0; right: 0; top: -1px; height: 1px; background: var(--edge); pointer-events: none; }
+.ui-panel-red { border-color: var(--red-line) var(--line-ctl) var(--line-soft); background: radial-gradient(120% 60% at 50% 0%, var(--ember-faint), transparent 62%), var(--sheen), var(--s-2); box-shadow: var(--sh-red-card); }
+.ui-panel-red::before { background: var(--edge-red); }
+
+.ui-btn {
+  position: relative; display: inline-flex; align-items: center; justify-content: center; gap: var(--sp-2); flex: 0 0 auto;
+  height: var(--ctl-h); min-width: var(--ctl-h); padding: 0 var(--sp-5); border-radius: var(--r-l);
+  font-size: var(--fs-btn); font-weight: var(--fw-semi); line-height: 1; letter-spacing: 0.005em; white-space: nowrap; user-select: none;
+  transition: color var(--d-hover) var(--ease-std), background-color var(--d-hover) var(--ease-std), border-color var(--d-hover) var(--ease-std), box-shadow var(--d-hover) var(--ease-std), filter var(--d-hover) var(--ease-std), opacity var(--d-hover) var(--ease-std), transform var(--d-press) var(--ease-out);
+}
+.ui-btn:active:not(:disabled) { transform: scale(0.97); }
+.ui-btn:disabled { opacity: 0.32; }
+.ui-btn-red { color: var(--tx-1); background: var(--red-grad); border: 1px solid var(--red-line-hi); box-shadow: var(--sh-red); text-shadow: 0 1px 0 rgba(0, 0, 0, 0.22); }
+.ui-btn-line { color: var(--tx-body); background: var(--sheen-btn); border: 1px solid var(--line-btn); box-shadow: var(--sh-btn); }
+.ui-btn-ghost { padding: 0 var(--sp-3); color: var(--tx-3); }
+@media (hover: hover) {
+  .ui-btn-red:hover:not(:disabled) { filter: brightness(1.08); box-shadow: var(--sh-red-hover); }
+  .ui-btn-line:hover:not(:disabled) { color: var(--tx-1); border-color: var(--line-strong); }
+  .ui-btn-ghost:hover:not(:disabled) { color: var(--tx-1); background-color: var(--s-hover); }
+}
+.ui-btn-wide { width: 100%; }
+.ui-btn-sm { height: 32px; min-width: 32px; padding: 0 var(--sp-3); border-radius: var(--r-m); font-size: var(--fs-small); font-weight: var(--fw-med); }
+.ui-btn-sm::after { content: ""; position: absolute; left: -2px; right: -2px; top: -6px; bottom: -6px; }
+.ui-btn > svg { width: 14px; height: 14px; flex: 0 0 auto; }
+
+.ui-kbd { display: inline-grid; place-items: center; min-width: 20px; height: 20px; padding: 0 5px; border-radius: var(--r-xs); font-family: var(--mono); font-size: var(--fs-meta); font-weight: var(--fw-reg); line-height: 1; color: currentColor; opacity: 0.6; box-shadow: inset 0 0 0 1px currentColor; }
+@media (pointer: coarse) { .ui-kbd { display: none; } }
+
+.ui-field {
+  position: relative; display: flex; align-items: center; gap: var(--sp-3); height: var(--field-h); padding: 0 var(--sp-2) 0 var(--sp-4);
+  border-radius: var(--r-l); border: 1px solid var(--line-ctl); background: var(--s-1); box-shadow: var(--sh-field); cursor: text;
+  transition: border-color var(--d-hover) var(--ease-std), background-color var(--d-hover) var(--ease-std), box-shadow var(--d-hover) var(--ease-std);
+}
+@media (hover: hover) { .ui-field:hover { border-color: var(--line-hover); } }
+.ui-field:focus-within { border-color: var(--line-focus); background-color: var(--s-1f); box-shadow: var(--sh-focus); }
+.ui-field[data-invalid] { border-color: var(--red-line); }
+.ui-field > input:focus-visible { outline: none; }
+.ui-field > input { flex: 1 1 auto; min-width: 0; height: 100%; font-size: var(--fs-input); font-weight: var(--fw-reg); letter-spacing: var(--tr-snug); color: var(--tx-1); caret-color: var(--red); text-overflow: ellipsis; }
+.ui-field-mark { flex: 0 0 auto; width: 14px; height: 14px; color: var(--tx-4); transition: color var(--d-hover) var(--ease-std); }
+.ui-field:focus-within .ui-field-mark { color: var(--red); }
+.ui-field-x { flex: 0 0 auto; display: grid; place-items: center; width: 40px; height: 40px; border-radius: var(--r-m); color: var(--tx-3); transition: color var(--d-hover) var(--ease-std), background-color var(--d-hover) var(--ease-std), opacity var(--d-pop) var(--ease-std); }
+.ui-field-x[aria-hidden="true"] { opacity: 0; pointer-events: none; }
+.ui-field-x > svg { width: 12px; height: 12px; }
+@media (hover: hover) { .ui-field-x:hover { color: var(--tx-1); background-color: var(--s-active); } }
+
+.ui-scan { position: absolute; left: var(--r-l); right: var(--r-l); bottom: -1px; height: 1px; overflow: hidden; pointer-events: none; }
+.ui-scan::before { content: ""; position: absolute; left: 0; top: 0; width: 40%; height: 100%; background: linear-gradient(90deg, transparent, var(--red), transparent); animation: ui-scan var(--d-scan) var(--ease-inout) infinite; }
+
+@keyframes ui-pop { from { opacity: 0; transform: translateY(-4px) scale(0.98); } }
+@keyframes ui-rise { from { opacity: 0; transform: translateY(8px); } }
+@keyframes ui-fade { from { opacity: 0; } }
+@keyframes ui-in-fwd { from { opacity: 0; transform: translateX(12px); } }
+@keyframes ui-in-back { from { opacity: 0; transform: translateX(-12px); } }
+@keyframes ui-grow-x { from { transform: scaleX(0); } }
+@keyframes ui-grow-y { from { transform: scaleY(0); } }
+@keyframes ui-pulse { 50% { opacity: 0.3; } }
+@keyframes ui-scan { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .ui-btn { transition: none; }
+  .ui-btn:active:not(:disabled) { transform: none; }
+  .ui-scan::before { animation: none; width: 100%; opacity: 0.5; }
+}

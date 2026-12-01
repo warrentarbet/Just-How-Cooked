@@ -1,0 +1,158 @@
+{
+  "state": "WV",
+  "edits": [
+    { "id": 449339, "aliases": ["APUS", "AMU", "American Military University", "APU", "American Public University"] },
+    { "id": 238032, "aliases": ["WVU", "West Virginia", "WVU Morgantown"] },
+    { "id": 237525, "aliases": ["Marshall", "Marshall U", "MU", "Joan C. Edwards School of Medicine", "Marshall School of Medicine", "Lewis College of Business"] },
+    { "id": 237312, "aliases": ["UCWV", "U of Charleston", "Morris Harvey College"] },
+    { "id": 237367, "aliases": ["Fairmont State", "FSU", "Fairmont State College"] },
+    { "id": 443492, "aliases": ["Pierpont", "Pierpont CTC"] },
+    { "id": 237792, "aliases": ["Shepherd", "Shepherd College"] },
+    { "id": 237686, "aliases": ["WVU Parkersburg", "WVUP", "Parkersburg Community College"] },
+    { "id": 237932, "aliases": ["West Liberty", "WLU", "West Liberty State College"] },
+    { "id": 237817, "aliases": ["Southern WV", "Southern West Virginia CTC", "SWVCTC"] },
+    { "id": 237330, "aliases": ["Concord", "Concord College"] },
+    { "id": 237385, "aliases": ["Glenville State", "GSU", "Glenville State College"] },
+    { "id": 446774, "aliases": ["Blue Ridge", "BRCTC", "Blue Ridge CTC"] },
+    { "id": 484932, "aliases": ["BridgeValley", "Bridge Valley", "BVCTC", "Kanawha Valley Community and Technical College", "Bridgemont Community and Technical College"] },
+    { "id": 237899, "aliases": ["WVSU", "West Virginia State", "WV State"] },
+    { "id": 237701, "aliases": ["Potomac State", "WVU Potomac State", "PSC"] },
+    { "id": 237215, "aliases": ["Bluefield State", "BSU", "Bluefield State College"] },
+    { "id": 237783, "aliases": ["Salem", "Salem International University"] },
+    { "id": 237996, "aliases": ["WVJC", "WVJC Morgantown"] },
+    { "id": 444954, "aliases": ["Mountwest", "MCTC", "Mountwest CTC"] },
+    { "id": 238014, "aliases": ["WVNCC", "West Virginia Northern", "WV Northern"] },
+    { "id": 237969, "aliases": ["WVWC", "West Virginia Wesleyan", "WV Wesleyan"] },
+    { "id": 238078, "aliases": ["Wheeling", "Wheeling Jesuit University", "Wheeling Jesuit", "WJU"] },
+    { "id": 237950, "aliases": ["WVU Tech", "WVUTech", "WVUIT", "West Virginia Tech", "West Virginia Institute of Technology", "WVU Beckley", "WVU Institute of Technology"] },
+    { "id": 447582, "aliases": ["New River", "NRCTC", "New River CTC"] },
+    { "id": 237181, "aliases": ["Bethany", "Bethany College WV"] },
+    { "id": 237987, "aliases": ["WVJC", "WVJC Charleston"] },
+    { "id": 438708, "aliases": ["Eastern WV", "Eastern West Virginia CTC", "EWVCTC"] },
+    { "id": 442383, "aliases": ["WVJC", "WVJC Bridgeport"] },
+    { "id": 475398, "aliases": ["CIU", "Catholic Distance University", "CDU"] }
+  ],
+  "programEdits": [
+    {
+      "id": 238032,
+      "add": [["Sport Management", "B"], ["Advertising and Public Relations", "B"], ["Business Administration", "M"], ["Applied AI and Data Analytics", "B"], ["Applied AI and Data Analytics", "M"], ["Data Science", "B"], ["Robotics Engineering", "B"], ["Environmental Engineering", "B"], ["Construction Management", "B"], ["Engineering Technology", "B"], ["Human Resource Management", "B"], ["Integrated Marketing Communications", "B"], ["Interior Architecture", "B"], ["Landscape Architecture", "B"], ["Fashion Design and Merchandising", "B"], ["Human Nutrition and Foods", "B"], ["Art Therapy", "B"], ["Music Therapy", "B"], ["Musical Theatre", "B"], ["Acting", "B"], ["Respiratory Therapy", "B"], ["Sport, Exercise, and Performance Psychology", "B"], ["Strength and Conditioning", "B"], ["Professional Writing and Editing", "B"], ["Women's and Gender Studies", "B"], ["Artificial Intelligence", "M"], ["Software Engineering", "M"]],
+      "rename": [
+        ["26.0908", "Exercise Physiology"],
+        ["30.0000", "Multidisciplinary Studies"],
+        ["09.0101", "Communication Studies"],
+        ["09.0909", "Integrated Marketing Communications"],
+        ["43.0406", "Forensic and Investigative Science"],
+        ["51.3801", "Nursing"],
+        ["14.0201", "Aerospace Engineering"],
+        ["14.0501", "Biomedical Engineering"],
+        ["14.1001", "Electrical Engineering"],
+        ["45.1001", "Political Science"],
+        ["45.0603", "Economics"],
+        ["52.0601", "Economics"],
+        ["03.0601", "Wildlife and Fisheries Resources"],
+        ["03.0506", "Forest Resources Management"],
+        ["14.2501", "Petroleum and Natural Gas Engineering"],
+        ["14.2101", "Mining Engineering"],
+        ["11.1003", "Cybersecurity"],
+        ["23.0101", "English"],
+        ["51.1502", "Counseling and Mental Health"]
+      ],
+      "remove": [
+        ["24.0199", "B"],
+        ["16.0301", "B"],
+        ["16.0402", "B"],
+        ["16.0500", "B"],
+        ["16.0901", "B"],
+        ["16.0905", "B"],
+        ["13.1015", "B"],
+        ["03.0509", "B"]
+      ]
+    },
+    {
+      "id": 237525,
+      "add": [["Aviation", "B"], ["Cybersecurity", "M"], ["Advertising and Public Relations", "B"], ["Aerospace Engineering", "B"], ["Anthropology", "B"], ["Aviation Maintenance Technology", "A"], ["Professional Pilot", "B"], ["Biochemistry", "B"], ["Commercial Music", "B"], ["Communication Studies", "B"], ["Creative Writing", "B"], ["Data Science", "B"], ["Filmmaking", "B"], ["Forensic Chemistry", "B"], ["Health Care Management", "B"], ["Japanese", "B"], ["Spanish", "B"], ["Media Production", "B"], ["Music", "B"], ["Pharmaceutical Sciences", "B"], ["Public Administration and Policy", "B"], ["Statistics", "B"], ["Strength and Conditioning", "B"], ["Sustainability Management and Technology", "B"], ["Theatre", "B"], ["Kinesiology", "B"], ["Biomechanics", "M"], ["Clinical and Translational Science", "M"], ["Counseling", "M"], ["Engineering Management", "M"], ["Library Science", "M"], ["Sport Administration", "M"], ["Leadership Studies", "M"], ["Leadership Studies", "D"]],
+      "rename": [
+        ["52.0101", "Business Administration"],
+        ["11.0101", "Computer Science"],
+        ["11.1003", "Cyber Forensics and Security"],
+        ["51.3801", "Nursing"],
+        ["31.0505", "Exercise Science"],
+        ["14.0501", "Biomedical Engineering"],
+        ["14.1001", "Electrical Engineering"],
+        ["45.1001", "Political Science"],
+        ["43.0104", "Criminal Justice"],
+        ["23.0101", "English"],
+        ["11.9999", "Computer and Information Technology"],
+        ["51.0203", "Communication Disorders"],
+        ["51.0204", "Communication Disorders"],
+        ["52.1002", "Human Resource Management"],
+        ["51.0911", "Medical Imaging"],
+        ["31.0301", "Natural Resources and Recreation Management"]
+      ],
+      "remove": [["51.1002", "B"], ["16.1203", "M"], ["26.1308", "M"]]
+    },
+    {
+      "id": 449339,
+      "add": [["Space Studies", "B"], ["Space Studies", "M"]],
+      "rename": [
+        ["42.2799", "Psychology"],
+        ["31.0505", "Sports and Health Sciences"],
+        ["29.0201", "Intelligence Studies"],
+        ["43.0302", "Emergency and Disaster Management"],
+        ["43.0112", "Security Management"],
+        ["11.1003", "Cybersecurity"],
+        ["52.0201", "Business Administration"],
+        ["52.0203", "Transportation and Logistics Management"],
+        ["43.0104", "Criminal Justice"],
+        ["45.1001", "Political Science"],
+        ["23.0101", "English"]
+      ]
+    },
+    {
+      "id": 237312,
+      "add": [["Athletic Training", "M"], ["Artificial Intelligence", "B"], ["Criminal Justice", "B"], ["Nurse Anesthesia", "D"], ["Physical Therapy", "D"], ["Occupational Therapy", "M"], ["Mental Health Counseling", "M"], ["Strategic Leadership", "M"], ["Nutrition", "B"], ["Public Health", "B"], ["Video Game Development", "B"], ["Healthcare Administration", "A"]],
+      "rename": [
+        ["52.0299", "Business Administration"],
+        ["52.0201", "Business Administration"],
+        ["52.1006", "Executive Leadership"],
+        ["43.0403", "Cybersecurity"],
+        ["42.2799", "Psychology"],
+        ["31.0505", "Exercise Science"],
+        ["51.0907", "Radiologic Science"],
+        ["51.3801", "Nursing"],
+        ["51.0912", "Physician Assistant Studies"],
+        ["45.1001", "Political Science"],
+        ["30.7101", "Data Science"]
+      ],
+      "remove": [["52.1302", "B"], ["13.1019", "B"], ["52.9999", "*"]]
+    },
+    {
+      "id": 237792,
+      "rename": [
+        ["31.0101", "Recreation and Sport Studies"],
+        ["09.0101", "Communication and New Media"],
+        ["11.0101", "Computer Science"],
+        ["52.0201", "Business Administration"],
+        ["51.3801", "Nursing"],
+        ["43.0103", "Criminal Justice"],
+        ["05.0122", "Appalachian Studies"],
+        ["11.0802", "Data Analytics"],
+        ["45.1001", "Political Science"],
+        ["23.0101", "English"]
+      ]
+    },
+    {
+      "id": 444954,
+      "add": [["Fire Science", "A"], ["Game Development", "A"], ["Digital Marketing", "A"]],
+      "remove": [
+        ["51.0601", "A"],
+        ["51.0603", "A"],
+        ["25.0101", "A"],
+        ["51.0802", "A"],
+        ["50.0408", "A"],
+        ["43.0407", "A"]
+      ],
+      "rename": [["49.0101", "Aviation Maintenance Technology"], ["51.0907", "Radiologic Technology"], ["11.0103", "Network Systems and Cybersecurity"]]
+    }
+  ]
+}

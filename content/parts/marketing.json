@@ -1,0 +1,114 @@
+{
+  "base": 85,
+  "stats": [
+    {
+      "value": "{n:71-87}%",
+      "label": "Est. junior {role} copy now written by models",
+      "detail": "Product descriptions, meta tags and subject lines now come out of one text box. The copy is average by design, and average was the junior {role} pay grade."
+    },
+    {
+      "value": "−{n:36-52}%",
+      "label": "Modeled coordinator and copywriter postings vs 2022",
+      "detail": "Marketing director postings barely moved. The coordinator seat beneath them now reports to a prompt."
+    },
+    {
+      "value": "{n:410-980}",
+      "label": "Est. portfolios per junior {role} opening",
+      "detail": "Each {role} portfolio includes a spec campaign for a brand that never asked. The brand has since generated its own."
+    },
+    {
+      "value": "{n:79-94}%",
+      "label": "Est. marketing teams drafting with AI daily",
+      "detail": "The brief goes in and sixty ad variants come out. Legal approves four, and the other fifty-six cost nothing to throw away."
+    },
+    {
+      "value": "−{n:11-21}%",
+      "label": "Modeled real pay, junior {role}, since 2021",
+      "detail": "Finance now prices a blog post at what it costs to generate one. Junior {role} offers sit in the next column."
+    },
+    {
+      "value": "{n:90-170}×",
+      "label": "Modeled cost ratio, {role} salary vs AI seat",
+      "detail": "The seat writes worse than you do. Finance compared prices, not prose."
+    },
+    {
+      "value": "{n:3-7}",
+      "label": "Est. certificates held by new {role} hires",
+      "detail": "Each one is free, takes a weekend and is issued by the vendor whose ad platform it teaches. Four years of {degree} sits below them, in smaller type."
+    },
+    {
+      "value": "{n:2-4} yrs",
+      "label": "Est. experience required, entry-level {role}",
+      "detail": "Junior {role} openings now ask for campaigns with attributed revenue. The club account you ran in college has attributed revenue of zero."
+    },
+    {
+      "value": "{n:4-9}×",
+      "label": "Est. content pieces per marketer vs 2022",
+      "detail": "The social calendar went from three posts a week to three a day. Nobody was hired to write the difference."
+    },
+    {
+      "value": "{n:11-22} mo",
+      "label": "Est. half-life of college marketing coursework",
+      "detail": "The SEO unit taught keyword density for a results page that now answers the question itself. The class graduated fluent in a closed channel."
+    },
+    {
+      "value": "{n:1-3}.{n:1-9}%",
+      "label": "Est. callback rate on {role} cover letters",
+      "detail": "In {role} hiring, the cover letter is also the writing test. Most now arrive in the same voice: the default."
+    },
+    {
+      "value": "{n:27-44}%",
+      "label": "Est. {role} work moved to freelance retainers",
+      "detail": "The retainer covers deliverables, not people, and the freelancer has a model on the drafts. Your full-time {role} offer became a line in a statement of work."
+    },
+    {
+      "value": "{n:83-97}%",
+      "label": "Est. {role} portfolios first seen by software",
+      "detail": "The software scans {role} work for keywords and for signs of a model. It is unreliable on the second check, mostly at your expense."
+    },
+    {
+      "value": "{n:28-46}%",
+      "label": "Est. writing roles retitled AI content editor",
+      "detail": "Editor used to be the title earned after years of writing. Today it is the starting title, at a starting salary."
+    },
+    {
+      "value": "{n:33-51}%",
+      "label": "Est. web copy written for models, not readers",
+      "detail": "Product pages are now written by one model so another can summarize them. {role} work was the human step in between, and it was cut for latency."
+    },
+    {
+      "value": "{n:14-27}%",
+      "label": "Est. new {role} applicants who were reporters",
+      "detail": "Former reporters write clean copy on deadline and accept the posted rate. They lost to the software earlier than you, which counts as experience."
+    },
+    {
+      "value": "{n:21-36}%",
+      "label": "Est. {role} reqs closed with no hire",
+      "detail": "The {role} budget was real through the second round. By the final round it was a software renewal."
+    }
+  ],
+  "locked": [
+    "Marketing seats at {company}, by function",
+    "Adjacent marketing roles with a pulse, ranked",
+    "The {n:3-5} marketing tasks a model still fumbles",
+    "What your {role} portfolio needs by {n:2027-2029}",
+    "Agency or in-house: which cuts juniors last",
+    "The quarter {role} work becomes editing",
+    "What {role} pays when the drafts are free",
+    "Your odds at {n:4-9} brands like {company}",
+    "The marketing channels still paying for humans",
+    "Where {degree} majors in marketing ended up",
+    "The portfolio piece that loses you the interview",
+    "Freelance {role} rates through {n:2028-2030}"
+  ],
+  "processing": [
+    "Generating {n:40-90} ad variants from one brief",
+    "Converting the brand guidelines to a system prompt",
+    "Matching your writing to known model output",
+    "A/B testing your cover letter against a model draft",
+    "Filling a {n:90-365}-day social calendar, holidays included",
+    "Pricing one blog post at model rates: {n:2-9} cents",
+    "Locating {role} in the campaign workflow",
+    "Counting search pages still read by a person"
+  ]
+}

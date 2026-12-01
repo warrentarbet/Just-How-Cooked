@@ -1,0 +1,1212 @@
+{
+ "version": 1,
+ "separators": [
+  " - ",
+  " – ",
+  " — ",
+  " | ",
+  " / ",
+  ": ",
+  "; ",
+  ", ",
+  " @ "
+ ],
+ "generic_heads": [
+  "manager",
+  "director",
+  "vice president",
+  "president",
+  "head",
+  "lead",
+  "chief",
+  "engineer",
+  "analyst",
+  "specialist",
+  "associate",
+  "coordinator",
+  "consultant",
+  "scientist",
+  "developer",
+  "designer",
+  "technician",
+  "supervisor",
+  "administrator",
+  "officer",
+  "assistant",
+  "representative",
+  "executive",
+  "architect",
+  "advisor",
+  "adviser",
+  "researcher",
+  "professor",
+  "dean",
+  "counsel",
+  "attorney",
+  "partner",
+  "principal",
+  "intern",
+  "trainee",
+  "fellow",
+  "strategist",
+  "planner",
+  "instructor",
+  "teacher",
+  "nurse",
+  "therapist",
+  "clerk",
+  "agent",
+  "buyer",
+  "auditor",
+  "accountant",
+  "editor",
+  "writer",
+  "producer",
+  "recruiter",
+  "controller",
+  "inspector",
+  "operator",
+  "mechanic",
+  "technologist",
+  "superintendent",
+  "senior manager",
+  "senior director",
+  "senior associate",
+  "senior analyst",
+  "senior engineer",
+  "senior consultant",
+  "senior vice president",
+  "executive vice president",
+  "assistant vice president",
+  "managing director",
+  "executive director",
+  "general manager",
+  "program manager",
+  "project manager",
+  "product manager",
+  "account manager",
+  "account executive",
+  "staff engineer",
+  "principal engineer",
+  "software engineer",
+  "member of technical staff",
+  "team lead",
+  "team leader",
+  "tech lead",
+  "technical lead"
+ ],
+ "of_heads": [
+  "director",
+  "head",
+  "vice president",
+  "senior vice president",
+  "executive vice president",
+  "assistant vice president",
+  "president",
+  "manager",
+  "senior manager",
+  "senior director",
+  "managing director",
+  "executive director",
+  "associate director",
+  "assistant director",
+  "professor",
+  "assistant professor",
+  "associate professor",
+  "dean",
+  "associate dean",
+  "assistant dean",
+  "chair",
+  "supervisor",
+  "coordinator",
+  "teacher",
+  "instructor",
+  "lecturer",
+  "superintendent",
+  "administrator",
+  "chief"
+ ],
+ "abbreviations": {
+  "sr": [
+   "senior"
+  ],
+  "snr": [
+   "senior"
+  ],
+  "jr": [
+   "junior"
+  ],
+  "jnr": [
+   "junior"
+  ],
+  "swe": [
+   "software",
+   "engineer"
+  ],
+  "sde": [
+   "software",
+   "development",
+   "engineer"
+  ],
+  "sdet": [
+   "software",
+   "development",
+   "engineer",
+   "in",
+   "test"
+  ],
+  "dev": [
+   "developer"
+  ],
+  "devs": [
+   "developer"
+  ],
+  "eng": [
+   "engineer"
+  ],
+  "engr": [
+   "engineer"
+  ],
+  "engg": [
+   "engineering"
+  ],
+  "mgr": [
+   "manager"
+  ],
+  "mngr": [
+   "manager"
+  ],
+  "mgmt": [
+   "management"
+  ],
+  "asst": [
+   "assistant"
+  ],
+  "assoc": [
+   "associate"
+  ],
+  "exec": [
+   "executive"
+  ],
+  "rep": [
+   "representative"
+  ],
+  "reps": [
+   "representative"
+  ],
+  "coord": [
+   "coordinator"
+  ],
+  "ops": [
+   "operations"
+  ],
+  "mktg": [
+   "marketing"
+  ],
+  "acct": [
+   "accounting"
+  ],
+  "hr": [
+   "human",
+   "resources"
+  ],
+  "ml": [
+   "machine",
+   "learning"
+  ],
+  "rn": [
+   "registered",
+   "nurse"
+  ],
+  "lpn": [
+   "licensed",
+   "practical",
+   "nurse"
+  ],
+  "lvn": [
+   "licensed",
+   "vocational",
+   "nurse"
+  ],
+  "cna": [
+   "certified",
+   "nursing",
+   "assistant"
+  ],
+  "np": [
+   "nurse",
+   "practitioner"
+  ],
+  "emt": [
+   "emergency",
+   "medical",
+   "technician"
+  ],
+  "vp": [
+   "vice",
+   "president"
+  ],
+  "svp": [
+   "senior",
+   "vice",
+   "president"
+  ],
+  "evp": [
+   "executive",
+   "vice",
+   "president"
+  ],
+  "avp": [
+   "assistant",
+   "vice",
+   "president"
+  ],
+  "dba": [
+   "database",
+   "administrator"
+  ],
+  "sre": [
+   "site",
+   "reliability",
+   "engineer"
+  ],
+  "qa": [
+   "quality",
+   "assurance"
+  ],
+  "qc": [
+   "quality",
+   "control"
+  ],
+  "ba": [
+   "business",
+   "analyst"
+  ],
+  "bi": [
+   "business",
+   "intelligence"
+  ],
+  "ae": [
+   "account",
+   "executive"
+  ],
+  "sdr": [
+   "sales",
+   "development",
+   "representative"
+  ],
+  "bdr": [
+   "business",
+   "development",
+   "representative"
+  ],
+  "csm": [
+   "customer",
+   "success",
+   "manager"
+  ],
+  "tpm": [
+   "technical",
+   "program",
+   "manager"
+  ],
+  "apm": [
+   "associate",
+   "product",
+   "manager"
+  ],
+  "sys": [
+   "systems"
+  ],
+  "sysadmin": [
+   "systems",
+   "administrator"
+  ],
+  "ceo": [
+   "chief",
+   "executive",
+   "officer"
+  ],
+  "cfo": [
+   "chief",
+   "financial",
+   "officer"
+  ],
+  "coo": [
+   "chief",
+   "operating",
+   "officer"
+  ],
+  "cto": [
+   "chief",
+   "technology",
+   "officer"
+  ],
+  "cio": [
+   "chief",
+   "information",
+   "officer"
+  ],
+  "ciso": [
+   "chief",
+   "information",
+   "security",
+   "officer"
+  ],
+  "cmo": [
+   "chief",
+   "marketing",
+   "officer"
+  ],
+  "chro": [
+   "chief",
+   "human",
+   "resources",
+   "officer"
+  ],
+  "fpa": [
+   "financial",
+   "planning",
+   "and",
+   "analysis"
+  ],
+  "postdoc": [
+   "postdoctoral"
+  ],
+  "frontend": [
+   "front",
+   "end"
+  ],
+  "backend": [
+   "back",
+   "end"
+  ],
+  "fullstack": [
+   "full",
+   "stack"
+  ],
+  "pmo": [
+   "project",
+   "management",
+   "office"
+  ],
+  "gm": [
+   "general",
+   "manager"
+  ],
+  "svc": [
+   "service"
+  ],
+  "svcs": [
+   "services"
+  ],
+  "techs": [
+   "technician"
+  ],
+  "cpa": [
+   "certified",
+   "public",
+   "accountant"
+  ],
+  "slp": [
+   "speech",
+   "language",
+   "pathologist"
+  ],
+  "dvm": [
+   "veterinarian"
+  ],
+  "dds": [
+   "dentist"
+  ],
+  "crna": [
+   "nurse",
+   "anesthetist"
+  ],
+  "lcsw": [
+   "licensed",
+   "clinical",
+   "social",
+   "worker"
+  ],
+  "esl": [
+   "english",
+   "as",
+   "a",
+   "second",
+   "language"
+  ],
+  "ds": [
+   "data",
+   "scientist"
+  ],
+  "mle": [
+   "machine",
+   "learning",
+   "engineer"
+  ],
+  "pmm": [
+   "product",
+   "marketing",
+   "manager"
+  ],
+  "ib": [
+   "investment",
+   "banking"
+  ],
+  "ibd": [
+   "investment",
+   "banking"
+  ],
+  "vc": [
+   "venture",
+   "capital"
+  ],
+  "csr": [
+   "customer",
+   "service",
+   "representative"
+  ],
+  "soc": [
+   "security",
+   "operations",
+   "center"
+  ],
+  "noc": [
+   "network",
+   "operations",
+   "center"
+  ],
+  "dir": [
+   "director"
+  ],
+  "supv": [
+   "supervisor"
+  ],
+  "supvr": [
+   "supervisor"
+  ],
+  "supt": [
+   "superintendent"
+  ],
+  "cust": [
+   "customer"
+  ],
+  "maint": [
+   "maintenance"
+  ],
+  "const": [
+   "construction"
+  ],
+  "mfg": [
+   "manufacturing"
+  ],
+  "mkt": [
+   "marketing"
+  ],
+  "biz": [
+   "business"
+  ],
+  "bizdev": [
+   "business",
+   "development"
+  ],
+  "bd": [
+   "business",
+   "development"
+  ],
+  "sw": [
+   "software"
+  ],
+  "hw": [
+   "hardware"
+  ],
+  "prof": [
+   "professor"
+  ],
+  "dept": [
+   "department"
+  ],
+  "govt": [
+   "government"
+  ],
+  "intl": [
+   "international"
+  ],
+  "natl": [
+   "national"
+  ],
+  "sped": [
+   "special",
+   "education"
+  ],
+  "pr": [
+   "public",
+   "relations"
+  ],
+  "cma": [
+   "certified",
+   "medical",
+   "assistant"
+  ],
+  "pct": [
+   "patient",
+   "care",
+   "technician"
+  ],
+  "bcba": [
+   "behavior",
+   "analyst"
+  ],
+  "rbt": [
+   "registered",
+   "behavior",
+   "technician"
+  ],
+  "lmft": [
+   "marriage",
+   "and",
+   "family",
+   "therapist"
+  ],
+  "lmsw": [
+   "social",
+   "worker"
+  ],
+  "pharmd": [
+   "pharmacist"
+  ],
+  "dpt": [
+   "physical",
+   "therapist"
+  ],
+  "aprn": [
+   "nurse",
+   "practitioner"
+  ],
+  "fnp": [
+   "family",
+   "nurse",
+   "practitioner"
+  ],
+  "cfp": [
+   "certified",
+   "financial",
+   "planner"
+  ],
+  "agm": [
+   "assistant",
+   "general",
+   "manager"
+  ],
+  "secy": [
+   "secretary"
+  ],
+  "acctg": [
+   "accounting"
+  ],
+  "accts": [
+   "accounts"
+  ],
+  "admn": [
+   "administration"
+  ],
+  "spec": [
+   "specialist"
+  ],
+  "para": [
+   "paraprofessional"
+  ],
+  "lna": [
+   "nursing",
+   "assistant"
+  ],
+  "stna": [
+   "nursing",
+   "assistant"
+  ],
+  "hha": [
+   "home",
+   "health",
+   "aide"
+  ],
+  "pca": [
+   "personal",
+   "care",
+   "aide"
+  ]
+ },
+ "sequences": [
+  [
+   [
+    "fp",
+    "and",
+    "a"
+   ],
+   [
+    "financial",
+    "planning",
+    "and",
+    "analysis"
+   ]
+  ],
+  [
+   [
+    "r",
+    "and",
+    "d"
+   ],
+   [
+    "research",
+    "and",
+    "development"
+   ]
+  ],
+  [
+   [
+    "m",
+    "and",
+    "a"
+   ],
+   [
+    "mergers",
+    "and",
+    "acquisitions"
+   ]
+  ],
+  [
+   [
+    "e",
+    "commerce"
+   ],
+   [
+    "ecommerce"
+   ]
+  ],
+  [
+   [
+    "help",
+    "desk"
+   ],
+   [
+    "helpdesk"
+   ]
+  ],
+  [
+   [
+    "data",
+    "base"
+   ],
+   [
+    "database"
+   ]
+  ],
+  [
+   [
+    "health",
+    "care"
+   ],
+   [
+    "healthcare"
+   ]
+  ],
+  [
+   [
+    "non",
+    "profit"
+   ],
+   [
+    "nonprofit"
+   ]
+  ],
+  [
+   [
+    "co",
+    "founder"
+   ],
+   [
+    "cofounder"
+   ]
+  ],
+  [
+   [
+    "pre",
+    "sales"
+   ],
+   [
+    "presales"
+   ]
+  ],
+  [
+   [
+    "post",
+    "doctoral"
+   ],
+   [
+    "postdoctoral"
+   ]
+  ],
+  [
+   [
+    "post",
+    "doc"
+   ],
+   [
+    "postdoctoral"
+   ]
+  ],
+  [
+   [
+    "sys",
+    "admin"
+   ],
+   [
+    "systems",
+    "administrator"
+   ]
+  ],
+  [
+   [
+    "dev",
+    "ops"
+   ],
+   [
+    "devops"
+   ]
+  ],
+  [
+   [
+    "u",
+    "x"
+   ],
+   [
+    "ux"
+   ]
+  ],
+  [
+   [
+    "u",
+    "i"
+   ],
+   [
+    "ui"
+   ]
+  ],
+  [
+   [
+    "a",
+    "i"
+   ],
+   [
+    "ai"
+   ]
+  ],
+  [
+   [
+    "i",
+    "t"
+   ],
+   [
+    "it"
+   ]
+  ],
+  [
+   [
+    "h",
+    "r"
+   ],
+   [
+    "human",
+    "resources"
+   ]
+  ],
+  [
+   [
+    "q",
+    "a"
+   ],
+   [
+    "quality",
+    "assurance"
+   ]
+  ],
+  [
+   [
+    "c",
+    "e",
+    "o"
+   ],
+   [
+    "chief",
+    "executive",
+    "officer"
+   ]
+  ],
+  [
+   [
+    "web",
+    "site"
+   ],
+   [
+    "website"
+   ]
+  ],
+  [
+   [
+    "on",
+    "boarding"
+   ],
+   [
+    "onboarding"
+   ]
+  ],
+  [
+   [
+    "special",
+    "ed"
+   ],
+   [
+    "special",
+    "education"
+   ]
+  ],
+  [
+   [
+    "phys",
+    "ed"
+   ],
+   [
+    "physical",
+    "education"
+   ]
+  ],
+  [
+   [
+    "a",
+    "p"
+   ],
+   [
+    "accounts",
+    "payable"
+   ]
+  ],
+  [
+   [
+    "a",
+    "r"
+   ],
+   [
+    "accounts",
+    "receivable"
+   ]
+  ]
+ ],
+ "admin_rule": {
+  "token": "admin",
+  "as_last": [
+   "administrator"
+  ],
+  "otherwise": [
+   "administrative"
+  ]
+ },
+ "plural_exceptions": [
+  "access",
+  "accounts",
+  "acoustics",
+  "acquisitions",
+  "across",
+  "activities",
+  "address",
+  "admissions",
+  "aerobics",
+  "aesthetics",
+  "affairs",
+  "airports",
+  "alliances",
+  "always",
+  "analysis",
+  "analytics",
+  "applications",
+  "archives",
+  "arms",
+  "arts",
+  "as",
+  "athens",
+  "athletics",
+  "avionics",
+  "aws",
+  "basis",
+  "bass",
+  "benefits",
+  "beverages",
+  "bioinformatics",
+  "bonus",
+  "boss",
+  "brass",
+  "bridges",
+  "bus",
+  "business",
+  "campus",
+  "ceramics",
+  "claims",
+  "class",
+  "collections",
+  "commodities",
+  "communications",
+  "compliance",
+  "components",
+  "contracts",
+  "controls",
+  "cosmetics",
+  "crisis",
+  "cross",
+  "customs",
+  "derivatives",
+  "devices",
+  "devops",
+  "diabetes",
+  "diagnostics",
+  "dress",
+  "dynamics",
+  "earnings",
+  "economics",
+  "electronics",
+  "equities",
+  "ethics",
+  "events",
+  "exhibits",
+  "express",
+  "facilities",
+  "fasteners",
+  "fitness",
+  "focus",
+  "foods",
+  "funds",
+  "gas",
+  "genomics",
+  "geriatrics",
+  "gis",
+  "glass",
+  "goods",
+  "grants",
+  "graphics",
+  "grass",
+  "gross",
+  "gymnastics",
+  "hardware",
+  "has",
+  "headquarters",
+  "his",
+  "humanities",
+  "hydraulics",
+  "iaas",
+  "illinois",
+  "informatics",
+  "initiatives",
+  "insights",
+  "instruments",
+  "investments",
+  "ios",
+  "is",
+  "its",
+  "kansas",
+  "labs",
+  "lens",
+  "less",
+  "loans",
+  "logistics",
+  "loss",
+  "mains",
+  "markets",
+  "mass",
+  "massachusetts",
+  "materials",
+  "mathematics",
+  "means",
+  "mechanics",
+  "meetings",
+  "mergers",
+  "metrics",
+  "mortgages",
+  "networks",
+  "news",
+  "obstetrics",
+  "operations",
+  "ops",
+  "optics",
+  "orthopedics",
+  "orthotics",
+  "os",
+  "paas",
+  "paris",
+  "partnerships",
+  "parts",
+  "pass",
+  "payments",
+  "pediatrics",
+  "permits",
+  "photonics",
+  "physics",
+  "pipelines",
+  "plastics",
+  "platforms",
+  "plus",
+  "politics",
+  "polymers",
+  "ports",
+  "premises",
+  "press",
+  "proceeds",
+  "process",
+  "products",
+  "programs",
+  "projects",
+  "properties",
+  "prosthetics",
+  "proteomics",
+  "public works",
+  "rails",
+  "rates",
+  "records",
+  "regulations",
+  "relations",
+  "resources",
+  "rights",
+  "risks",
+  "roads",
+  "robotics",
+  "saas",
+  "sales",
+  "sas",
+  "savings",
+  "sciences",
+  "securities",
+  "series",
+  "services",
+  "skills",
+  "solutions",
+  "species",
+  "spirits",
+  "sports",
+  "standards",
+  "statistics",
+  "status",
+  "strategies",
+  "structures",
+  "studies",
+  "success",
+  "systems",
+  "tactics",
+  "terminals",
+  "texas",
+  "this",
+  "tools",
+  "trades",
+  "trends",
+  "trusts",
+  "us",
+  "utilities",
+  "virus",
+  "wales",
+  "was",
+  "wellness",
+  "wells",
+  "wines",
+  "works",
+  "yards"
+ ],
+ "about": "How a typed job title becomes core titles for the title resolver. The reference implementation is TitleSpec.parse in scripts/ingest/ent/titles_lib.py; titles/resolver_vectors.ndjson checks a port. 1. Lowercase the raw title. Text inside round, square or curly brackets (patterns.brackets) is taken out and kept as qualifiers. Split the rest with patterns.split: the first non-empty part is the main title, the other parts are qualifiers, placed before the bracket qualifiers. 2. Tokens of a part: apply the site normalize and split on spaces; replace token runs listed in sequences (longest first, at each position); then for each token: a key of abbreviations is replaced by its expansion; the admin_rule token is replaced by as_last when it is the last token and by otherwise elsewhere; a key of as_last is replaced by its expansion when it is the last token (tech reads technician); a token of three or more digits is dropped; any other token is replaced through plurals when listed there. 3. Remove noise phrases (titles/seniority_rules.json, noise.phrases, longest first, each wherever it occurs as adjacent tokens not already removed); if that would leave the main title empty, keep it whole; a qualifier left empty is dropped. 4. Apply the seniority rules to the main title as that file describes: they give the level, whether it was stated, the id of the rule and the core tokens. Apply them to each qualifier too: a qualifier that states a level sets it when the main title did not; a qualifier whose tokens were not all stripped contributes its core tokens as a qualifier title. 5. Core titles, in order of preference: when the main core is one of generic_heads and there is a qualifier title, first qualifier title + main core ('Vice President, Engineering' reads 'engineering vice president'); then the main core. For each of these that starts with one of of_heads followed by 'of' and at least one more token, the form rest + head, with 'the' dropped from rest, is put first ('director of engineering' reads 'engineering director'). A core title that starts with no listed head but has 'of' after one to four tokens the last of which is in of_head_last is reordered the same way ('adjunct professor of finance' reads 'finance adjunct professor'). Duplicates are dropped; the first is the core title. Qualifier titles that are not among the core titles remain available to the resolver as stand-ins. 6. field_heads: before any lookup the resolver replaces a core title that ends with a field of work (engineering, design, journalism) by the practitioner form (engineer, designer, journalist) when the field form is not in titles/resolver_exact, or when the practitioner form is and has at least params.field_min_ratio times its n_eff. 7. Compound titles: when the main title holds '/', it is read again with each '/' as '&'; the core tokens are cut at every 'and' into segments, kept only when there are two or more ('teller/receptionist' gives teller and receptionist). The resolver uses them when the whole core title is not on record: the first job named is the job. 8. Spelling: the resolver may pass a speller to the tokenizer; it is applied to a token that no abbreviation, admin or as_last rule changed, before the plural map.",
+ "field_heads": {
+  "engineering": "engineer",
+  "design": "designer",
+  "development": "developer",
+  "programming": "programmer",
+  "accounting": "accountant",
+  "nursing": "nurse",
+  "consulting": "consultant",
+  "recruiting": "recruiter",
+  "teaching": "teacher",
+  "writing": "writer",
+  "editing": "editor",
+  "journalism": "journalist",
+  "photography": "photographer",
+  "architecture": "architect",
+  "science": "scientist",
+  "research": "researcher",
+  "analytics": "analyst",
+  "analysis": "analyst",
+  "management": "manager",
+  "administration": "administrator",
+  "animation": "animator",
+  "illustration": "illustrator",
+  "translation": "translator",
+  "counseling": "counselor",
+  "tutoring": "tutor",
+  "coaching": "coach",
+  "auditing": "auditor",
+  "underwriting": "underwriter",
+  "bookkeeping": "bookkeeper",
+  "welding": "welder",
+  "carpentry": "carpenter",
+  "cinematography": "cinematographer",
+  "videography": "videographer",
+  "copywriting": "copywriter",
+  "chemistry": "chemist",
+  "physics": "physicist",
+  "biology": "biologist",
+  "economics": "economist",
+  "statistics": "statistician",
+  "pharmacy": "pharmacist",
+  "psychology": "psychologist",
+  "geology": "geologist",
+  "art": "artist",
+  "planning": "planner",
+  "investigation": "investigator",
+  "inspection": "inspector",
+  "estimating": "estimator",
+  "drafting": "drafter",
+  "surveying": "surveyor",
+  "machining": "machinist"
+ },
+ "patterns": {
+  "brackets": "[\\(\\[\\{]([^\\)\\]\\}]*)[\\)\\]\\}]",
+  "split": "\\s+[-–—|/@]\\s+|\\s+[-–—|]|[-–—|]\\s+|[:;,]\\s+",
+  "about": "Regular expressions applied to the lowercased raw title before normalizing. brackets: each match is removed from the title and its group 1 becomes a qualifier. split: the title is split on every match; the first non-empty part is the main title and the rest are qualifiers, ahead of the bracket qualifiers."
+ },
+ "as_last": {
+  "tech": [
+   "technician"
+  ]
+ },
+ "of_head_last": [
+  "professor",
+  "teacher",
+  "instructor",
+  "lecturer",
+  "director",
+  "manager",
+  "dean",
+  "coordinator",
+  "supervisor",
+  "head",
+  "chair",
+  "chief",
+  "president",
+  "superintendent",
+  "administrator",
+  "principal",
+  "provost",
+  "chancellor",
+  "officer",
+  "editor",
+  "specialist",
+  "leader",
+  "lead",
+  "commissioner",
+  "curator",
+  "engineer",
+  "analyst",
+  "faculty"
+ ]
+}

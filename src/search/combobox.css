@@ -1,0 +1,17 @@
+.sx { position: relative; }
+.sx[data-disabled] .ui-field { opacity: 0.5; pointer-events: none; }
+.sx-list { position: absolute; z-index: var(--z-pop); top: calc(100% + 6px); left: 0; right: 0; max-height: var(--sx-max-h, min(calc(var(--row-h) * 8 + 10px), calc(100dvh - var(--kb) - var(--safe-t) - 242px))); overflow-y: auto; overscroll-behavior: contain; padding: var(--sp-1); border-radius: var(--r-l); border: 1px solid var(--line-pop); background: var(--s-pop); box-shadow: var(--sh-pop); transform-origin: top center; animation: ui-pop var(--d-pop) var(--ease-out); contain: content; }
+.sx-row { position: relative; display: flex; flex-direction: column; justify-content: center; gap: 3px; height: var(--row-h); padding: 0 var(--sp-3) 0 14px; border-radius: var(--r-m); cursor: pointer; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+.sx-row::before { content: ""; position: absolute; left: 0; top: 14px; bottom: 14px; width: 2px; border-radius: 1px; background: var(--red); transform: scaleY(0); transition: transform var(--d-tick) var(--ease-out); }
+.sx-row[aria-selected="true"] { background: var(--s-active); }
+.sx-row[aria-selected="true"]::before { transform: none; box-shadow: 0 0 8px var(--ember); }
+.sx-p { font-size: var(--fs-row); line-height: 18px; font-weight: var(--fw-med); color: var(--tx-1); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sx-s { height: 15px; font-size: var(--fs-row-sub); line-height: 15px; color: var(--tx-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sx-s:empty { visibility: hidden; }
+.sx-p:has(+ .sx-s:empty) { transform: translateY(9px); }
+.sx-row[data-free] .sx-p { padding-right: 16px; color: var(--tx-2); font-weight: var(--fw-reg); transform: translate(16px, 9px); }
+.sx-row[data-free]::after { content: "+"; position: absolute; left: 14px; top: 0; bottom: 0; display: flex; align-items: center; font-size: var(--fs-row); font-weight: var(--fw-med); color: var(--red); pointer-events: none; }
+.sx-row[data-m] .sx-p { color: var(--tx-2); }
+.sx-row[data-m][aria-selected="true"] .sx-p { color: var(--tx-body); }
+::highlight(sx-hit) { color: var(--tx-1); }
+@media (prefers-reduced-motion: reduce) { .sx-list { animation: none; } .sx-row::before { transition: none; } }

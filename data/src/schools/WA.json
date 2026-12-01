@@ -1,0 +1,111 @@
+{
+  "state": "WA",
+  "edits": [
+    { "id": 236948, "name": "University of Washington", "aliases": ["UW", "UDub", "U-Dub", "U Dub", "UWash", "Washington", "UW Seattle", "UW-Seattle", "U of W", "U of Washington", "Univ of Washington", "University of Washington Seattle", "University of Washington-Seattle", "Foster School of Business", "Michael G. Foster School of Business", "Foster", "UW Foster", "Paul G. Allen School", "Allen School", "UW Allen School", "Evans School", "Evans School of Public Policy and Governance", "Jackson School of International Studies", "UW iSchool", "UW Information School", "UW Medicine", "UW School of Medicine", "UW Law", "UW School of Law", "UW School of Dentistry"] },
+    { "id": 236939, "aliases": ["WSU", "Wazzu", "Washington State", "Wash State", "Washington State U", "WSU Pullman", "WSU Vancouver", "Washington State University Vancouver", "WSU Tri-Cities", "Washington State University Tri-Cities", "WSU Spokane", "Washington State University Spokane", "WSU Health Sciences Spokane", "WSU Everett", "Washington State University Everett", "WSU Global Campus", "WSU Global", "WSU Online", "Carson College of Business", "Elson S. Floyd College of Medicine", "WSU College of Medicine", "Murrow College of Communication", "Edward R. Murrow College of Communication", "Voiland College of Engineering", "WSU College of Veterinary Medicine"] },
+    { "id": 237011, "aliases": ["WWU", "Western Washington", "Western", "Western Washington U", "Western Washington State College", "Western Washington State", "Fairhaven College", "Huxley College", "Huxley College of the Environment"] },
+    { "id": 235097, "aliases": ["EWU", "Eastern Washington", "Eastern", "Eastern Washington U", "Eastern Washington State College", "EWU Spokane"] },
+    { "id": 234827, "aliases": ["CWU", "Central Washington", "Central", "Central Washington U", "Central Washington State College"] },
+    { "id": 236595, "aliases": ["Seattle U", "SU", "SeattleU", "Seattle University School of Law", "Seattle U Law", "Albers School of Business and Economics", "Albers School of Business", "Albers", "Cornish College of the Arts", "Cornish", "Cornish at Seattle University", "Cornish College of the Arts at Seattle University"] },
+    { "id": 235316, "aliases": ["Gonzaga", "GU", "Gonzaga Law", "Gonzaga University School of Law", "Gonzaga School of Business Administration", "Gonzaga Spokane", "Zags"] },
+    { "id": 377555, "name": "University of Washington Bothell", "aliases": ["UW Bothell", "UWB", "UW-Bothell", "UW-B", "University of Washington-Bothell"] },
+    { "id": 377564, "name": "University of Washington Tacoma", "aliases": ["UW Tacoma", "UWT", "UW-Tacoma", "UW-T", "University of Washington-Tacoma", "Milgard School of Business"] },
+    { "id": 234669, "aliases": ["BC", "Bellevue", "Bellevue CC", "Bellevue Community College"] },
+    { "id": 235237, "name": "Pierce College", "aliases": ["Pierce", "Pierce CC", "Pierce College Fort Steilacoom", "Pierce Fort Steilacoom", "Pierce College Puyallup", "Pierce Puyallup", "Pierce College Lakewood", "Pierce College District", "Fort Steilacoom Community College"] },
+    { "id": 235343, "aliases": ["GRC", "Green River", "Green River CC", "Green River Community College"] },
+    { "id": 234933, "aliases": ["Clark", "Clark Vancouver", "Clark College Vancouver", "Clark CC"] },
+    { "id": 234979, "aliases": ["CBC", "Columbia Basin", "Columbia Basin CC", "Columbia Basin Community College"] },
+    { "id": 236188, "aliases": ["OC", "Olympic", "Olympic CC", "Olympic Community College", "Olympic Junior College"] },
+    { "id": 236753, "aliases": ["TCC", "Tacoma CC", "Tacoma Community"] },
+    { "id": 235149, "aliases": ["EvCC", "Everett CC", "Everett Community", "Everett Junior College"] },
+    { "id": 236692, "aliases": ["SCC", "Spokane CC", "Spokane Community", "CCS", "Community Colleges of Spokane"] },
+    { "id": 236708, "aliases": ["SFCC", "Spokane Falls", "Spokane Falls CC", "CCS", "Community Colleges of Spokane"] },
+    { "id": 236577, "aliases": ["SPU", "Seattle Pacific", "Seattle Pacific U", "Seattle Pacific College"] },
+    { "id": 235431, "aliases": ["Highline", "Highline CC", "Highline Community College", "HCC"] },
+    { "id": 236513, "aliases": ["Seattle Central", "SCC", "SCCC", "Seattle Central CC", "Seattle Central Community College", "Seattle Colleges"] },
+    { "id": 236656, "aliases": ["SPSCC", "South Puget Sound", "South Puget Sound CC"] },
+    { "id": 236230, "aliases": ["PLU", "Pacific Lutheran", "Pacific Lutheran U"] },
+    { "id": 237109, "aliases": ["YVC", "YVCC", "Yakima Valley", "Yakima Valley CC", "Yakima Valley Community College"] },
+    { "id": 235103, "aliases": ["Edmonds", "EdCC", "Edmonds CC", "Edmonds Community College"] },
+    { "id": 236610, "aliases": ["Shoreline", "Shoreline CC", "Shoreline Community"] },
+    { "id": 237039, "aliases": ["Whatcom", "WCC", "Whatcom CC", "Whatcom Community"] },
+    { "id": 237066, "aliases": ["Whitworth", "Whitworth College"] },
+    { "id": 236887, "aliases": ["WWCC", "Walla Walla CC", "Walla Walla Community"] },
+    { "id": 236638, "aliases": ["SVC", "Skagit Valley", "Skagit", "Skagit Valley CC", "Skagit Valley Community College"] },
+    { "id": 236975, "aliases": ["WVC", "Wenatchee Valley", "Wenatchee Valley CC", "Wenatchee Valley Community College"] },
+    { "id": 235167, "aliases": ["Evergreen", "Evergreen State", "Evergreen State College", "TESC", "Evergreen Tacoma"] },
+    { "id": 235699, "aliases": ["LWTech", "LWIT", "Lake Washington Tech", "Lake Washington Technical College", "Lake Washington"] },
+    { "id": 236328, "aliases": ["Puget Sound", "UPS", "U of Puget Sound", "Univ of Puget Sound", "College of Puget Sound"] },
+    { "id": 236072, "aliases": ["North Seattle", "NSC", "NSCC", "North Seattle CC", "North Seattle Community College", "Seattle Colleges"] },
+    { "id": 235750, "aliases": ["LCC", "Lower Columbia", "Lower Columbia CC", "Lower Columbia Community College"] },
+    { "id": 234951, "aliases": ["CPTC", "Clover Park", "Clover Park Tech", "Clover Park Technical"] },
+    { "id": 234845, "aliases": ["Centralia", "Centralia CC", "Centralia Community College"] },
+    { "id": 234915, "aliases": ["CityU", "City U", "CityU of Seattle", "CityU Seattle", "City University"] },
+    { "id": 234711, "aliases": ["BBCC", "Big Bend", "Big Bend CC"] },
+    { "id": 234696, "aliases": ["BTC", "Bellingham Tech", "Bellingham Technical", "Bellingham Vocational Technical Institute"] },
+    { "id": 236452, "aliases": ["Saint Martin's", "St. Martin's", "St. Martin's University", "SMU", "Saint Martin's College", "St. Martin's College"] },
+    { "id": 439190, "aliases": ["Cascadia", "Cascadia CC", "Cascadia Community College"] },
+    { "id": 236896, "aliases": ["WWU", "Walla Walla U", "Walla Walla College", "WWC"] },
+    { "id": 236504, "aliases": ["South Seattle", "SSC", "SSCC", "South Seattle CC", "South Seattle Community College", "Seattle Colleges"] },
+    { "id": 235671, "aliases": ["Bates", "Bates Tech", "Bates Technical"] },
+    { "id": 236258, "aliases": ["Peninsula", "Peninsula CC", "Peninsula Community College"] },
+    { "id": 235334, "aliases": ["GHC", "Grays Harbor", "Grays Harbor CC"] },
+    { "id": 237057, "aliases": ["Whitman"] },
+    { "id": 236133, "aliases": ["Northwest U", "Northwest", "Northwest College of the Assemblies of God"] },
+    { "id": 235547, "aliases": ["Bastyr", "Bastyr U"] },
+    { "id": 236382, "aliases": ["RTC", "Renton Tech", "Renton Technical"] },
+    { "id": 443410, "aliases": ["DigiPen", "DigiPen Institute", "DigiPen Redmond"] },
+    { "id": 235422, "aliases": ["Heritage", "Heritage College"] },
+    { "id": 245883, "name": "Antioch University Seattle", "aliases": ["Antioch Seattle", "AUS", "Antioch University-Seattle", "Antioch"] },
+    { "id": 487603, "keep": false },
+    { "id": 455406, "aliases": ["PNWU", "Pacific Northwest University", "PNWU College of Osteopathic Medicine", "PNWU-COM"] },
+    { "id": 380377, "aliases": ["NWIC", "Northwest Indian"] },
+    { "id": 368629, "aliases": ["Pima Medical", "PMI", "PMI Seattle", "Pima Medical Institute"] },
+    { "id": 443049, "aliases": ["Faith International", "Faith Seminary", "Faith Evangelical Seminary"] },
+    { "id": 235024, "keep": false },
+    { "id": 441131, "aliases": ["The Seattle School", "Seattle School of Theology and Psychology", "Mars Hill Graduate School", "MHGS"] },
+    { "id": 475200, "keep": false },
+    { "id": 449074, "aliases": ["Pima Medical", "PMI", "PMI Renton", "Pima Medical Institute"] },
+    { "id": 488448, "aliases": ["SFI"] },
+    { "id": 439118, "aliases": ["Carrington", "Carrington College", "Carrington Spokane"] }
+  ],
+  "add": [],
+  "programEdits": [
+    {
+      "id": 236948,
+      "add": [["Information Systems", "B"], ["Operations and Supply Chain Management", "B"], ["International Studies", "B"], ["Business Analytics", "M"], ["Information Management", "M"]],
+      "remove": [["13.0201", "B"], ["13.1099", "B"], ["13.1202", "B"], ["13.1302", "B"], ["13.1303", "B"], ["13.1305", "B"], ["13.1306", "B"], ["13.1307", "B"], ["13.1308", "B"], ["13.1309", "B"], ["13.1314", "B"], ["13.1316", "B"], ["13.1317", "B"], ["13.1318", "B"], ["13.1322", "B"], ["13.1323", "B"], ["13.1324", "B"], ["13.1325", "B"], ["13.1326", "B"], ["13.1328", "B"], ["13.1329", "B"], ["13.1330", "B"], ["13.1331", "B"], ["13.1332", "B"], ["13.1333", "B"], ["13.1335", "B"], ["13.1399", "B"], ["13.1401", "B"], ["14.0601", "B"], ["14.2001", "B"], ["14.2101", "B"], ["14.3401", "B"], ["14.3701", "B"], ["19.0101", "B"], ["19.0901", "B"], ["19.0902", "B"], ["25.0101", "B"], ["31.0301", "B"], ["31.0501", "B"], ["31.0599", "B"], ["50.0408", "B"], ["04.0501", "B"], ["51.0602", "B"], ["51.0904", "B"], ["51.0912", "B"], ["51.2007", "B"], ["51.2306", "B"], ["51.2307", "B"], ["51.2308", "B"], ["51.3101", "B"], ["51.3102", "B"], ["52.0209", "B"], ["09.0701", "B"], ["09.0904", "B"], ["26.0701", "B"], ["14.0601", "M"], ["14.2001", "M"], ["14.2101", "M"], ["14.2301", "M"], ["14.3401", "M"], ["19.0101", "M"], ["19.0901", "M"], ["13.1322", "M"], ["13.1314", "M"], ["14.0601", "D"], ["14.2001", "D"], ["14.2301", "D"], ["14.3401", "D"], ["26.0701", "D"]],
+      "rename": [["45.0603", "Economics"], ["09.0101", "Communication"], ["14.0201", "Aeronautical and Astronautical Engineering"], ["14.0501", "Bioengineering"], ["14.1801", "Materials Science and Engineering"], ["14.3501", "Industrial and Systems Engineering"], ["14.1001", "Electrical and Computer Engineering"], ["03.0301", "Aquatic and Fishery Sciences"], ["40.0601", "Earth and Space Sciences"], ["40.0607", "Oceanography"], ["50.0601", "Cinema and Media Studies"], ["05.0207", "Gender, Women and Sexuality Studies"], ["05.0299", "American Ethnic Studies"], ["11.0105", "Human Centered Design and Engineering"], ["30.7099", "Data Science"], ["51.0201", "Speech and Hearing Sciences"], ["22.0000", "Law, Societies, and Justice"], ["11.0101", "Computer Science and Engineering"], ["27.0303", "Applied and Computational Mathematical Sciences"]]
+    },
+    {
+      "id": 236939,
+      "add": [["Wine and Beverage Business Management", "B"], ["Data Analytics", "B"], ["Landscape Architecture", "B"]],
+      "rename": [["45.0603", "Economics"], ["52.0901", "Hospitality Business Management"], ["09.0909", "Strategic Communication"], ["09.0402", "Journalism and Media Production"], ["11.1003", "Cybersecurity"], ["51.0204", "Speech and Hearing Sciences"], ["15.1001", "Construction Management"], ["14.1001", "Electrical Engineering"], ["14.0901", "Computer Engineering"], ["14.0903", "Software Engineering"], ["14.1801", "Materials Science and Engineering"]]
+    },
+    {
+      "id": 237011,
+      "add": [["Urban Planning and Sustainable Development", "B"], ["Business Analytics", "B"], ["Public Health", "B"], ["Statistics", "B"], ["Women's and Gender Studies", "B"], ["Manufacturing and Supply Chain Management", "B"], ["Business and Sustainability", "B"]],
+      "rename": [["11.0101", "Computer Science"], ["09.0101", "Communication Studies"], ["14.3201", "Plastics and Composites Engineering"], ["30.3201", "Marine and Coastal Science"], ["31.0505", "Kinesiology"], ["03.0209", "Energy Policy and Management"]]
+    },
+    {
+      "id": 235316,
+      "add": [["Finance", "B"], ["Marketing", "B"], ["Management Information Systems", "B"], ["International Business", "B"], ["Human Resource Management", "B"], ["Operations and Supply Chain Management", "B"], ["Entrepreneurship", "B"], ["Leadership Studies", "D"]],
+      "remove": [["52.0213", "D"]],
+      "rename": [["45.0603", "Economics"], ["09.0101", "Communication Studies"], ["09.0402", "Broadcast and Electronic Media Studies"], ["26.0908", "Human Physiology"], ["31.0501", "Kinesiology"], ["52.0101", "Business Administration"], ["14.1001", "Electrical Engineering"], ["14.0901", "Computer Engineering"]]
+    },
+    {
+      "id": 236595,
+      "add": [["Acting and Original Works", "B"], ["Musical Theater", "B"], ["Dance", "B"], ["Performance Production", "B"], ["Art", "B"], ["Design", "B"], ["Illustration", "B"], ["Interaction Design", "B"], ["Interior Architecture", "B"], ["Animation", "B"], ["Game Art", "B"], ["Film", "B"], ["Accounting and Analytics", "M"]],
+      "rename": [["52.1301", "Business Analytics"], ["14.1001", "Electrical Engineering"], ["14.0901", "Computer Engineering"], ["14.0903", "Software Engineering"]]
+    },
+    {
+      "id": 236577,
+      "add": [["Data Science", "B"], ["Philosophy, Politics, and Economics", "B"], ["Neuroscience", "B"]],
+      "rename": [["52.0101", "Business Administration"]]
+    },
+    {
+      "id": 234933,
+      "add": [["Computer Science", "A"], ["Surgical Technology", "A"]]
+    }
+  ]
+}

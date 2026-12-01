@@ -1,0 +1,125 @@
+{
+  "base": 24,
+  "stats": [
+    {
+      "value": "{n:14-29}%",
+      "label": "Est. share of each {role} shift a model can do",
+      "detail": "It is the charting, the inbox and the prior authorizations. The time it saves has already been booked as more patients."
+    },
+    {
+      "value": "{n:41-58}%",
+      "label": "Est. clinic visits charted by an ambient scribe tool",
+      "detail": "The visit note now drafts itself from the room audio. You still sign it, and the signature makes its mistakes yours."
+    },
+    {
+      "value": "−{n:41-58}%",
+      "label": "Modeled medical scribe openings vs 2022",
+      "detail": "Scribing was how pre-health students logged patient-care hours. Programs still require the hours, and the job that supplied them is now a microphone."
+    },
+    {
+      "value": "{n:61-79}%",
+      "label": "Est. outpatient claims coded with no human edit",
+      "detail": "Coding was the healthcare job you could do from home without touching anyone. Software liked it for the same reasons."
+    },
+    {
+      "value": "{n:2-4}.{n:1-9}×",
+      "label": "Est. qualified applicants per {role} seat",
+      "detail": "Healthcare is short of {role} staff and short of the faculty to train them. The shortage has a waitlist."
+    },
+    {
+      "value": "{n:600-1700}",
+      "label": "Est. unpaid clinical hours before licensure",
+      "detail": "Students work full shifts on clinical rotation and pay tuition to be there. It is the only job on the unit with a negative wage."
+    },
+    {
+      "value": "{n:23-39}%",
+      "label": "Est. {role} trainees who left office jobs",
+      "detail": "Clinical work was the field the forecast called safe. Every displaced office worker read the same forecast."
+    },
+    {
+      "value": "−{n:23-39}%",
+      "label": "Modeled cost of a hospital delivery robot vs 2023",
+      "detail": "The bedside half of {role} work is still out of reach. The robots started with the hallway and are working toward the room."
+    },
+    {
+      "value": "−{n:33-51}%",
+      "label": "Modeled new-grad {role} sign-on bonus vs 2022",
+      "detail": "Sign-on money for new graduates shrank once applicants stopped being scarce. What remains comes with a two-year commitment and a repayment clause."
+    },
+    {
+      "value": "{n:90-260}",
+      "label": "Est. applicants per weekday {role} opening",
+      "detail": "Weekday clinic hours with no call are the one {role} posting every applicant wants. The shortage everyone mentions is on nights."
+    },
+    {
+      "value": "{n:4-11}%",
+      "label": "Est. new-grad callback rate with no rotation on site",
+      "detail": "Units hire the students they already watched on rotation. Your clinicals were a semester-long interview at a different hospital."
+    },
+    {
+      "value": "{n:27-44}%",
+      "label": "Est. {role} postings that never close",
+      "detail": "Evergreen {role} postings stay open all year to keep a stack of applicants on hand. Your application is now inventory."
+    },
+    {
+      "value": "{n:83-94}%",
+      "label": "Est. model score on written clinical licensing exams",
+      "detail": "The model clears the written exam and still cannot start an IV. Most of what {degree} majors paid for was the written exam."
+    },
+    {
+      "value": "{n:12-30}",
+      "label": "Est. rooms covered per remote nurse on camera",
+      "detail": "Admissions, discharge teaching and the paperwork now go to one experienced nurse on a screen. The screen covers more rooms than any new {role} hire and never floats to another unit."
+    },
+    {
+      "value": "{n:38-57}%",
+      "label": "Est. patient portal replies drafted by a model",
+      "detail": "Patient messages now get a drafted reply before any clinician opens them. Patients have started thanking the draft."
+    },
+    {
+      "value": "+{n:2-4} yrs",
+      "label": "Est. schooling added to clinical licenses since 2000",
+      "detail": "Several clinical licenses went from a bachelor's to a doctorate while the work stayed at the bedside. Taking a blood pressure now carries doctoral tuition."
+    },
+    {
+      "value": "{n:17-33}%",
+      "label": "Est. {role} shifts filled per diem or by app",
+      "detail": "Open {role} shifts now post to apps where clinicians bid against each other. The lowest bid gets the holiday."
+    },
+    {
+      "value": "{n:84-96}%",
+      "label": "Est. {role} applications a parser reads first",
+      "detail": "A parser checks your license number and keywords before a person reads your clinicals. The most automated step in {role} work is the hiring."
+    },
+    {
+      "value": "{n:2-4} yrs",
+      "label": "Est. years on nights for new {role} hires",
+      "detail": "Day shifts go by seniority, and nobody senior leaves a job software cannot take. That is job security, viewed from the other twelve hours."
+    }
+  ],
+  "locked": [
+    "The {n:3-6} specialties still training new grads, ranked",
+    "{role} tasks software takes next, by year",
+    "Per diem rates for {role}, by quarter",
+    "Your odds at {company} with no rotation",
+    "Program seats open next cycle, by state",
+    "What {role} pays after the bonus clawback",
+    "Where {role} work stays human longest",
+    "Which credential adds most to {role} pay",
+    "Healthcare desk jobs left, and the year each ends",
+    "Roles near {role} that still need a pulse",
+    "Nights-to-days timeline at {company}",
+    "Where {degree} grads landed without a unit"
+  ],
+  "processing": [
+    "Replaying {n:300-900} night shifts with the charting removed",
+    "Routing a prior authorization from one model to another",
+    "Separating the charting from the patient",
+    "Counting tasks that require gloves: most of them",
+    "Checking the program waitlist for an open seat",
+    "Matching clinical rotations to units that hire",
+    "Converting saved charting time into patient volume",
+    "Estimating the day-shift seniority queue",
+    "Measuring how far the delivery robots got down the hallway"
+  ]
+}

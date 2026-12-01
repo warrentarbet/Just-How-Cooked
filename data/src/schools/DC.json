@@ -1,0 +1,65 @@
+{
+  "state": "DC",
+  "edits": [
+    { "id": 131469, "aliases": ["GWU", "GW", "George Washington", "The George Washington University", "Elliott School of International Affairs", "GW Law", "Milken Institute School of Public Health", "Corcoran School of the Arts and Design", "Corcoran College of Art and Design", "GW School of Medicine and Health Sciences", "GW School of Business", "GWSB"] },
+    { "id": 131496, "aliases": ["Georgetown", "GU", "Georgetown U", "SFS", "School of Foreign Service", "Walsh School of Foreign Service", "McDonough School of Business", "Georgetown Law", "GULC", "McCourt School of Public Policy", "Georgetown University Law Center", "Georgetown Law Center", "Georgetown University School of Medicine", "Georgetown Medical School", "Gtown"] },
+    { "id": 131159, "aliases": ["AU", "American", "American U", "Kogod School of Business", "School of International Service", "Washington College of Law", "AU Law", "WCL", "AUWCL", "SIS"] },
+    { "id": 131520, "aliases": ["HU", "Howard", "Howard U", "Howard Law", "Howard University College of Medicine", "Howard University School of Law", "Howard University College of Dentistry"] },
+    { "id": 459994, "name": "Strayer University Online", "aliases": ["Strayer", "Strayer Online", "Strayer University Global Region", "Strayer University"] },
+    { "id": 131283, "aliases": ["CUA", "Catholic University", "Catholic U", "Catholic University of America", "Columbus School of Law", "Busch School of Business", "School of Theology and Religious Studies"] },
+    { "id": 131399, "aliases": ["UDC", "University of DC", "UDC Community College", "UDC Law", "David A. Clarke School of Law", "UDC-CC"] },
+    { "id": 131876, "aliases": ["Trinity Washington", "Trinity DC", "Trinity College Washington DC"] },
+    { "id": 131450, "aliases": ["Gallaudet"] },
+    { "id": 459745, "aliases": ["The Chicago School", "TCSPP", "The Chicago School of Professional Psychology"] },
+    { "id": 131973, "aliases": ["Wesley Seminary", "WTS"] },
+    { "id": 131803, "aliases": ["Strayer", "Strayer University", "Strayer DC", "Strayer University Washington DC"] },
+    { "id": 384412, "name": "University of the Potomac-Washington DC", "aliases": ["UOTP", "University of the Potomac", "Potomac College"] },
+    { "id": 455804, "aliases": ["IWP", "The Institute of World Politics"] },
+    { "id": 131405, "name": "Dominican House of Studies", "aliases": ["DHS", "Pontifical Faculty of the Immaculate Conception"] },
+    { "id": 455813, "aliases": ["John Paul II Institute", "JPII Institute"] }
+  ],
+  "add": [
+    { "name": "National Defense University", "city": "Washington", "aliases": ["NDU", "National War College", "Eisenhower School", "College of Information and Cyberspace"], "programs": [["National Security Strategy", "M"], ["National Resource Strategy", "M"], ["Strategic Information and Cyberspace Studies", "M"]] },
+    { "name": "Inter-American Defense College", "city": "Washington", "aliases": ["IADC", "Colegio Interamericano de Defensa"], "weight": 35, "programs": [["Inter-American Defense and Security", "M"]] }
+  ],
+  "programEdits": [
+    {
+      "id": 131469,
+      "rename": [["51.2299", "Public Health"], ["45.0901", "International Affairs"], ["52.1301", "Business Analytics"], ["11.0802", "Data Science"], ["52.1003", "Organizational Sciences"], ["44.0000", "Human Services and Social Justice"], ["51.0719", "Clinical Research Administration"], ["09.0401", "Journalism and Mass Communication"]]
+    },
+    {
+      "id": 131496,
+      "add": [["Foreign Service", "B"], ["Foreign Service", "M"], ["International Politics", "B"], ["International Political Economy", "B"], ["International History", "B"], ["Culture and Politics", "B"], ["Global Business", "B"], ["Regional and Comparative Studies", "B"], ["Science, Technology and International Affairs", "B"], ["Operations and Analytics", "B"]],
+      "remove": [["45.0901", "B"], ["52.1399", "B"]],
+      "rename": [["45.0603", "Economics"], ["45.1001", "Government"], ["30.0101", "Human Science"], ["51.0701", "Health Care Management and Policy"], ["51.2210", "Global Health"]]
+    },
+    {
+      "id": 131159,
+      "add": [["International Studies", "B"], ["Justice and Law", "B"]],
+      "remove": [["45.0901", "B"], ["43.0104", "B"]],
+      "rename": [["09.0902", "Public Relations and Strategic Communication"], ["50.0601", "Film and Media Arts"], ["10.0203", "Audio Technology"], ["30.7099", "Data Science"], ["43.0104", "Justice, Law and Criminology"]]
+    },
+    {
+      "id": 131520,
+      "add": [["Management", "B"], ["Communication Studies", "B"], ["Theatre Arts", "B"], ["Religion", "M"]],
+      "rename": [["52.1499", "Marketing"], ["43.0104", "Criminology"], ["31.9999", "Leisure Studies"], ["51.0299", "Communication Sciences and Disorders"], ["09.0199", "Communication, Culture and Media Studies"], ["22.0000", "Law"]]
+    },
+    {
+      "id": 131283,
+      "add": [["Canon Law", "M"], ["Canon Law", "D"]],
+      "rename": [["45.1001", "Politics"]]
+    },
+    {
+      "id": 131399,
+      "add": [["Business Administration", "A"], ["Business Administration", "M"], ["Nursing", "A"], ["Nursing", "B"], ["Emergency Medical Services", "A"], ["Engineering Science", "A"], ["Natural Sciences", "A"], ["Law Enforcement", "A"], ["Public Health and Information Technology", "A"], ["Cybersecurity", "B"], ["Computer Engineering", "B"], ["Urban Sustainability", "B"], ["Community Health Sciences", "B"], ["Administration of Justice", "B"], ["Clinical Mental Health Counseling", "M"], ["Early Childhood Education", "M"], ["Elementary Education", "M"], ["Cybersecurity", "M"], ["Social Work", "M"], ["Urban Sustainability", "M"], ["Urban Agriculture", "M"]],
+      "remove": [["52.0299", "A"], ["52.0299", "M"], ["52.0401", "A"], ["52.0407", "A"], ["15.1204", "A"], ["52.2001", "B"], ["43.0203", "A"], ["50.0409", "B"], ["51.3203", "*"], ["51.0908", "B"], ["11.0101", "B"], ["45.0601", "B"], ["03.0104", "B"], ["51.2211", "B"], ["22.0000", "B"], ["52.1499", "B"], ["09.0102", "B"], ["40.0801", "B"], ["52.0202", "B"], ["51.0203", "B"], ["50.1004", "B"], ["45.1201", "*"], ["01.0103", "M"], ["27.0399", "M"], ["26.0911", "M"], ["42.2801", "M"], ["13.9999", "M"], ["44.0401", "M"], ["23.1304", "M"], ["22.9999", "A"]],
+      "rename": [["15.0801", "Aviation Maintenance Technology"], ["52.0299", "Business Management"], ["52.0999", "Hospitality and Tourism Management"], ["24.0101", "Liberal Studies"], ["15.0399", "Electrical Engineering"], ["09.0702", "Digital Media"], ["19.0701", "Human Development"], ["30.1901", "Nutrition and Dietetics"], ["13.0403", "Adult Education"], ["43.0112", "Homeland Security"], ["13.1299", "Teaching"], ["14.0901", "Computer Science and Engineering"], ["14.0903", "Computer Science and Engineering"], ["13.0410", "Urban Leadership and Entrepreneurship"]]
+    },
+    {
+      "id": 131876,
+      "add": [["Criminal Justice", "B"], ["Human Relations", "B"], ["Social Work", "B"], ["Radiography", "A"], ["Radiography", "B"]],
+      "remove": [["52.0301", "B"], ["51.2208", "M"], ["43.0103", "B"], ["13.0401", "M"], ["13.0408", "M"], ["52.1001", "*"], ["51.1599", "M"], ["52.0206", "M"], ["51.3802", "M"], ["51.3203", "M"], ["13.1205", "M"], ["45.0101", "B"]],
+      "rename": [["09.0900", "Strategic Communication and Public Relations"], ["42.2803", "Clinical Mental Health Counseling"], ["13.0101", "Community Education"], ["51.0001", "Health Services"], ["45.0901", "Global Affairs"], ["09.0401", "Journalism and Media Studies"], ["09.0102", "Journalism and Media Studies"], ["52.0213", "Leadership and Organizational Management"], ["45.1001", "Politics and Policy"]]
+    }
+  ]
+}

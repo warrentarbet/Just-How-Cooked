@@ -1,0 +1,117 @@
+{
+  "base": 65,
+  "stats": [
+    {
+      "value": "{n:58-74}%",
+      "label": "Est. tier-one {role} tickets closed by a model",
+      "detail": "Password resets, lockouts and mapped drives now go to a chat window. It resets the password, closes its own ticket and rates itself five stars."
+    },
+    {
+      "value": "−{n:27-43}%",
+      "label": "Modeled help desk openings vs 2022",
+      "detail": "Help desk was the ground floor of almost every {role} career. The building now starts on the second floor."
+    },
+    {
+      "value": "{n:260-680}",
+      "label": "Est. certified applicants per {role} opening",
+      "detail": "Most of them hold the same three certifications with a plus sign in the name. The plus was supposed to be the advantage."
+    },
+    {
+      "value": "{n:64-81}%",
+      "label": "Est. {role} alerts triaged by a model first",
+      "detail": "Alert triage was the junior night shift in every security operations center. The model works nights and has never asked for shift differential."
+    },
+    {
+      "value": "−{n:7-15}%",
+      "label": "Modeled real starting {role} pay vs 2021",
+      "detail": "Starting {role} pay is now benchmarked against software that covers weekends. You were going to ask for weekends."
+    },
+    {
+      "value": "{n:3-6}×",
+      "label": "Modeled in-house vs managed service cost per seat",
+      "detail": "A managed service bills per laptop per month. The in-house {role} seat is the only line in the IT budget that asks for a raise."
+    },
+    {
+      "value": "{n:3-5}",
+      "label": "Est. certs listed on junior {role} postings",
+      "detail": "Hardware, networking, security and cloud, each with its own exam fee and proctor. The starting {role} salary assumes you paid for them yourself."
+    },
+    {
+      "value": "{n:18-34} mo",
+      "label": "Projected time to automate tier-one support",
+      "detail": "Shorter than one laptop refresh cycle. The laptops you image this year will outlast the {role} job of imaging them."
+    },
+    {
+      "value": "{n:2-4} yrs",
+      "label": "Est. experience required at {role} entry level",
+      "detail": "Entry-level {role} postings want production experience and a history of change windows. The homelab in your closet is read as a hobby."
+    },
+    {
+      "value": "{n:2-3}.{n:1-9}×",
+      "label": "Est. endpoints supported per {role} vs 2022",
+      "detail": "Every new laptop now enrolls itself, patches itself and reports to one console. The console has one {role}, who was hired before you."
+    },
+    {
+      "value": "{n:16-29} mo",
+      "label": "Est. shelf life of {role} exam material",
+      "detail": "The {role} certification renews every three years for a fee. The material on the exam expires sooner, and nobody refunds the difference."
+    },
+    {
+      "value": "{n:2-4}.{n:1-9}%",
+      "label": "Est. reply rate on cold {role} applications",
+      "detail": "The rest get an auto-reply confirming receipt. In ticketing terms, the {role} application is open and unassigned."
+    },
+    {
+      "value": "{n:24-41}%",
+      "label": "Est. on-site {role} work moved to gig dispatch",
+      "detail": "The part of {role} work that needs hands now goes to dispatch apps paying per ticket. Per ticket means the drive is unpaid."
+    },
+    {
+      "value": "{n:72-89}%",
+      "label": "Est. {role} resumes filtered by cert keywords",
+      "detail": "The filter on {role} resumes checks for exam codes. It cannot score calming an executive whose laptop quit ten minutes before a board call."
+    },
+    {
+      "value": "{n:21-38}%",
+      "label": "Est. sysadmin postings retitled platform engineer",
+      "detail": "The new title treats servers as code, and a model writes most of the code. The {role} posting still wants five years of writing it by hand."
+    },
+    {
+      "value": "{n:46-64}%",
+      "label": "Est. {role} postings asking for AI ops tooling",
+      "detail": "The {role} posting wants someone who can automate tier-one support. Tier-one support was the posting."
+    },
+    {
+      "value": "{n:19-34}%",
+      "label": "Est. {role} applicants leaving automated jobs",
+      "detail": "Office workers displaced by software are retraining as {role} hires to support it. The software that replaced them is now their best reference."
+    },
+    {
+      "value": "{n:61-79}%",
+      "label": "Est. audit evidence now collected automatically",
+      "detail": "Compliance audits used to mean a week of screenshots and overtime for a junior {role}. The audit platform now takes them hourly, and the auditors stopped asking for a person."
+    }
+  ],
+  "locked": [
+    "Certs worth the exam fee, ranked by callbacks",
+    "Tier-one IT seats at {company}, by quarter",
+    "{role} tasks still done on site, ranked",
+    "The quarter tier-one support goes fully automated",
+    "IT specialties still taking juniors, by headcount",
+    "{school} grads in IT, by title and salary",
+    "Your fastest path off the help desk, in months",
+    "Homelab projects that hiring managers actually open",
+    "Security roles with more openings than applicants",
+    "The salary floor for on-site IT, by metro"
+  ],
+  "processing": [
+    "Resetting {n:300-900} passwords that will be forgotten by Friday",
+    "Triaging {n:900-3000} overnight alerts: shift differential $0",
+    "Checking your certs for expiry dates",
+    "Escalating your application to tier two: queue full",
+    "Patching {n:200-800} servers: change approved by a script",
+    "Reading the runbook: it runs itself",
+    "Checking the server room for tasks that need hands",
+    "Turning it off and on again: automated"
+  ]
+}

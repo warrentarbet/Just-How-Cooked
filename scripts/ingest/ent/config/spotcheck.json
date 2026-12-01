@@ -1,0 +1,3232 @@
+{
+ "about": "Hand review of role mappings. sample: the 110 heaviest titles of the role index (top), 140 more in the order of the SHA-1 of their normalized title (random), and the next 80 in that order (fresh), which were judged only after the fixes and so estimate the index as it stands. Each pass records the occupation and level that were judged and the verdict: right, debatable (another occupation is as defensible, or the title does not say enough) or wrong. titles_spotcheck.py joins the passes with the current mapping; a title whose mapping changed since it was last judged shows as not reviewed.",
+ "passes": [
+  {
+   "name": "first pass",
+   "date": "2026-11-30",
+   "note": "after the first set of overrides and the sales and design family rules",
+   "verdicts": {
+    "Cybersecurity Analyst": {
+     "sample": "top",
+     "soc": "15-1212",
+     "seniority": "mid",
+     "confidence": 0.97,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Electrician": {
+     "sample": "top",
+     "soc": "47-2111",
+     "seniority": "mid",
+     "confidence": 0.97,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Graphic Designer": {
+     "sample": "top",
+     "soc": "27-1024",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Marketing Manager": {
+     "sample": "top",
+     "soc": "11-2021",
+     "seniority": "lead",
+     "confidence": 0.97,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Mechanical Engineer": {
+     "sample": "top",
+     "soc": "17-2141",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Product Manager": {
+     "sample": "top",
+     "soc": "15-1299",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "no SOC occupation is product management"
+    },
+    "Registered Nurse": {
+     "sample": "top",
+     "soc": "29-1141",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Research Assistant": {
+     "sample": "top",
+     "soc": "19-4021",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "field not given"
+    },
+    "Software Engineer": {
+     "sample": "top",
+     "soc": "15-1252",
+     "seniority": "mid",
+     "confidence": 0.97,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Teacher": {
+     "sample": "top",
+     "soc": "25-2021",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "grade not given"
+    },
+    "Account Executive": {
+     "sample": "top",
+     "soc": "41-3091",
+     "seniority": "mid",
+     "confidence": 0.85,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Marketing Intern": {
+     "sample": "top",
+     "soc": "13-1161",
+     "seniority": "intern",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Mechanical Engineering Intern": {
+     "sample": "top",
+     "soc": "17-2141",
+     "seniority": "intern",
+     "confidence": 0.781,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Sales Representative": {
+     "sample": "top",
+     "soc": "41-4012",
+     "seniority": "mid",
+     "confidence": 0.85,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Software Engineer Intern": {
+     "sample": "top",
+     "soc": "15-1252",
+     "seniority": "intern",
+     "confidence": 0.781,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Associate Product Manager": {
+     "sample": "top",
+     "soc": "15-1299",
+     "seniority": "entry",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "as Product Manager"
+    },
+    "Electrical Engineer": {
+     "sample": "top",
+     "soc": "17-2071",
+     "seniority": "mid",
+     "confidence": 0.866,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "IT Support Specialist": {
+     "sample": "top",
+     "soc": "15-1232",
+     "seniority": "mid",
+     "confidence": 0.97,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Physician Assistant": {
+     "sample": "top",
+     "soc": "29-1071",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Business Development Representative": {
+     "sample": "top",
+     "soc": "41-3091",
+     "seniority": "mid",
+     "confidence": 0.85,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Cybersecurity Intern": {
+     "sample": "top",
+     "soc": "15-1212",
+     "seniority": "intern",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Data Analyst": {
+     "sample": "top",
+     "soc": "15-2051",
+     "seniority": "mid",
+     "confidence": 0.85,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Engineering Intern": {
+     "sample": "top",
+     "soc": "17-2141",
+     "seniority": "intern",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "discipline not given"
+    },
+    "HVAC Technician": {
+     "sample": "top",
+     "soc": "49-9021",
+     "seniority": "mid",
+     "confidence": 0.866,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Laboratory Technician": {
+     "sample": "top",
+     "soc": "19-4021",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "biological, chemical or clinical laboratory not given"
+    },
+    "Marketing Coordinator": {
+     "sample": "top",
+     "soc": "13-1161",
+     "seniority": "mid",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Nurse Practitioner": {
+     "sample": "top",
+     "soc": "29-1171",
+     "seniority": "mid",
+     "confidence": 0.957,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Product Manager Intern": {
+     "sample": "top",
+     "soc": "15-1299",
+     "seniority": "intern",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "as Product Manager"
+    },
+    "Sales Development Representative": {
+     "sample": "top",
+     "soc": "41-3091",
+     "seniority": "mid",
+     "confidence": 0.85,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Apprentice Electrician": {
+     "sample": "top",
+     "soc": "47-2111",
+     "seniority": "entry",
+     "confidence": 0.781,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Civil Engineer": {
+     "sample": "top",
+     "soc": "17-2051",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Data Scientist": {
+     "sample": "top",
+     "soc": "15-2051",
+     "seniority": "mid",
+     "confidence": 0.97,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "IT Intern": {
+     "sample": "top",
+     "soc": "15-1232",
+     "seniority": "intern",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "IT interns do support work, but the title does not say"
+    },
+    "Investment Banking Analyst": {
+     "sample": "top",
+     "soc": "13-2051",
+     "seniority": "mid",
+     "confidence": 0.957,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "occupation right; analyst is the entry rank in investment banking and the level read was mid"
+    },
+    "Medical Assistant": {
+     "sample": "top",
+     "soc": "31-9092",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "New Grad Software Engineer": {
+     "sample": "top",
+     "soc": "15-1252",
+     "seniority": "entry",
+     "confidence": 0.781,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Physician": {
+     "sample": "top",
+     "soc": "29-1215",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "specialty not given"
+    },
+    "Product Designer": {
+     "sample": "top",
+     "soc": "15-1255",
+     "seniority": "mid",
+     "confidence": 0.85,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Research Scientist": {
+     "sample": "top",
+     "soc": "19-1042",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "field not given"
+    },
+    "Sales Intern": {
+     "sample": "top",
+     "soc": "41-3091",
+     "seniority": "intern",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "UX Designer": {
+     "sample": "top",
+     "soc": "15-1255",
+     "seniority": "mid",
+     "confidence": 0.97,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Clinical Research Coordinator": {
+     "sample": "top",
+     "soc": "11-9121",
+     "seniority": "mid",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Electrical Engineering Intern": {
+     "sample": "top",
+     "soc": "17-2071",
+     "seniority": "intern",
+     "confidence": 0.781,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Elementary School Teacher": {
+     "sample": "top",
+     "soc": "25-2021",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Financial Analyst": {
+     "sample": "top",
+     "soc": "13-2051",
+     "seniority": "mid",
+     "confidence": 0.97,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Graphic Design Intern": {
+     "sample": "top",
+     "soc": "27-1024",
+     "seniority": "intern",
+     "confidence": 0.957,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Help Desk Technician": {
+     "sample": "top",
+     "soc": "15-1232",
+     "seniority": "mid",
+     "confidence": 0.97,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Marketing Specialist": {
+     "sample": "top",
+     "soc": "13-1161",
+     "seniority": "mid",
+     "confidence": 0.957,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Plumber": {
+     "sample": "top",
+     "soc": "47-2152",
+     "seniority": "mid",
+     "confidence": 0.97,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Research Associate": {
+     "sample": "top",
+     "soc": "19-4021",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "field not given"
+    },
+    "Tutor": {
+     "sample": "top",
+     "soc": "25-3041",
+     "seniority": "mid",
+     "confidence": 0.781,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Aerospace Engineer": {
+     "sample": "top",
+     "soc": "17-2011",
+     "seniority": "mid",
+     "confidence": 0.957,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Cloud Engineer": {
+     "sample": "top",
+     "soc": "15-1252",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "software developers or network and systems administrators"
+    },
+    "Customer Success Manager": {
+     "sample": "top",
+     "soc": "41-3091",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "sales or account service"
+    },
+    "Investment Banking Summer Analyst": {
+     "sample": "top",
+     "soc": "13-2051",
+     "seniority": "intern",
+     "confidence": 0.957,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Medical Scribe": {
+     "sample": "top",
+     "soc": "31-9094",
+     "seniority": "mid",
+     "confidence": 0.957,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "New Graduate Registered Nurse": {
+     "sample": "top",
+     "soc": "29-1141",
+     "seniority": "entry",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Undergraduate Research Assistant": {
+     "sample": "top",
+     "soc": "19-4021",
+     "seniority": "intern",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "field not given"
+    },
+    "Welder": {
+     "sample": "top",
+     "soc": "51-4121",
+     "seniority": "mid",
+     "confidence": 0.866,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Account Manager": {
+     "sample": "top",
+     "soc": "41-3091",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "sales or account service"
+    },
+    "Accountant": {
+     "sample": "top",
+     "soc": "13-2011",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Automotive Technician": {
+     "sample": "top",
+     "soc": "49-3023",
+     "seniority": "mid",
+     "confidence": 0.781,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Cashier": {
+     "sample": "top",
+     "soc": "41-2011",
+     "seniority": "mid",
+     "confidence": 0.957,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Certified Nursing Assistant": {
+     "sample": "top",
+     "soc": "31-1131",
+     "seniority": "mid",
+     "confidence": 0.781,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Chemical Engineer": {
+     "sample": "top",
+     "soc": "17-2041",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Customer Service Representative": {
+     "sample": "top",
+     "soc": "43-4051",
+     "seniority": "mid",
+     "confidence": 0.97,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Data Analyst Intern": {
+     "sample": "top",
+     "soc": "15-2051",
+     "seniority": "intern",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Entry Level Mechanical Engineer": {
+     "sample": "top",
+     "soc": "17-2141",
+     "seniority": "entry",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "High School Teacher": {
+     "sample": "top",
+     "soc": "25-2031",
+     "seniority": "mid",
+     "confidence": 0.866,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Journalist": {
+     "sample": "top",
+     "soc": "27-3023",
+     "seniority": "mid",
+     "confidence": 0.957,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Junior Graphic Designer": {
+     "sample": "top",
+     "soc": "27-1024",
+     "seniority": "entry",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Machine Learning Engineer": {
+     "sample": "top",
+     "soc": "15-1252",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "software developers or data scientists"
+    },
+    "Maintenance Technician": {
+     "sample": "top",
+     "soc": "49-9071",
+     "seniority": "mid",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Management Consultant": {
+     "sample": "top",
+     "soc": "13-1111",
+     "seniority": "mid",
+     "confidence": 0.866,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Marketing Associate": {
+     "sample": "top",
+     "soc": "13-1161",
+     "seniority": "mid",
+     "confidence": 0.866,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Pharmacist": {
+     "sample": "top",
+     "soc": "29-1051",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Physical Therapist": {
+     "sample": "top",
+     "soc": "29-1123",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Policy Analyst": {
+     "sample": "top",
+     "soc": "19-3094",
+     "seniority": "mid",
+     "confidence": 0.85,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Production Assistant": {
+     "sample": "top",
+     "soc": "27-2012",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "an entry set job that SOC files with producers and directors"
+    },
+    "Research Intern": {
+     "sample": "top",
+     "soc": "19-4021",
+     "seniority": "intern",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "field not given"
+    },
+    "Retail Sales Associate": {
+     "sample": "top",
+     "soc": "41-2031",
+     "seniority": "mid",
+     "confidence": 0.866,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Software Developer": {
+     "sample": "top",
+     "soc": "15-1252",
+     "seniority": "mid",
+     "confidence": 0.957,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "UI/UX Designer": {
+     "sample": "top",
+     "soc": "15-1255",
+     "seniority": "mid",
+     "confidence": 0.97,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Video Editor": {
+     "sample": "top",
+     "soc": "27-4032",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Civil Engineering Intern": {
+     "sample": "top",
+     "soc": "17-2051",
+     "seniority": "intern",
+     "confidence": 0.866,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Digital Marketing Specialist": {
+     "sample": "top",
+     "soc": "13-1161",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Information Security Analyst": {
+     "sample": "top",
+     "soc": "15-1212",
+     "seniority": "mid",
+     "confidence": 0.957,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Pharmacy Technician": {
+     "sample": "top",
+     "soc": "29-2052",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "SOC Analyst": {
+     "sample": "top",
+     "soc": "15-1212",
+     "seniority": "mid",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "AI Engineer": {
+     "sample": "top",
+     "soc": "15-1252",
+     "seniority": "mid",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Accounting Intern": {
+     "sample": "top",
+     "soc": "13-2011",
+     "seniority": "intern",
+     "confidence": 0.866,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Attorney": {
+     "sample": "top",
+     "soc": "23-1011",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Data Engineer": {
+     "sample": "top",
+     "soc": "15-1243",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "database architects, software developers or data scientists"
+    },
+    "Data Science Intern": {
+     "sample": "top",
+     "soc": "15-2051",
+     "seniority": "intern",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "DevOps Engineer": {
+     "sample": "top",
+     "soc": "15-1252",
+     "seniority": "mid",
+     "confidence": 0.85,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Emergency Medical Technician": {
+     "sample": "top",
+     "soc": "29-2042",
+     "seniority": "mid",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Engineering Co-op": {
+     "sample": "top",
+     "soc": "17-2141",
+     "seniority": "intern",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "discipline not given"
+    },
+    "Entry Level Electrical Engineer": {
+     "sample": "top",
+     "soc": "17-2071",
+     "seniority": "entry",
+     "confidence": 0.866,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Finance Intern": {
+     "sample": "top",
+     "soc": "13-2051",
+     "seniority": "intern",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Healthcare Administrator": {
+     "sample": "top",
+     "soc": "11-9111",
+     "seniority": "mid",
+     "confidence": 0.866,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Product Design Intern": {
+     "sample": "top",
+     "soc": "15-1255",
+     "seniority": "intern",
+     "confidence": 0.213,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Reporter": {
+     "sample": "top",
+     "soc": "27-3023",
+     "seniority": "mid",
+     "confidence": 0.957,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Resident Physician": {
+     "sample": "top",
+     "soc": "29-1215",
+     "seniority": "entry",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "specialty not given"
+    },
+    "Sales Manager": {
+     "sample": "top",
+     "soc": "11-2022",
+     "seniority": "lead",
+     "confidence": 0.957,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Server": {
+     "sample": "top",
+     "soc": "35-3031",
+     "seniority": "mid",
+     "confidence": 0.866,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Social Media Manager": {
+     "sample": "top",
+     "soc": "13-1161",
+     "seniority": "mid",
+     "confidence": 0.85,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Special Education Teacher": {
+     "sample": "top",
+     "soc": "25-2056",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "grade not given"
+    },
+    "Substitute Teacher": {
+     "sample": "top",
+     "soc": "25-3031",
+     "seniority": "mid",
+     "confidence": 0.781,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Teaching Assistant": {
+     "sample": "top",
+     "soc": "25-9044",
+     "seniority": "mid",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "college or K-12 not given"
+    },
+    "UX Design Intern": {
+     "sample": "top",
+     "soc": "15-1255",
+     "seniority": "intern",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Office Assistant": {
+     "sample": "random",
+     "soc": "43-9061",
+     "seniority": "mid",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "HR Advisor": {
+     "sample": "random",
+     "soc": "13-1071",
+     "seniority": "mid",
+     "confidence": 0.781,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Dialysis Nurse": {
+     "sample": "random",
+     "soc": "29-1141",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Home Health Aide": {
+     "sample": "random",
+     "soc": "31-1121",
+     "seniority": "mid",
+     "confidence": 0.957,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Critical Care Physician": {
+     "sample": "random",
+     "soc": "29-1229",
+     "seniority": "mid",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "OT Security Engineer": {
+     "sample": "random",
+     "soc": "15-1212",
+     "seniority": "mid",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Hospitality Intern": {
+     "sample": "random",
+     "soc": "25-1011",
+     "seniority": "intern",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "wrong",
+     "note": "resolved to business teachers; a hotel management track"
+    },
+    "UX Content Strategist": {
+     "sample": "random",
+     "soc": "13-1161",
+     "seniority": "mid",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "marketing specialists, writers or interface designers"
+    },
+    "Surgical Sales Representative": {
+     "sample": "random",
+     "soc": "41-4012",
+     "seniority": "mid",
+     "confidence": 0.4,
+     "method": "suffix",
+     "verdict": "debatable",
+     "note": "technical products (41-4011) fits better than 41-4012"
+    },
+    "Intelligence Officer": {
+     "sample": "random",
+     "soc": "55-1019",
+     "seniority": "mid",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "wrong",
+     "note": "resolved to a military code with no civilian data; the civilian intelligence occupation is 33-3021"
+    },
+    "Tax Manager": {
+     "sample": "random",
+     "soc": "13-2011",
+     "seniority": "lead",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Senior Treasury Analyst": {
+     "sample": "random",
+     "soc": "13-2051",
+     "seniority": "senior",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Vice President of Legal": {
+     "sample": "random",
+     "soc": "23-1011",
+     "seniority": "executive",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Communications Specialist": {
+     "sample": "random",
+     "soc": "27-3031",
+     "seniority": "mid",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Digital Product Owner": {
+     "sample": "random",
+     "soc": "15-1299",
+     "seniority": "mid",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "as Product Manager"
+    },
+    "Team Assistant": {
+     "sample": "random",
+     "soc": "13-2051",
+     "seniority": "mid",
+     "confidence": 0.356,
+     "method": "grams",
+     "verdict": "wrong",
+     "note": "resolved from its words to financial analysts; an administrative assistant"
+    },
+    "Museum Educator": {
+     "sample": "random",
+     "soc": "25-4012",
+     "seniority": "mid",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "curators or teachers"
+    },
+    "Plumbing Engineer": {
+     "sample": "random",
+     "soc": "17-2141",
+     "seniority": "mid",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Platform Product Manager": {
+     "sample": "random",
+     "soc": "15-1299",
+     "seniority": "mid",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "as Product Manager"
+    },
+    "Bulldozer Operator": {
+     "sample": "random",
+     "soc": "53-7199",
+     "seniority": "mid",
+     "confidence": 0.304,
+     "method": "exact",
+     "verdict": "wrong",
+     "note": "resolved to material moving workers, all other; construction equipment operators"
+    },
+    "Director of Special Education": {
+     "sample": "random",
+     "soc": "11-9031",
+     "seniority": "lead",
+     "confidence": 0.362,
+     "method": "suffix",
+     "verdict": "wrong",
+     "note": "preschool and daycare administrators instead of K-12 administrators"
+    },
+    "R&D Tax Credit Analyst": {
+     "sample": "random",
+     "soc": "13-2041",
+     "seniority": "mid",
+     "confidence": 0.291,
+     "method": "suffix",
+     "verdict": "wrong",
+     "note": "the words credit analyst are a false match; tax accounting"
+    },
+    "Employee Benefits Attorney": {
+     "sample": "random",
+     "soc": "23-1011",
+     "seniority": "mid",
+     "confidence": 0.842,
+     "method": "suffix",
+     "verdict": "right",
+     "note": ""
+    },
+    "Drafter": {
+     "sample": "random",
+     "soc": "17-3011",
+     "seniority": "mid",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Municipal Engineer": {
+     "sample": "random",
+     "soc": "17-2051",
+     "seniority": "mid",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Border Patrol Agent": {
+     "sample": "random",
+     "soc": "33-3051",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Senior Admissions Counselor": {
+     "sample": "random",
+     "soc": "21-1012",
+     "seniority": "senior",
+     "confidence": 0.957,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Production Editor": {
+     "sample": "random",
+     "soc": "27-3041",
+     "seniority": "mid",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "IT Architect": {
+     "sample": "random",
+     "soc": "15-1252",
+     "seniority": "mid",
+     "confidence": 0.304,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "software developers or network architects"
+    },
+    "Family Medicine Physician": {
+     "sample": "random",
+     "soc": "29-1215",
+     "seniority": "mid",
+     "confidence": 0.957,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Associate Account Manager": {
+     "sample": "random",
+     "soc": "11-2022",
+     "seniority": "entry",
+     "confidence": 0.213,
+     "method": "exact",
+     "verdict": "wrong",
+     "note": "sales managers; should follow Account Manager"
+    },
+    "Polymer Chemist": {
+     "sample": "random",
+     "soc": "19-2031",
+     "seniority": "mid",
+     "confidence": 0.781,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Hardware Validation Engineer": {
+     "sample": "random",
+     "soc": "17-2112",
+     "seniority": "mid",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "industrial engineers (validation) or hardware engineers"
+    },
+    "Financial Planner": {
+     "sample": "random",
+     "soc": "13-2052",
+     "seniority": "mid",
+     "confidence": 0.866,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Canvasser": {
+     "sample": "random",
+     "soc": "43-4111",
+     "seniority": "mid",
+     "confidence": 0.304,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "interviewers or door-to-door workers"
+    },
+    "Product Management Co-op": {
+     "sample": "random",
+     "soc": "15-1299",
+     "seniority": "intern",
+     "confidence": 0.304,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "as Product Manager"
+    },
+    "Clinical Laboratory Manager": {
+     "sample": "random",
+     "soc": "29-2011",
+     "seniority": "lead",
+     "confidence": 0.781,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "laboratory technologists or health services managers"
+    },
+    "Import/Export Coordinator": {
+     "sample": "random",
+     "soc": "43-5011",
+     "seniority": "mid",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Entity Management Specialist": {
+     "sample": "random",
+     "soc": "15-1252",
+     "seniority": "mid",
+     "confidence": 0.362,
+     "method": "suffix",
+     "verdict": "wrong",
+     "note": "the words management specialist led to software developers; corporate paralegal work"
+    },
+    "Energy Policy Analyst": {
+     "sample": "random",
+     "soc": "19-2041",
+     "seniority": "mid",
+     "confidence": 0.169,
+     "method": "suffix",
+     "verdict": "wrong",
+     "note": "environmental scientists; should follow Policy Analyst"
+    },
+    "Senior Product Data Scientist": {
+     "sample": "random",
+     "soc": "15-2051",
+     "seniority": "senior",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Counterterrorism Analyst": {
+     "sample": "random",
+     "soc": "15-2051",
+     "seniority": "mid",
+     "confidence": 0.17,
+     "method": "grams",
+     "verdict": "wrong",
+     "note": "resolved from its words to data scientists; intelligence analysts"
+    },
+    "Courier": {
+     "sample": "random",
+     "soc": "43-5021",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Senior NLP Engineer": {
+     "sample": "random",
+     "soc": "15-1252",
+     "seniority": "senior",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Ticket Sales Representative": {
+     "sample": "random",
+     "soc": "41-4012",
+     "seniority": "mid",
+     "confidence": 0.362,
+     "method": "suffix",
+     "verdict": "debatable",
+     "note": "sells a service, so 41-3091 fits better than 41-4012"
+    },
+    "Computer Programmer": {
+     "sample": "random",
+     "soc": "15-1251",
+     "seniority": "mid",
+     "confidence": 0.866,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Pickering Fellow": {
+     "sample": "random",
+     "soc": "29-1229",
+     "seniority": "mid",
+     "confidence": 0.259,
+     "method": "grams",
+     "verdict": "wrong",
+     "note": "the word fellow led to physicians; a foreign service fellowship"
+    },
+    "Senior Game Designer": {
+     "sample": "random",
+     "soc": "15-1255",
+     "seniority": "senior",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Strategic Advisor": {
+     "sample": "random",
+     "soc": "13-1111",
+     "seniority": "mid",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Clinical Nurse Specialist": {
+     "sample": "random",
+     "soc": "29-1141",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Teaching Resident": {
+     "sample": "random",
+     "soc": "29-1229",
+     "seniority": "entry",
+     "confidence": 0.356,
+     "method": "grams",
+     "verdict": "wrong",
+     "note": "the word resident led to physicians; a teacher in a residency year"
+    },
+    "Ad Operations Manager": {
+     "sample": "random",
+     "soc": "13-1161",
+     "seniority": "lead",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "marketing specialists or advertising managers"
+    },
+    "Game Writer": {
+     "sample": "random",
+     "soc": "27-3043",
+     "seniority": "mid",
+     "confidence": 0.304,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "HR Generalist": {
+     "sample": "random",
+     "soc": "13-1071",
+     "seniority": "mid",
+     "confidence": 0.957,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Launch Engineer": {
+     "sample": "random",
+     "soc": "17-2112",
+     "seniority": "mid",
+     "confidence": 0.304,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "automotive launch (industrial) or aerospace launch"
+    },
+    "Front Desk Agent": {
+     "sample": "random",
+     "soc": "43-4081",
+     "seniority": "mid",
+     "confidence": 0.781,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Sommelier": {
+     "sample": "random",
+     "soc": "35-3031",
+     "seniority": "mid",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "IAM Engineer": {
+     "sample": "random",
+     "soc": "15-1252",
+     "seniority": "mid",
+     "confidence": 0.304,
+     "method": "exact",
+     "verdict": "wrong",
+     "note": "software developers; identity and access management is security work"
+    },
+    "Fulfillment Manager": {
+     "sample": "random",
+     "soc": "11-3071",
+     "seniority": "lead",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Medical Physicist": {
+     "sample": "random",
+     "soc": "19-2012",
+     "seniority": "mid",
+     "confidence": 0.304,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Derivatives Trader": {
+     "sample": "random",
+     "soc": "41-3031",
+     "seniority": "mid",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Chief Investment Officer": {
+     "sample": "random",
+     "soc": "11-3031",
+     "seniority": "executive",
+     "confidence": 0.781,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Perception Engineer": {
+     "sample": "random",
+     "soc": "15-1252",
+     "seniority": "mid",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Senior Accountant": {
+     "sample": "random",
+     "soc": "13-2011",
+     "seniority": "senior",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Marketing Technology Manager": {
+     "sample": "random",
+     "soc": "11-2021",
+     "seniority": "lead",
+     "confidence": 0.304,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Stage Manager": {
+     "sample": "random",
+     "soc": "27-2012",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "New Grad Machine Learning Engineer": {
+     "sample": "random",
+     "soc": "15-1252",
+     "seniority": "entry",
+     "confidence": 0.304,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Replenishment Analyst": {
+     "sample": "random",
+     "soc": "15-1252",
+     "seniority": "mid",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "wrong",
+     "note": "software developers; inventory planning"
+    },
+    "Principal UX Designer": {
+     "sample": "random",
+     "soc": "15-1255",
+     "seniority": "lead",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Aircraft Structures Mechanic": {
+     "sample": "random",
+     "soc": "49-3011",
+     "seniority": "mid",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Senior QA Engineer": {
+     "sample": "random",
+     "soc": "15-1253",
+     "seniority": "senior",
+     "confidence": 0.781,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Organizational Development Specialist": {
+     "sample": "random",
+     "soc": "19-3032",
+     "seniority": "mid",
+     "confidence": 0.304,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "industrial-organizational psychologists or training specialists"
+    },
+    "People Operations Coordinator": {
+     "sample": "random",
+     "soc": "13-1071",
+     "seniority": "mid",
+     "confidence": 0.85,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Technical Account Manager": {
+     "sample": "random",
+     "soc": "41-9031",
+     "seniority": "mid",
+     "confidence": 0.213,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "sales engineers or user support"
+    },
+    "Head of AI": {
+     "sample": "random",
+     "soc": "11-3021",
+     "seniority": "executive",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Fact Checker": {
+     "sample": "random",
+     "soc": "43-9199",
+     "seniority": "mid",
+     "confidence": 0.213,
+     "method": "exact",
+     "verdict": "wrong",
+     "note": "office support, all other; editorial verification"
+    },
+    "Marketing Director": {
+     "sample": "random",
+     "soc": "11-2021",
+     "seniority": "lead",
+     "confidence": 0.781,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Senior HR Manager": {
+     "sample": "random",
+     "soc": "11-3121",
+     "seniority": "lead",
+     "confidence": 0.866,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Child Life Specialist": {
+     "sample": "random",
+     "soc": "39-9011",
+     "seniority": "mid",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "wrong",
+     "note": "childcare workers; child life specialists are social workers in hospitals"
+    },
+    "Senior UI Designer": {
+     "sample": "random",
+     "soc": "15-1255",
+     "seniority": "senior",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Retail Sales Consultant": {
+     "sample": "random",
+     "soc": "41-2031",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Patient Navigator": {
+     "sample": "random",
+     "soc": "29-2099",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Acoustics Engineer": {
+     "sample": "random",
+     "soc": "17-2141",
+     "seniority": "mid",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Shift Supervisor": {
+     "sample": "random",
+     "soc": "35-1012",
+     "seniority": "lead",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Family Nurse Practitioner": {
+     "sample": "random",
+     "soc": "29-1171",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Private Equity Associate": {
+     "sample": "random",
+     "soc": "13-2051",
+     "seniority": "mid",
+     "confidence": 0.866,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Airline Pilot": {
+     "sample": "random",
+     "soc": "53-2011",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Senior Sales Representative": {
+     "sample": "random",
+     "soc": "41-4012",
+     "seniority": "senior",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Bakery Manager": {
+     "sample": "random",
+     "soc": "41-1011",
+     "seniority": "lead",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Residence Life Coordinator": {
+     "sample": "random",
+     "soc": "39-9041",
+     "seniority": "mid",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Supply Chain Leadership Development Program": {
+     "sample": "random",
+     "soc": "13-1081",
+     "seniority": "entry",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Territory Manager": {
+     "sample": "random",
+     "soc": "11-2022",
+     "seniority": "mid",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "a field seller with a manager title"
+    },
+    "SOX Analyst": {
+     "sample": "random",
+     "soc": "13-2011",
+     "seniority": "mid",
+     "confidence": 0.957,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Chief Financial Officer": {
+     "sample": "random",
+     "soc": "11-3031",
+     "seniority": "executive",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Claims Processor": {
+     "sample": "random",
+     "soc": "43-9041",
+     "seniority": "mid",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "SEO Content Writer": {
+     "sample": "random",
+     "soc": "27-3043",
+     "seniority": "mid",
+     "confidence": 0.635,
+     "method": "suffix",
+     "verdict": "right",
+     "note": ""
+    },
+    "Abatement Technician": {
+     "sample": "random",
+     "soc": "47-4041",
+     "seniority": "mid",
+     "confidence": 0.356,
+     "method": "grams",
+     "verdict": "right",
+     "note": ""
+    },
+    "Lactation Consultant": {
+     "sample": "random",
+     "soc": "21-1091",
+     "seniority": "mid",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Foodservice Sales Representative": {
+     "sample": "random",
+     "soc": "41-4012",
+     "seniority": "mid",
+     "confidence": 0.4,
+     "method": "suffix",
+     "verdict": "right",
+     "note": ""
+    },
+    "SIEM Engineer": {
+     "sample": "random",
+     "soc": "15-1299",
+     "seniority": "mid",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "wrong",
+     "note": "computer occupations, all other; security monitoring"
+    },
+    "Coastal Engineer": {
+     "sample": "random",
+     "soc": "17-2199",
+     "seniority": "mid",
+     "confidence": 0.304,
+     "method": "exact",
+     "verdict": "wrong",
+     "note": "engineers, all other; coastal engineering is civil engineering"
+    },
+    "Business Reporter": {
+     "sample": "random",
+     "soc": "27-3023",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Story Editor": {
+     "sample": "random",
+     "soc": "27-3041",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Spa Attendant": {
+     "sample": "random",
+     "soc": "39-3093",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Financial Advisor Intern": {
+     "sample": "random",
+     "soc": "13-2052",
+     "seniority": "intern",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Loss Prevention Manager": {
+     "sample": "random",
+     "soc": "11-9199",
+     "seniority": "lead",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Attending Physician": {
+     "sample": "random",
+     "soc": "29-1229",
+     "seniority": "mid",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "specialty not given"
+    },
+    "Recreational Therapist": {
+     "sample": "random",
+     "soc": "29-1125",
+     "seniority": "mid",
+     "confidence": 0.957,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "JavaScript Developer": {
+     "sample": "random",
+     "soc": "15-1252",
+     "seniority": "mid",
+     "confidence": 0.781,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Internal Communications Specialist": {
+     "sample": "random",
+     "soc": "27-3031",
+     "seniority": "mid",
+     "confidence": 0.866,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Sourcing Analyst": {
+     "sample": "random",
+     "soc": "13-1081",
+     "seniority": "mid",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "logisticians or purchasing agents"
+    },
+    "Strategic Planning Manager": {
+     "sample": "random",
+     "soc": "13-1111",
+     "seniority": "lead",
+     "confidence": 0.304,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Business Development Manager": {
+     "sample": "random",
+     "soc": "11-2021",
+     "seniority": "lead",
+     "confidence": 0.213,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "marketing managers, sales managers or sales representatives"
+    },
+    "Level Designer": {
+     "sample": "random",
+     "soc": "27-1014",
+     "seniority": "mid",
+     "confidence": 0.304,
+     "method": "exact",
+     "verdict": "wrong",
+     "note": "animators; level design is game design"
+    },
+    "Junior Business Intelligence Analyst": {
+     "sample": "random",
+     "soc": "15-2051",
+     "seniority": "entry",
+     "confidence": 0.781,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Master Plumber": {
+     "sample": "random",
+     "soc": "47-2152",
+     "seniority": "senior",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Desktop Support Technician": {
+     "sample": "random",
+     "soc": "15-1232",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Credit Risk Analyst": {
+     "sample": "random",
+     "soc": "13-2041",
+     "seniority": "mid",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Director of Content Marketing": {
+     "sample": "random",
+     "soc": "11-2021",
+     "seniority": "lead",
+     "confidence": 0.866,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Amgen Scholar": {
+     "sample": "random",
+     "soc": "19-1042",
+     "seniority": "mid",
+     "confidence": 0.254,
+     "method": "grams",
+     "verdict": "wrong",
+     "note": "occupation defensible; an undergraduate program read as mid level"
+    },
+    "AI Agent Engineer": {
+     "sample": "random",
+     "soc": "15-1252",
+     "seniority": "mid",
+     "confidence": 0.866,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Compliance Program Manager": {
+     "sample": "random",
+     "soc": "15-1299",
+     "seniority": "mid",
+     "confidence": 0.213,
+     "method": "exact",
+     "verdict": "wrong",
+     "note": "computer occupations, all other; compliance officers"
+    },
+    "Workforce Management Analyst": {
+     "sample": "random",
+     "soc": "15-2051",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "data scientists overstates a scheduling analyst"
+    },
+    "Master Technician": {
+     "sample": "random",
+     "soc": "49-3023",
+     "seniority": "senior",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Solar Installer": {
+     "sample": "random",
+     "soc": "47-2231",
+     "seniority": "mid",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Delivery Driver": {
+     "sample": "random",
+     "soc": "53-3031",
+     "seniority": "mid",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Associate Account Executive": {
+     "sample": "random",
+     "soc": "41-3091",
+     "seniority": "entry",
+     "confidence": 0.7,
+     "method": "family r",
+     "verdict": "right",
+     "note": ""
+    },
+    "Entomologist": {
+     "sample": "random",
+     "soc": "19-1023",
+     "seniority": "mid",
+     "confidence": 0.428,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Insulation Installer": {
+     "sample": "random",
+     "soc": "47-2131",
+     "seniority": "mid",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Game Developer Intern": {
+     "sample": "random",
+     "soc": "15-1252",
+     "seniority": "intern",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Marketing Designer": {
+     "sample": "random",
+     "soc": "27-1024",
+     "seniority": "mid",
+     "confidence": 0.866,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Museum Director": {
+     "sample": "random",
+     "soc": "25-4012",
+     "seniority": "lead",
+     "confidence": 0.174,
+     "method": "grams",
+     "verdict": "right",
+     "note": ""
+    },
+    "IT Systems Engineer": {
+     "sample": "random",
+     "soc": "15-1252",
+     "seniority": "mid",
+     "confidence": 0.304,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "software developers or systems administrators"
+    },
+    "General Ledger Accountant": {
+     "sample": "random",
+     "soc": "13-2011",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Compliance Intern": {
+     "sample": "random",
+     "soc": "13-1041",
+     "seniority": "intern",
+     "confidence": 0.636,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Optometrist": {
+     "sample": "random",
+     "soc": "29-1041",
+     "seniority": "mid",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Order Management Specialist": {
+     "sample": "random",
+     "soc": "13-1111",
+     "seniority": "mid",
+     "confidence": 0.225,
+     "method": "suffix",
+     "verdict": "wrong",
+     "note": "the words management specialist led to management analysts; order clerks"
+    },
+    "Associate Product Owner": {
+     "sample": "random",
+     "soc": "15-1299",
+     "seniority": "entry",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "as Product Manager"
+    },
+    "Chief Accountant": {
+     "sample": "random",
+     "soc": "13-2011",
+     "seniority": "executive",
+     "confidence": 0.967,
+     "method": "exact",
+     "verdict": "wrong",
+     "note": "occupation right; chief accountant read as executive, it is a lead accountant"
+    },
+    "Diplomatic Security Special Agent": {
+     "sample": "random",
+     "soc": "33-3021",
+     "seniority": "mid",
+     "confidence": 0.291,
+     "method": "suffix",
+     "verdict": "right",
+     "note": ""
+    }
+   }
+  },
+  {
+   "name": "second pass",
+   "date": "2026-11-30",
+   "note": "after the fixes that followed the first pass: every sampled title whose mapping changed was judged again, and 80 titles never looked at before (the next 80 in SHA-1 order, sample fresh) were judged once on the final mapping",
+   "verdicts": {
+    "Investment Banking Analyst": {
+     "sample": "top",
+     "soc": "13-2051",
+     "seniority": "entry",
+     "confidence": 0.97,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Hospitality Intern": {
+     "sample": "random",
+     "soc": "11-9081",
+     "seniority": "intern",
+     "confidence": 0.6,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "no single occupation for a hospitality intern; lodging managers is a judgement"
+    },
+    "Intelligence Officer": {
+     "sample": "random",
+     "soc": "33-3021",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "an officer is not an analyst, but 33-3021 is the civilian intelligence occupation"
+    },
+    "Team Assistant": {
+     "sample": "random",
+     "soc": "43-6014",
+     "seniority": "mid",
+     "confidence": 0.85,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Bulldozer Operator": {
+     "sample": "random",
+     "soc": "47-2073",
+     "seniority": "mid",
+     "confidence": 0.97,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Director of Special Education": {
+     "sample": "random",
+     "soc": "11-9032",
+     "seniority": "lead",
+     "confidence": 0.85,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "R&D Tax Credit Analyst": {
+     "sample": "random",
+     "soc": "13-2011",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Associate Account Manager": {
+     "sample": "random",
+     "soc": "41-3091",
+     "seniority": "entry",
+     "confidence": 0.75,
+     "method": "override of core title",
+     "verdict": "debatable",
+     "note": "follows Account Manager, itself a judgement call"
+    },
+    "Entity Management Specialist": {
+     "sample": "random",
+     "soc": "23-2011",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "paralegal work by judgement"
+    },
+    "Energy Policy Analyst": {
+     "sample": "random",
+     "soc": "19-3094",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Counterterrorism Analyst": {
+     "sample": "random",
+     "soc": "33-3021",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Pickering Fellow": {
+     "sample": "random",
+     "soc": "19-3094",
+     "seniority": "entry",
+     "confidence": 0.5,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "no occupation for a foreign service fellow"
+    },
+    "Teaching Resident": {
+     "sample": "random",
+     "soc": "25-2021",
+     "seniority": "entry",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "grade not given"
+    },
+    "IAM Engineer": {
+     "sample": "random",
+     "soc": "15-1212",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Replenishment Analyst": {
+     "sample": "random",
+     "soc": "13-1081",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Organizational Development Specialist": {
+     "sample": "random",
+     "soc": "13-1151",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Technical Account Manager": {
+     "sample": "random",
+     "soc": "41-3091",
+     "seniority": "mid",
+     "confidence": 0.7,
+     "method": "override of head title",
+     "verdict": "debatable",
+     "note": "sales representative or sales engineer"
+    },
+    "Fact Checker": {
+     "sample": "random",
+     "soc": "27-3041",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "editors or proofreaders"
+    },
+    "Child Life Specialist": {
+     "sample": "random",
+     "soc": "21-1021",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "social workers or therapists, all other"
+    },
+    "SIEM Engineer": {
+     "sample": "random",
+     "soc": "15-1212",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Coastal Engineer": {
+     "sample": "random",
+     "soc": "17-2051",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Business Development Manager": {
+     "sample": "random",
+     "soc": "41-3091",
+     "seniority": "mid",
+     "confidence": 0.6,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "an individual seller or a sales manager"
+    },
+    "Level Designer": {
+     "sample": "random",
+     "soc": "15-1255",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Amgen Scholar": {
+     "sample": "random",
+     "soc": "19-4021",
+     "seniority": "intern",
+     "confidence": 0.6,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "level right; field of the research not given"
+    },
+    "Compliance Program Manager": {
+     "sample": "random",
+     "soc": "13-1041",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Order Management Specialist": {
+     "sample": "random",
+     "soc": "43-4151",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "Chief Accountant": {
+     "sample": "random",
+     "soc": "13-2011",
+     "seniority": "lead",
+     "confidence": 0.931,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Forensic Accounting Intern": {
+     "sample": "fresh",
+     "soc": "13-2011",
+     "seniority": "intern",
+     "confidence": 0.7412,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Occupational Therapist": {
+     "sample": "fresh",
+     "soc": "29-1122",
+     "seniority": "mid",
+     "confidence": 0.931,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Structured Finance Analyst": {
+     "sample": "fresh",
+     "soc": "13-2051",
+     "seniority": "mid",
+     "confidence": 0.7412,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Manufacturers Representative": {
+     "sample": "fresh",
+     "soc": "41-4012",
+     "seniority": "mid",
+     "confidence": 0.7412,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Electrical Engineering Technician": {
+     "sample": "fresh",
+     "soc": "17-3023",
+     "seniority": "mid",
+     "confidence": 0.927,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Developer Product Manager": {
+     "sample": "fresh",
+     "soc": "15-1299",
+     "seniority": "mid",
+     "confidence": 0.7,
+     "method": "override of head title",
+     "verdict": "debatable",
+     "note": "as Product Manager"
+    },
+    "Embryologist": {
+     "sample": "fresh",
+     "soc": "19-1029",
+     "seniority": "mid",
+     "confidence": 0.266,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Thermal Engineer": {
+     "sample": "fresh",
+     "soc": "17-2141",
+     "seniority": "mid",
+     "confidence": 0.854,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Organic Chemist": {
+     "sample": "fresh",
+     "soc": "19-2031",
+     "seniority": "mid",
+     "confidence": 0.927,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Payroll Accountant": {
+     "sample": "fresh",
+     "soc": "13-2011",
+     "seniority": "mid",
+     "confidence": 0.931,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Transfer Pricing Associate": {
+     "sample": "fresh",
+     "soc": "13-2011",
+     "seniority": "mid",
+     "confidence": 0.7412,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Quantitative Trading Intern": {
+     "sample": "fresh",
+     "soc": "13-2099",
+     "seniority": "intern",
+     "confidence": 0.2567,
+     "method": "grams",
+     "verdict": "right",
+     "note": ""
+    },
+    "Claims Adjuster": {
+     "sample": "fresh",
+     "soc": "13-1031",
+     "seniority": "mid",
+     "confidence": 0.931,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Mediator": {
+     "sample": "fresh",
+     "soc": "23-1022",
+     "seniority": "mid",
+     "confidence": 0.854,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Advisory Intern": {
+     "sample": "fresh",
+     "soc": "13-1111",
+     "seniority": "intern",
+     "confidence": 0.5,
+     "method": "family guard",
+     "verdict": "debatable",
+     "note": "management analysts or accountants (Big 4 advisory)"
+    },
+    "Electrical Engineering Manager": {
+     "sample": "fresh",
+     "soc": "11-9041",
+     "seniority": "lead",
+     "confidence": 0.632,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Contract Recruiter": {
+     "sample": "fresh",
+     "soc": "13-1071",
+     "seniority": "mid",
+     "confidence": 0.7412,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Trade Marketing Manager": {
+     "sample": "fresh",
+     "soc": "11-2021",
+     "seniority": "lead",
+     "confidence": 0.78,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Front Desk Supervisor": {
+     "sample": "fresh",
+     "soc": "11-9081",
+     "seniority": "lead",
+     "confidence": 0.632,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "lodging managers or first-line supervisors of office support"
+    },
+    "Supply Chain Planner": {
+     "sample": "fresh",
+     "soc": "13-1081",
+     "seniority": "mid",
+     "confidence": 0.632,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Associate Program Manager": {
+     "sample": "fresh",
+     "soc": "13-1082",
+     "seniority": "entry",
+     "confidence": 0.85,
+     "method": "override of core title",
+     "verdict": "right",
+     "note": ""
+    },
+    "Civil Designer": {
+     "sample": "fresh",
+     "soc": "17-2051",
+     "seniority": "mid",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "civil engineers or civil drafters"
+    },
+    "Media Relations Manager": {
+     "sample": "fresh",
+     "soc": "27-3031",
+     "seniority": "lead",
+     "confidence": 0.7412,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Corporate Lawyer": {
+     "sample": "fresh",
+     "soc": "23-1011",
+     "seniority": "mid",
+     "confidence": 0.7412,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Laboratory Scientist": {
+     "sample": "fresh",
+     "soc": "19-1042",
+     "seniority": "mid",
+     "confidence": 0.214,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "medical scientists or clinical laboratory technologists"
+    },
+    "Assistant Trader": {
+     "sample": "fresh",
+     "soc": "41-3031",
+     "seniority": "entry",
+     "confidence": 0.266,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Ceramic Artist": {
+     "sample": "fresh",
+     "soc": "27-1012",
+     "seniority": "mid",
+     "confidence": 0.632,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Paid Search Manager": {
+     "sample": "fresh",
+     "soc": "13-1161",
+     "seniority": "lead",
+     "confidence": 0.927,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Environmental Field Technician": {
+     "sample": "fresh",
+     "soc": "19-4042",
+     "seniority": "mid",
+     "confidence": 0.347,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Operations Consultant": {
+     "sample": "fresh",
+     "soc": "15-2031",
+     "seniority": "mid",
+     "confidence": 0.347,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "operations research analysts or management analysts"
+    },
+    "Tax Director": {
+     "sample": "fresh",
+     "soc": "13-2011",
+     "seniority": "lead",
+     "confidence": 0.347,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Supervising Attorney": {
+     "sample": "fresh",
+     "soc": "23-1011",
+     "seniority": "mid",
+     "confidence": 0.7412,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "occupation right; a supervising attorney reads as mid"
+    },
+    "Physical Therapy Aide": {
+     "sample": "fresh",
+     "soc": "31-2022",
+     "seniority": "mid",
+     "confidence": 0.931,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Scaffolder": {
+     "sample": "fresh",
+     "soc": "47-2061",
+     "seniority": "mid",
+     "confidence": 0.5,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "construction laborers or carpenters"
+    },
+    "Legal Operations Analyst": {
+     "sample": "fresh",
+     "soc": "13-1111",
+     "seniority": "mid",
+     "confidence": 0.6,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "management analysts by judgement"
+    },
+    "Zoologist": {
+     "sample": "fresh",
+     "soc": "19-1023",
+     "seniority": "mid",
+     "confidence": 0.931,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Choir Director": {
+     "sample": "fresh",
+     "soc": "27-2041",
+     "seniority": "lead",
+     "confidence": 0.931,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Electrical Contractor": {
+     "sample": "fresh",
+     "soc": "47-2111",
+     "seniority": "mid",
+     "confidence": 0.75,
+     "method": "override",
+     "verdict": "debatable",
+     "note": "electricians or construction managers"
+    },
+    "Senior Tax Accountant": {
+     "sample": "fresh",
+     "soc": "13-2011",
+     "seniority": "senior",
+     "confidence": 0.927,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Paralegal Intern": {
+     "sample": "fresh",
+     "soc": "23-2011",
+     "seniority": "intern",
+     "confidence": 0.97,
+     "method": "override of core title",
+     "verdict": "right",
+     "note": ""
+    },
+    "Strategic Account Manager": {
+     "sample": "fresh",
+     "soc": "41-3091",
+     "seniority": "mid",
+     "confidence": 0.7,
+     "method": "override of head title",
+     "verdict": "debatable",
+     "note": "as Account Manager"
+    },
+    "Shift Manager": {
+     "sample": "fresh",
+     "soc": "41-1011",
+     "seniority": "lead",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "retail or food service supervisors"
+    },
+    "Private Equity Principal": {
+     "sample": "fresh",
+     "soc": "13-2051",
+     "seniority": "lead",
+     "confidence": 0.7412,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Political Analyst": {
+     "sample": "fresh",
+     "soc": "19-3094",
+     "seniority": "mid",
+     "confidence": 0.7412,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Legislative Assistant": {
+     "sample": "fresh",
+     "soc": "23-2099",
+     "seniority": "mid",
+     "confidence": 0.347,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "legal support workers or administrative assistants"
+    },
+    "Petroleum Engineer": {
+     "sample": "fresh",
+     "soc": "17-2171",
+     "seniority": "mid",
+     "confidence": 0.931,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Water Treatment Operator": {
+     "sample": "fresh",
+     "soc": "51-8031",
+     "seniority": "mid",
+     "confidence": 0.931,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Associate Data Scientist": {
+     "sample": "fresh",
+     "soc": "15-2051",
+     "seniority": "entry",
+     "confidence": 0.97,
+     "method": "override of core title",
+     "verdict": "right",
+     "note": ""
+    },
+    "Fashion Stylist": {
+     "sample": "fresh",
+     "soc": "27-1022",
+     "seniority": "mid",
+     "confidence": 0.927,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "stylists are not designers, though O*NET lists the title there"
+    },
+    "Rotational Product Manager": {
+     "sample": "fresh",
+     "soc": "15-1299",
+     "seniority": "entry",
+     "confidence": 0.75,
+     "method": "override of core title",
+     "verdict": "debatable",
+     "note": "as Product Manager"
+    },
+    "Product Engineer": {
+     "sample": "fresh",
+     "soc": "17-2141",
+     "seniority": "mid",
+     "confidence": 0.347,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "mechanical, industrial or other engineers"
+    },
+    "Big Data Engineer": {
+     "sample": "fresh",
+     "soc": "15-1243",
+     "seniority": "mid",
+     "confidence": 0.7,
+     "method": "override of head title",
+     "verdict": "debatable",
+     "note": "as Data Engineer"
+    },
+    "Art Conservator": {
+     "sample": "fresh",
+     "soc": "25-4013",
+     "seniority": "mid",
+     "confidence": 0.931,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Academic Program Director": {
+     "sample": "fresh",
+     "soc": "11-9033",
+     "seniority": "lead",
+     "confidence": 0.269,
+     "method": "suffix",
+     "verdict": "right",
+     "note": ""
+    },
+    "Plant Breeder": {
+     "sample": "fresh",
+     "soc": "19-1013",
+     "seniority": "mid",
+     "confidence": 0.931,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Information Security Manager": {
+     "sample": "fresh",
+     "soc": "11-3021",
+     "seniority": "lead",
+     "confidence": 0.266,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Hospital CEO": {
+     "sample": "fresh",
+     "soc": "11-1011",
+     "seniority": "executive",
+     "confidence": 0.543,
+     "method": "suffix",
+     "verdict": "right",
+     "note": ""
+    },
+    "Market Research Analyst": {
+     "sample": "fresh",
+     "soc": "13-1161",
+     "seniority": "mid",
+     "confidence": 0.931,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Medical Interpreter": {
+     "sample": "fresh",
+     "soc": "27-3091",
+     "seniority": "mid",
+     "confidence": 0.931,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Financial Advisor Trainee": {
+     "sample": "fresh",
+     "soc": "13-2052",
+     "seniority": "entry",
+     "confidence": 0.632,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Backend Engineer": {
+     "sample": "fresh",
+     "soc": "15-1252",
+     "seniority": "mid",
+     "confidence": 0.854,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Tax Intern": {
+     "sample": "fresh",
+     "soc": "13-2011",
+     "seniority": "intern",
+     "confidence": 0.78,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Equipment Technician": {
+     "sample": "fresh",
+     "soc": "49-3042",
+     "seniority": "mid",
+     "confidence": 0.185,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "kind of equipment not given"
+    },
+    "Pharmacy Manager": {
+     "sample": "fresh",
+     "soc": "29-1051",
+     "seniority": "lead",
+     "confidence": 0.78,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Head of Data": {
+     "sample": "fresh",
+     "soc": "11-3021",
+     "seniority": "executive",
+     "confidence": 0.347,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Applications Engineer": {
+     "sample": "fresh",
+     "soc": "17-2141",
+     "seniority": "mid",
+     "confidence": 0.214,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "mechanical engineers or sales engineers"
+    },
+    "VP of AI": {
+     "sample": "fresh",
+     "soc": "11-3021",
+     "seniority": "executive",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Junior Game Developer": {
+     "sample": "fresh",
+     "soc": "15-1252",
+     "seniority": "entry",
+     "confidence": 0.632,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Farmworker": {
+     "sample": "fresh",
+     "soc": "45-2092",
+     "seniority": "mid",
+     "confidence": 0.347,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Failure Analysis Engineer": {
+     "sample": "fresh",
+     "soc": "17-2112",
+     "seniority": "mid",
+     "confidence": 0.185,
+     "method": "exact",
+     "verdict": "debatable",
+     "note": "industrial, materials or electronics engineers"
+    },
+    "Computational Biologist": {
+     "sample": "fresh",
+     "soc": "19-1029",
+     "seniority": "mid",
+     "confidence": 0.78,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "School Librarian": {
+     "sample": "fresh",
+     "soc": "25-4022",
+     "seniority": "mid",
+     "confidence": 0.931,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "NPI Engineer": {
+     "sample": "fresh",
+     "soc": "17-2112",
+     "seniority": "mid",
+     "confidence": 0.541,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Tech Transactions Attorney": {
+     "sample": "fresh",
+     "soc": "23-1011",
+     "seniority": "mid",
+     "confidence": 0.71,
+     "method": "suffix",
+     "verdict": "right",
+     "note": ""
+    },
+    "Economic Consultant": {
+     "sample": "fresh",
+     "soc": "19-3011",
+     "seniority": "mid",
+     "confidence": 0.854,
+     "method": "override",
+     "verdict": "right",
+     "note": ""
+    },
+    "ETL Developer": {
+     "sample": "fresh",
+     "soc": "15-1252",
+     "seniority": "mid",
+     "confidence": 0.78,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Senior Strategy Associate": {
+     "sample": "fresh",
+     "soc": "13-1111",
+     "seniority": "senior",
+     "confidence": 0.214,
+     "method": "exact",
+     "verdict": "right",
+     "note": ""
+    },
+    "Parks and Recreation Director": {
+     "sample": "fresh",
+     "soc": "11-9072",
+     "seniority": "lead",
+     "confidence": 0.543,
+     "method": "suffix",
+     "verdict": "right",
+     "note": ""
+    },
+    "Business Development Intern": {
+     "sample": "fresh",
+     "soc": "41-3091",
+     "seniority": "intern",
+     "confidence": 0.7,
+     "method": "family rule",
+     "verdict": "debatable",
+     "note": "sales representatives by the family rule"
+    },
+    "Story Analyst": {
+     "sample": "fresh",
+     "soc": "27-3041",
+     "seniority": "mid",
+     "confidence": 0.098,
+     "method": "grams",
+     "verdict": "right",
+     "note": ""
+    }
+   }
+  }
+ ]
+}

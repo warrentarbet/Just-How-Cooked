@@ -1,0 +1,107 @@
+[
+  {
+    "min": 0,
+    "max": 14,
+    "label": "Raw",
+    "lines": [
+      "Not cooked. This result has been flagged for review as unusual.",
+      "{role} is still a job a person does. The model has confirmed you are a person.",
+      "The software wants this job less than you do. That is the entire finding.",
+      "Raw. The least common result we issue, and the one we revise most often.",
+      "You are not cooked. Note the date.",
+      "Your odds are good enough that people will assume you had a referral.",
+      "{school}, {degree}, {role}. For once the parts fit.",
+      "No product does this job yet. There is a waitlist."
+    ]
+  },
+  {
+    "min": 15,
+    "max": 29,
+    "label": "Rare",
+    "lines": [
+      "You are in better shape than most people who took this. Most people who took this are not in good shape.",
+      "{role} is still a human job. The model has it on a watch list.",
+      "You will probably get hired. The model declines to estimate for how long.",
+      "Good odds. Not good enough to stop checking.",
+      "Mostly intact. The parts of {role} that are going are the parts you were going to learn on.",
+      "The door is open. It is narrower than the one your professors used.",
+      "Your competition is still mostly people. That is becoming a luxury.",
+      "Employers still need people like you. The model estimates slightly fewer of them each quarter."
+    ]
+  },
+  {
+    "min": 30,
+    "max": 44,
+    "label": "Medium Rare",
+    "lines": [
+      "Employable through {n:2027-2029}. After that, the model stops guessing.",
+      "You are up against everyone with your degree, and a subscription that costs less than your phone plan.",
+      "Better than a coin flip. The coin is being retrained.",
+      "Your application will be read. Not first by a person.",
+      "Year one of {role} is what the tools do best. Years two through five look fine, if you can skip year one.",
+      "You meet the requirements. The requirements are being rewritten.",
+      "Still out of the software's range. The range is moving.",
+      "Lightly cooked. Most of that is the market. The rest is the market's opinion of {degree}."
+    ]
+  },
+  {
+    "min": 45,
+    "max": 59,
+    "label": "Medium",
+    "lines": [
+      "Even odds. You and the software are tied, and only one of you needs health insurance.",
+      "Roughly half of {role} work is now a product feature, with release notes.",
+      "Halfway. The direction is not in question.",
+      "Fifty-fifty, and the other fifty has a free tier.",
+      "Your resume is fine. So are the {n:300-700} others in the same pile.",
+      "Half the job is safe. Nobody can tell you which half, including your manager.",
+      "A degree in {degree} still buys the first interview. It no longer buys the second.",
+      "The job will still exist when you get there. It will be smaller and expect more.",
+      "You will be considered. Considered is the word used in the form email."
+    ]
+  },
+  {
+    "min": 60,
+    "max": 74,
+    "label": "Medium Well",
+    "lines": [
+      "Still hireable. The word doing the work there is “still”.",
+      "You are competing on price with something that does not eat.",
+      "A degree in {degree} is a fine degree. Fine the way a 2019 laptop is fine.",
+      "{role} openings exist. They now say AI-assisted in the title and less in the salary field.",
+      "At current pace, the model gives this path {n:14-30} months. It advises against a gap year.",
+      "You are well qualified for a job that is getting smaller while you watch.",
+      "The interview is still with a person. That person has been asked to justify the headcount."
+    ]
+  },
+  {
+    "min": 75,
+    "max": 89,
+    "label": "Well Done",
+    "lines": [
+      "Well done. Not the compliment.",
+      "There is still a job here. It belongs to someone who already has it.",
+      "The tasks that made {role} an entry-level job are now a setting.",
+      "A degree in {degree} has been reclassified from qualification to context.",
+      "The remaining openings want five years of experience with tools that are eighteen months old.",
+      "Your best way in is through someone who already works there. The model recommends having met them in 2019.",
+      "The model has seen this application before. About {n:900-4000} times this month."
+    ]
+  },
+  {
+    "min": 90,
+    "max": 100,
+    "label": "Charred",
+    "lines": [
+      "There is no tier above this. We checked.",
+      "The job still exists. It has an API now.",
+      "Your application would be screened by the software that does the job.",
+      "{role} is a job title in the way switchboard operator is a job title.",
+      "The role now costs less per month than your commute to it.",
+      "Charred. The model reran it out of courtesy. Same number.",
+      "A degree in {degree} prepared you for this job. So did the training data.",
+      "There is no bright side. The model looked.",
+      "Past done. The model has no further notes."
+    ]
+  }
+]

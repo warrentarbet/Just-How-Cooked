@@ -1,0 +1,31 @@
+.rs-proc { position: relative; flex: 1 1 auto; display: flex; flex-direction: column; width: 100%; max-width: 600px; min-height: 0; margin: 0 auto; padding: var(--sp-5) var(--gutter) 0; animation: ui-fade var(--d-step) var(--ease-std) backwards; }
+.rs-proc-q { flex: 0 0 auto; height: calc(var(--lh-prompt) * 2); overflow: hidden; font-size: var(--fs-prompt); line-height: var(--lh-prompt); font-weight: var(--fw-med); letter-spacing: var(--tr-tight); color: var(--tx-1); text-wrap: balance; outline: none; }
+.rs-proc-q > i, .rs-proc-sub > i { font-style: normal; color: var(--tx-4); }
+.rs-proc-sub { flex: 0 0 auto; margin-top: var(--sp-2); font-size: var(--fs-hint); line-height: 18px; color: var(--tx-3); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rs-proc-bar { flex: 0 0 auto; position: relative; height: 2px; margin-top: var(--sp-4); border-radius: 1px; background: var(--line); overflow: hidden; }
+.rs-proc-bar > i { position: absolute; inset: 0; background: var(--red); box-shadow: 0 0 8px var(--ember); transform-origin: left center; animation: ui-grow-x calc(var(--d-line) * 7) linear backwards; }
+.rs-lines { flex: 0 0 auto; display: flex; flex-direction: column; gap: var(--sp-3); margin-top: var(--sp-4); contain: content; }
+.rs-line { display: grid; grid-template-columns: 44px minmax(0, 1fr) 12px; column-gap: 10px; align-items: start; animation: ui-rise 240ms var(--ease-expo) backwards; animation-delay: calc(var(--i) * var(--d-line)); }
+.rs-line > time { font-family: var(--mono); font-size: var(--fs-meta); line-height: 18px; color: var(--tx-4); }
+.rs-line > span { font-size: 13px; line-height: 18px; color: var(--tx-2); animation: rs-dim 1ms linear both; animation-delay: calc((var(--i) + 1) * var(--d-line)); }
+.rs-st { position: relative; height: 18px; }
+.rs-st::before { content: ""; position: absolute; left: 3px; top: 6px; width: 6px; height: 6px; border-radius: 1px; background: var(--red); box-shadow: var(--glow-dot); animation: rs-live var(--d-line) linear both; animation-delay: calc(var(--i) * var(--d-line)); }
+.rs-st::after { content: ""; position: absolute; left: 3px; top: 3px; width: 4px; height: 8px; border: solid var(--tx-3); border-width: 0 1.5px 1.5px 0; transform: rotate(45deg); opacity: 0; animation: rs-on var(--d-tick) var(--ease-std) both; animation-delay: calc((var(--i) + 1) * var(--d-line)); }
+.rs-line:last-child > span, .rs-line:last-child .rs-st::after { animation: none; }
+.rs-line:last-child .rs-st::before { animation: ui-pulse var(--d-pulse) ease-in-out infinite; animation-delay: calc(var(--i) * var(--d-line)); }
+@keyframes rs-dim { to { opacity: 0.5; } }
+@keyframes rs-on { to { opacity: 1; } }
+@keyframes rs-off { to { opacity: 0; } }
+@keyframes rs-live { 0%, 50%, 99% { opacity: 1; } 25%, 75% { opacity: 0.25; } 100% { opacity: 0; } }
+@media (min-width: 1024px) {
+  .rs-proc { flex: 0 0 auto; width: var(--frame-w); max-width: none; height: var(--frame-h); margin: 96px auto 0; padding: var(--sp-8); border-radius: var(--r-xl); border: 1px solid var(--line-soft); background: var(--sheen), var(--s-2); box-shadow: var(--sh-frame); }
+  .rs-proc::before { content: ""; position: absolute; left: 0; right: 0; top: -1px; height: 1px; background: var(--edge); pointer-events: none; }
+  .rs-proc-sub { font-size: 14px; line-height: 20px; }
+}
+@media (min-width: 1024px) and (max-height: 760px) { .rs-proc { margin-top: 48px; } }
+@media (prefers-reduced-motion: reduce) {
+  .rs-line { animation-name: ui-fade; animation-duration: 120ms; }
+  .rs-st::before { animation: rs-off 1ms linear both; animation-delay: calc((var(--i) + 1) * var(--d-line)); }
+  .rs-line:last-child .rs-st::before { animation: none; }
+  .rs-proc-bar > i { animation: none; opacity: 0.5; }
+}

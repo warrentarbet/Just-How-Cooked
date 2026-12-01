@@ -1,0 +1,106 @@
+{
+  "state": "MD",
+  "edits": [
+    { "id": 163204, "aliases": ["UMGC", "UMUC", "University of Maryland University College", "Maryland Global Campus", "UMGC Online"] },
+    { "id": 163286, "name": "University of Maryland", "aliases": ["UMD", "UMCP", "Maryland", "University of Maryland, College Park", "UMD College Park", "U of Maryland", "College Park", "Robert H. Smith School of Business", "Smith School of Business", "Maryland Smith", "A. James Clark School of Engineering", "Clark School of Engineering", "Philip Merrill College of Journalism", "Merrill College", "U of MD"] },
+    { "id": 162928, "aliases": ["JHU", "Johns Hopkins", "Hopkins", "John Hopkins", "John Hopkins University", "Carey Business School", "Johns Hopkins Carey", "SAIS", "Johns Hopkins SAIS", "School of Advanced International Studies", "Peabody", "Peabody Institute", "Bloomberg School of Public Health", "Johns Hopkins School of Medicine", "Johns Hopkins School of Nursing", "Whiting School of Engineering", "Krieger School of Arts and Sciences"] },
+    { "id": 164076, "aliases": ["TU", "Towson", "Towson State", "Towson State University", "Towson State College"] },
+    { "id": 163268, "name": "University of Maryland, Baltimore County", "aliases": ["UMBC", "Maryland Baltimore County", "UMBC Shady Grove"] },
+    { "id": 163462, "aliases": ["Mount St. Mary's", "The Mount", "Mount Saint Mary's University Maryland", "Mount Saint Mary's", "MSMU", "Mount St. Mary's Emmitsburg"] },
+    { "id": 163426, "aliases": ["MC", "Montgomery", "Montgomery College Maryland", "Montgomery College Rockville", "Montgomery College Germantown", "Montgomery College Takoma Park"] },
+    { "id": 163259, "aliases": ["UMB", "UMaryland", "UM Baltimore", "University of Maryland School of Medicine", "Maryland Law", "Carey Law", "University of Maryland Francis King Carey School of Law", "University of Maryland School of Nursing", "University of Maryland School of Pharmacy", "University of Maryland School of Dentistry", "University of Maryland School of Social Work", "U of MD Baltimore"] },
+    { "id": 163851, "aliases": ["SU", "Salisbury", "Salisbury State", "Salisbury State University"] },
+    { "id": 434672, "aliases": ["CCBC", "CCBC Essex", "CCBC Catonsville", "CCBC Dundalk", "Catonsville Community College", "Essex Community College", "Dundalk Community College"] },
+    { "id": 161767, "aliases": ["AACC", "Anne Arundel", "Anne Arundel CC"] },
+    { "id": 163046, "aliases": ["Loyola", "Loyola Maryland", "Loyola College", "Loyola College in Maryland", "Sellinger School of Business", "Loyola MD"] },
+    { "id": 163453, "aliases": ["Morgan State", "Morgan", "MSU", "Morgan State College"] },
+    { "id": 163657, "aliases": ["PGCC", "Prince George's", "Prince George's CC"] },
+    { "id": 162779, "aliases": ["HCC", "Howard CC", "Howard County Community College", "HCCC"] },
+    { "id": 162584, "aliases": ["FSU", "Frostburg", "Frostburg State", "Frostburg State College"] },
+    { "id": 164155, "aliases": ["USNA", "Naval Academy", "Navy", "Annapolis", "US Naval Academy"] },
+    { "id": 162007, "aliases": ["BSU", "Bowie State", "Bowie State College"] },
+    { "id": 162706, "aliases": ["HCC", "Harford", "Harford CC"] },
+    { "id": 164173, "aliases": ["Stevenson", "Villa Julie College"] },
+    { "id": 162557, "aliases": ["FCC", "Frederick CC"] },
+    { "id": 161873, "aliases": ["UBalt", "UB", "U of Baltimore", "University of Baltimore School of Law", "UB Law", "Merrick School of Business"] },
+    { "id": 162122, "aliases": ["CSM", "Charles County Community College"] },
+    { "id": 164270, "aliases": ["McDaniel", "Western Maryland College"] },
+    { "id": 162690, "aliases": ["HCC", "Hagerstown CC", "Hagerstown Junior College"] },
+    { "id": 161688, "aliases": ["ACM", "Allegany College", "Allegany Community College"] },
+    { "id": 405872, "aliases": ["Carroll CC"] },
+    { "id": 163578, "aliases": ["NDMU", "Notre Dame of Maryland", "College of Notre Dame of Maryland", "MUIH", "Maryland University of Integrative Health", "Tai Sophia Institute", "School of Integrative Health"] },
+    { "id": 430184, "aliases": ["Strayer", "Strayer University"] },
+    { "id": 163338, "aliases": ["UMES", "Maryland Eastern Shore", "UM Eastern Shore", "Maryland State College", "MD Eastern Shore"] },
+    { "id": 163912, "aliases": ["SMCM", "St. Mary's", "Saint Mary's College of Maryland", "St. Mary's MD"] },
+    { "id": 162283, "aliases": ["Coppin", "Coppin State", "CSU", "Coppin State College"] },
+    { "id": 161864, "aliases": ["BCCC", "Baltimore City CC"] },
+    { "id": 162104, "aliases": ["Cecil", "Cecil Community College", "Cecil CC"] },
+    { "id": 162654, "aliases": ["Goucher"] },
+    { "id": 164313, "aliases": ["Wor-Wic", "WWCC"] },
+    { "id": 164216, "aliases": ["WAC", "Washington College Maryland"] },
+    { "id": 162168, "aliases": ["Chesapeake", "Chesapeake CC"] },
+    { "id": 164085, "keep": false },
+    { "id": 162061, "aliases": ["Capitol Tech", "CTU", "Capitol College", "Capitol Technology"] },
+    { "id": 162210, "aliases": ["WAU", "Washington Adventist", "Columbia Union College"] },
+    { "id": 493895, "aliases": ["SANS", "SANS.edu", "SANS Institute"] },
+    { "id": 163976, "aliases": ["SJC", "St. John's", "St. John's Annapolis", "Saint John's College"] },
+    { "id": 162609, "aliases": ["Garrett", "Garrett Community College", "GCC"] },
+    { "id": 163532, "aliases": ["Ner Israel", "Yeshivas Ner Israel", "NIRC"] },
+    { "id": 491631, "aliases": ["WITS"] },
+    { "id": 434937, "name": "Yeshiva College of the Nation's Capital" }
+  ],
+  "add": [
+    { "name": "Uniformed Services University of the Health Sciences", "city": "Bethesda", "aliases": ["USU", "USUHS", "Uniformed Services University", "F. Edward Hebert School of Medicine", "Daniel K. Inouye Graduate School of Nursing"], "weight": 55, "programs": [["Medicine", "D"], ["Nursing Practice", "D"], ["Nursing Science", "D"], ["Nurse Anesthesia", "D"], ["Family Nurse Practitioner", "D"], ["Psychiatric Mental Health Nurse Practitioner", "D"], ["Public Health", "M"], ["Public Health", "D"], ["Tropical Medicine and Hygiene", "M"], ["Health Administration and Policy", "M"], ["Health Professions Education", "M"], ["Health Professions Education", "D"], ["Molecular and Cell Biology", "D"], ["Neuroscience", "D"], ["Emerging Infectious Diseases", "D"], ["Medical and Clinical Psychology", "D"], ["Environmental Health Sciences", "D"], ["Medical Zoology", "D"], ["Oral Biology", "M"], ["Health Sciences", "A"], ["Health Sciences", "B"]] },
+    { "name": "St. Mary's Seminary & University", "city": "Baltimore", "aliases": ["St. Mary's Seminary", "Saint Mary's Seminary", "Ecumenical Institute of Theology"], "weight": 35, "programs": [["Divinity", "M"], ["Theology", "M"], ["Christian Ministries", "M"], ["Sacred Theology", "B"], ["Ministry", "D"]] },
+    { "name": "Meritus School of Osteopathic Medicine", "city": "Hagerstown", "aliases": ["MSOM", "Meritus"], "weight": 30, "programs": [["Osteopathic Medicine", "D"]] }
+  ],
+  "programEdits": [
+    {
+      "id": 162928,
+      "add": [["International Studies", "B"], ["Public Health Studies", "B"], ["Business Administration", "M"], ["Data Science", "M"]],
+      "remove": [["45.0901", "B"], ["51.2201", "B"], ["51.3801", "B"], ["51.1102", "B"], ["52.0101", "B"], ["52.0201", "B"]],
+      "rename": [["11.0101", "Computer Science"], ["14.0201", "Aerospace Engineering"], ["14.0501", "Biomedical Engineering"], ["14.0701", "Chemical and Biomolecular Engineering"], ["14.1001", "Electrical Engineering"], ["14.1401", "Environmental Engineering"], ["14.1801", "Materials Science and Engineering"], ["14.4201", "Robotics"], ["15.1501", "Engineering Management"], ["11.1003", "Cybersecurity"], ["26.0406", "Molecular and Cellular Biology"], ["26.0101", "Biology"], ["45.0603", "Economics"], ["45.0901", "International Relations"], ["45.1001", "Political Science"], ["23.1302", "Writing Seminars"], ["27.0301", "Applied Mathematics and Statistics"], ["30.1701", "Behavioral Biology"], ["42.2704", "Psychology"], ["54.0104", "History of Science and Technology"], ["05.0201", "Africana Studies"], ["10.0203", "Recording Arts and Sciences"], ["50.0601", "Film and Media"], ["52.1302", "Business Analytics and Artificial Intelligence"], ["09.0101", "Communication"], ["51.3801", "Nursing"], ["51.3802", "Nursing Practice"]]
+    },
+    {
+      "id": 163286,
+      "add": [["Bioengineering", "B"], ["Social Data Science", "B"], ["Operations Management and Business Analytics", "B"], ["Information Systems", "B"], ["Artificial Intelligence", "M"], ["Fire Protection Engineering", "B"], ["Fire Protection Engineering", "M"], ["Fire Protection Engineering", "D"]],
+      "remove": [["11.0101", "*"]],
+      "rename": [["11.0401", "Information Science"], ["11.0804", "Immersive Media Design"], ["52.0101", "Business Administration"], ["52.0201", "Management"], ["52.0203", "Supply Chain Management"], ["52.1101", "International Business"], ["52.1302", "Business Analytics"], ["52.1401", "Marketing"], ["45.0603", "Economics"], ["45.0401", "Criminology and Criminal Justice"], ["51.2299", "Public Health Science"], ["51.2208", "Community Health"], ["19.0707", "Family Science"], ["38.0104", "Philosophy, Politics, and Economics"], ["09.0101", "Communication"], ["31.0505", "Kinesiology"], ["14.0201", "Aerospace Engineering"], ["14.0501", "Bioengineering"], ["14.1001", "Electrical Engineering"], ["14.1801", "Materials Science and Engineering"], ["26.0101", "Biological Sciences"], ["30.3101", "Human-Computer Interaction"], ["44.0501", "Public Policy"], ["45.1001", "Government and Politics"], ["45.0702", "Geographical Sciences"], ["50.0702", "Studio Art"], ["50.0601", "Cinema and Media Studies"], ["51.0201", "Hearing and Speech Sciences"], ["01.0103", "Agricultural and Resource Economics"], ["05.0201", "African American and Africana Studies"], ["05.0207", "Women, Gender, and Sexuality Studies"]]
+    },
+    {
+      "id": 163268,
+      "add": [["Visual Arts", "B"], ["Financial Economics", "B"], ["Individualized Study", "B"], ["Data Science", "M"], ["Cybersecurity", "M"]],
+      "rename": [["11.0401", "Information Systems"], ["11.1099", "Business Technology Administration"], ["51.9999", "Health Administration and Policy"], ["30.2001", "Global Studies"], ["30.4401", "Geography and Environmental Systems"], ["14.1001", "Electrical Engineering"], ["15.1501", "Engineering Management"], ["09.0102", "Media and Communication Studies"], ["51.0904", "Emergency Health Services"], ["26.1103", "Bioinformatics and Computational Biology"], ["26.1201", "Translational Life Science Technology"], ["26.0101", "Biological Sciences"], ["45.1001", "Political Science"], ["50.0501", "Theatre"], ["05.0207", "Gender, Women's, and Sexuality Studies"], ["05.0201", "Africana Studies"]]
+    },
+    {
+      "id": 164076,
+      "add": [["Mass Communication", "B"], ["Electronic Media and Film", "B"]],
+      "rename": [["51.3801", "Nursing"], ["26.0299", "Molecular Biology, Biochemistry, and Bioinformatics"], ["03.0101", "Environmental Science and Studies"], ["51.0701", "Health Care Management"], ["51.0204", "Speech-Language Pathology and Audiology"], ["11.0401", "Information Systems"], ["45.0901", "International Studies"], ["31.0504", "Sport Management"], ["31.0505", "Exercise Science"], ["26.0101", "Biology"], ["45.1001", "Political Science"], ["09.0100", "Communication Studies"], ["52.0201", "Business Administration"], ["30.0000", "Interdisciplinary Studies"]]
+    },
+    {
+      "id": 164155,
+      "rename": [["14.4201", "Robotics and Control Engineering"], ["29.0207", "Cyber Operations"], ["45.0603", "Economics"], ["30.4901", "Quantitative Economics"], ["40.0607", "Oceanography"], ["14.0101", "General Engineering"], ["40.0101", "General Science"], ["14.0201", "Aerospace Engineering"], ["14.1001", "Electrical Engineering"], ["14.2201", "Naval Architecture"], ["45.1001", "Political Science"]]
+    },
+    {
+      "id": 163578,
+      "add": [["Nutrition and Integrative Health", "M"], ["Clinical Nutrition", "D"], ["Health and Wellness Coaching", "M"], ["Yoga Therapy", "M"], ["Clinical Herbal Medicine", "M"], ["Health Promotion", "M"], ["Herbal Product Design and Manufacture", "M"], ["Integrative Health Studies", "M"]]
+    },
+    {
+      "id": 163046,
+      "add": [["Biohealth", "B"], ["Classical Civilization", "B"], ["Communication and Media", "B"], ["Comparative Cultures and Literary Studies", "B"], ["Construction Management and Real Estate Development", "B"], ["Data Science", "B"], ["Environmental Science", "B"], ["Environmental Studies", "B"], ["Financial Risk Management and Insurance", "B"], ["Forensic Accounting", "B"], ["Global Studies", "B"], ["Information Systems, Data Analytics and AI for Business", "B"], ["Management", "B"], ["Mathematics", "B"], ["Nursing", "B"], ["Performing Arts", "B"], ["Real Estate", "B"], ["Special Education", "B"], ["Speech-Language-Hearing Sciences", "B"], ["Supply Chain Management", "B"], ["Sustainability Management", "B"], ["Theology", "B"], ["Visual Arts", "B"], ["Writing", "B"]],
+      "remove": [["16.0501", "B"], ["38.0201", "B"], ["51.1005", "B"], ["52.0101", "B"]]
+    },
+    {
+      "id": 163453,
+      "add": [["Applied Liberal Studies", "B"], ["Architecture and Environmental Design", "B"], ["Artificial Intelligence", "B"], ["Coastal Science and Policy", "B"], ["Cybersecurity Intelligence Management", "B"], ["Electrical and Computer Engineering", "B"], ["Fine Arts", "B"], ["Human Resource Management", "B"], ["Multimedia Journalism", "B"], ["Multiplatform Production", "B"], ["Screenwriting and Animation", "B"], ["Sports Administration and Movement Education", "B"], ["Sustainable Urban Environmental Engineering", "B"], ["Transportation Systems", "B"]],
+      "remove": [["13.1316", "B"]],
+      "rename": [["11.0101", "Computer Science"], ["11.0401", "Information Systems"], ["52.0904", "Hospitality Management"], ["19.0501", "Nutritional Sciences"], ["52.0203", "Services and Supply Chain Management"], ["14.0804", "Transportation Systems Engineering"], ["09.0101", "Strategic Communication"]]
+    },
+    {
+      "id": 163426,
+      "add": [["Computer Science", "A"], ["Business Analytics", "A"], ["Psychology", "A"], ["Media Production", "A"], ["Performing Arts", "A"], ["Digital Media and Web Technology", "A"], ["Building Trades Technology", "A"], ["General Studies", "A"], ["Arts and Sciences", "A"], ["Radiologic Technology", "A"], ["Graphic Design", "A"], ["Engineering Science", "A"]],
+      "remove": [["10.0305", "A"], ["51.0601", "A"], ["51.0603", "A"], ["51.0716", "A"], ["51.1004", "A"], ["15.0201", "A"], ["15.0303", "A"], ["15.0403", "A"], ["15.0805", "A"], ["15.9999", "A"], ["16.1603", "A"], ["31.0101", "A"], ["40.0499", "A"], ["52.0401", "A"], ["52.1299", "A"], ["30.9999", "A"], ["13.0101", "A"]],
+      "rename": [["51.2299", "Public Health Sciences"], ["11.0901", "Cloud Computing and Networking Technology"], ["52.0904", "Hospitality Management"], ["51.1502", "Behavioral Health"], ["43.0107", "Criminal Justice"]]
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "state": "LA",
+  "edits": [
+    {"id": 159391, "name": "Louisiana State University", "aliases": ["LSU", "Louisiana State", "LSU Baton Rouge", "LSU A&M", "E. J. Ourso College of Business", "Ourso College of Business", "Manship School of Mass Communication", "LSU Law", "Paul M. Hebert Law Center", "LSU Vet School", "Louisiana State University and Agricultural & Mechanical College"]},
+    {"id": 160755, "name": "Tulane University", "aliases": ["Tulane", "Tulane University of Louisiana", "Freeman School of Business", "Tulane Freeman", "Tulane Law", "Tulane School of Medicine", "Newcomb College", "H. Sophie Newcomb Memorial College"]},
+    {"id": 159416, "name": "Louisiana State University Shreveport", "aliases": ["LSUS", "LSU Shreveport", "LSU-S"]},
+    {"id": 160658, "aliases": ["UL Lafayette", "ULL", "UL", "Louisiana-Lafayette", "University of Southwestern Louisiana", "USL", "Southwestern Louisiana Institute"]},
+    {"id": 160612, "aliases": ["SELU", "Southeastern", "Southeastern Louisiana", "SLU"]},
+    {"id": 159647, "aliases": ["LA Tech", "Louisiana Tech", "LaTech"]},
+    {"id": 160038, "name": "Northwestern State University", "aliases": ["NSU", "NSULA", "Northwestern State", "Northwestern State Louisiana", "Northwestern Louisiana", "Northwestern State University of Louisiana"]},
+    {"id": 159993, "aliases": ["ULM", "UL Monroe", "Louisiana-Monroe", "University of Louisiana Monroe", "Northeast Louisiana University", "NLU"]},
+    {"id": 160621, "name": "Southern University and A&M College", "aliases": ["Southern University", "Southern", "SU", "SUBR", "Southern University Baton Rouge", "Southern A&M"]},
+    {"id": 159717, "aliases": ["McNeese", "McNeese State"]},
+    {"id": 159966, "aliases": ["Nicholls", "Nicholls State"]},
+    {"id": 159939, "aliases": ["UNO", "U of New Orleans", "LSUNO", "LSU New Orleans"]},
+    {"id": 158662, "aliases": ["Delgado", "DCC", "Delgado CC"]},
+    {"id": 159656, "aliases": ["Loyola", "Loyno", "Loyola New Orleans", "Loyola NOLA", "Loyola Law"]},
+    {"id": 159373, "name": "LSU Health New Orleans", "aliases": ["LSUHSC", "LSUHSC-NO", "LSU Health Sciences Center New Orleans", "LSU Health Sciences Center", "LSU Health", "LSU School of Medicine", "LSU Medical Center", "LSU School of Dentistry", "Louisiana State University Health Sciences Center New Orleans"]},
+    {"id": 159382, "name": "Louisiana State University of Alexandria", "aliases": ["LSUA", "LSU Alexandria", "LSU of Alexandria"]},
+    {"id": 159009, "aliases": ["Grambling", "Grambling State", "GSU"]},
+    {"id": 434061, "aliases": ["SoLAcc", "SLCC", "South Louisiana CC", "South Central Louisiana Technical College", "SCLTC", "Young Memorial", "SCLTC Young Memorial"]},
+    {"id": 158431, "aliases": ["BPCC", "Bossier Parish CC"]},
+    {"id": 160904, "aliases": ["XULA", "Xavier", "Xavier Louisiana", "Xavier New Orleans"]},
+    {"id": 437103, "aliases": ["BRCC", "Baton Rouge CC"]},
+    {"id": 160579, "aliases": ["SOWELA", "Sowela Tech"]},
+    {"id": 159948, "aliases": ["NOBTS", "New Orleans Seminary", "New Orleans Baptist Seminary", "Leavell College"]},
+    {"id": 159407, "name": "Louisiana State University Eunice", "aliases": ["LSUE", "LSU Eunice", "LSU-E"]},
+    {"id": 160074, "aliases": ["FranU", "Our Lady of the Lake College", "OLOL College"]},
+    {"id": 160630, "aliases": ["SUNO", "Southern University New Orleans"]},
+    {"id": 436304, "aliases": ["RPCC", "River Parishes CC", "South Central Louisiana Technical College", "SCLTC", "SCLTC Reserve"]},
+    {"id": 435000, "name": "LSU Health Shreveport", "aliases": ["LSUHS", "LSUHSC-S", "LSU Health Sciences Center Shreveport", "LSU School of Medicine Shreveport", "LSU Medical School Shreveport", "Louisiana State University Health Sciences Center Shreveport"]},
+    {"id": 483212, "aliases": ["LDCC", "Louisiana Delta", "LA Delta"]},
+    {"id": 160667, "aliases": ["NTCC", "Northshore Tech", "Northshore Technical College", "Northshore"]},
+    {"id": 160481, "aliases": ["Fletcher", "L.E. Fletcher", "Fletcher Tech", "South Central Louisiana Technical College", "SCLTC", "SCLTC Lafourche"]},
+    {"id": 160649, "aliases": ["SUSLA", "Southern University Shreveport"]},
+    {"id": 159568, "aliases": ["LCU", "Louisiana College"]},
+    {"id": 158802, "aliases": ["Dillard"]},
+    {"id": 160065, "aliases": ["UHC", "Holy Cross New Orleans", "Our Lady of Holy Cross College", "OLHCC"]},
+    {"id": 158884, "aliases": ["Nunez", "Elaine P. Nunez Community College", "Nunez CC"]},
+    {"id": 159197, "aliases": ["ITI"]},
+    {"id": 158477, "aliases": ["Centenary", "Centenary College"]},
+    {"id": 158088, "aliases": ["CLTCC", "Central Louisiana Tech"]},
+    {"id": 160010, "aliases": ["NLTCC", "Northwest LTCC", "Northwest Louisiana Tech"]},
+    {"id": 367112, "name": "Miller-Motte College-Monroe", "aliases": ["McCann School of Business and Technology", "McCann Monroe"]},
+    {"id": 451866, "name": "Remington College-Shreveport"},
+    {"id": 440271, "name": "Remington College-Baton Rouge"},
+    {"id": 160524, "name": "Remington College-Lafayette"},
+    {"id": 160409, "aliases": ["SJSC", "St. Joseph Seminary College", "St. Ben's"]},
+    {"id": 440916, "aliases": ["SULC", "Southern Law", "Southern University Law"], "keep": true}
+  ],
+  "add": [
+    {"name": "Notre Dame Seminary", "city": "New Orleans", "aliases": ["NDS", "Notre Dame Seminary New Orleans"], "weight": 28, "programs": [["Philosophy", "B"], ["Philosophy", "M"], ["Divinity", "M"], ["Theological Studies", "M"], ["Pastoral Leadership", "M"]]},
+    {"name": "Edward Via College of Osteopathic Medicine-Louisiana", "city": "Monroe", "aliases": ["VCOM-Louisiana", "VCOM Louisiana", "VCOM Monroe", "VCOM"], "weight": 40, "programs": [["Osteopathic Medicine", "D"]]}
+  ],
+  "programEdits": [
+    {
+      "id": 159391,
+      "add": [
+        ["Coastal Environmental Science", "B"],
+        ["Natural Resource Ecology and Management", "B"],
+        ["Environmental Management Systems", "B"],
+        ["Management", "B"],
+        ["General Business", "B"],
+        ["Human Resource Management", "B"],
+        ["Analytics", "M"],
+        ["Communication Disorders", "B"],
+        ["Religious Studies", "B"],
+        ["Art History", "B"],
+        ["Digital Art", "B"],
+        ["Graphic Design", "B"],
+        ["Journalism", "B"],
+        ["Public Relations", "B"],
+        ["Digital Advertising", "B"],
+        ["Political Communication", "B"],
+        ["Artificial Intelligence", "B"],
+        ["Coastal Meteorology", "B"],
+        ["Leadership and Human Resource Development", "B"]
+      ],
+      "remove": [
+        ["40.0607", "B"],
+        ["03.0201", "B"],
+        ["52.0201", "B"],
+        ["52.1005", "B"],
+        ["51.0204", "B"],
+        ["51.0913", "B"]
+      ],
+      "rename": [
+        ["04.0902", "Architecture"],
+        ["04.0501", "Interior Design"],
+        ["13.1314", "Kinesiology"],
+        ["09.0102", "Mass Communication"],
+        ["09.0101", "Communication Studies"],
+        ["09.0199", "Media and Public Affairs"],
+        ["52.1005", "Leadership and Human Resource Development"],
+        ["31.0504", "Sport Administration"],
+        ["30.9999", "Interdisciplinary Studies"],
+        ["24.0101", "Liberal Arts"],
+        ["03.0101", "Renewable Natural Resources"],
+        ["19.0901", "Textiles, Apparel and Merchandising"],
+        ["51.0204", "Communication Sciences and Disorders"],
+        ["40.0607", "Oceanography and Coastal Sciences"],
+        ["01.0801", "Agricultural and Extension Education"],
+        ["01.1101", "Plant and Soil Systems"],
+        ["01.0101", "Agricultural Business"],
+        ["14.0501", "Biological Engineering"],
+        ["50.0602", "Film and Television"],
+        ["50.0699", "Screen Arts"],
+        ["50.0702", "Studio Art"],
+        ["50.0501", "Theatre"],
+        ["30.1901", "Nutrition and Food Sciences"],
+        ["30.2001", "International Studies"],
+        ["45.0603", "Economics"],
+        ["52.0601", "Economics"],
+        ["26.0101", "Biological Sciences"],
+        ["52.0201", "Business Administration"],
+        ["13.1312", "Music Education"],
+        ["52.1101", "International Trade and Finance"],
+        ["05.0201", "African and African American Studies"],
+        ["19.0701", "Human Development and Family Science"],
+        ["52.1301", "Information Systems and Analytics"]
+      ]
+    },
+    {
+      "id": 160755,
+      "add": [
+        ["Gender and Sexuality Studies", "B"],
+        ["Business Analytics", "B"],
+        ["Legal Studies in Business", "B"],
+        ["Management", "B"]
+      ],
+      "remove": [
+        ["52.0201", "B"],
+        ["52.0101", "B"]
+      ],
+      "rename": [
+        ["42.2799", "Psychology"],
+        ["45.0603", "Economics"],
+        ["45.0604", "International Development"],
+        ["09.0101", "Communication"],
+        ["09.0702", "Digital Media Production"],
+        ["05.0101", "Africana Studies"],
+        ["26.0101", "Ecology and Evolutionary Biology"],
+        ["26.0406", "Cell and Molecular Biology"],
+        ["40.0601", "Earth and Environmental Sciences"],
+        ["40.0699", "Earth and Environmental Sciences"],
+        ["14.0501", "Biomedical Engineering"],
+        ["14.0805", "River-Coastal Science and Engineering"],
+        ["50.0702", "Studio Art"],
+        ["50.0501", "Theatre"],
+        ["50.0401", "Digital Design"],
+        ["43.9999", "Homeland Security Studies"],
+        ["52.1301", "Business Analytics"],
+        ["52.0201", "Business Administration"],
+        ["52.0101", "Business Administration"],
+        ["45.0901", "International Relations"],
+        ["51.9999", "Public Health"]
+      ]
+    },
+    {
+      "id": 160658,
+      "add": [
+        ["Professional Land and Resource Management", "B"]
+      ],
+      "rename": [
+        ["13.1314", "Kinesiology"],
+        ["15.1501", "Industrial Technology"],
+        ["04.9999", "Architecture"],
+        ["04.0501", "Interior Design"],
+        ["50.0404", "Industrial Design"],
+        ["50.0601", "Moving Image Arts"],
+        ["50.0701", "Visual Arts"],
+        ["50.0101", "Performing Arts"],
+        ["51.0706", "Health Information Management"],
+        ["43.0104", "Criminal Justice"],
+        ["19.0701", "Child and Family Studies"],
+        ["26.1399", "Environmental and Evolutionary Biology"],
+        ["51.3801", "Nursing"],
+        ["51.0204", "Communicative Disorders"],
+        ["52.0901", "Hospitality Management"],
+        ["52.0601", "Economics"]
+      ]
+    },
+    {
+      "id": 159647,
+      "add": [
+        ["Communication", "B"],
+        ["Exercise and Health Promotion", "B"],
+        ["Management", "B"],
+        ["Scientific Visual Communication", "B"]
+      ],
+      "rename": [
+        ["14.9999", "Cyber Engineering"],
+        ["49.0102", "Professional Aviation"],
+        ["49.0104", "Aviation Management"],
+        ["51.0706", "Health Informatics and Information Management"],
+        ["51.3101", "Nutrition and Dietetics"],
+        ["52.1201", "Computer Information Systems"],
+        ["04.0501", "Interior Design"],
+        ["14.0501", "Biomedical Engineering"],
+        ["51.0000", "Health Sciences"],
+        ["30.9999", "Interdisciplinary Studies"],
+        ["15.1501", "Engineering and Technology Management"],
+        ["30.0101", "Molecular Sciences and Nanotechnology"],
+        ["30.0801", "Computational Analysis and Modeling"],
+        ["51.3801", "Nursing"],
+        ["15.1001", "Construction Engineering Technology"],
+        ["04.9999", "Architectural Studies"],
+        ["52.0601", "Business Economics"],
+        ["19.0905", "Fashion Merchandising and Retail Studies"],
+        ["45.0799", "Geographic Information Science"],
+        ["19.0701", "Human Development and Family Science"],
+        ["15.0406", "Instrumentation and Control Systems Engineering Technology"],
+        ["31.0501", "Kinesiology and Health Sciences"],
+        ["16.0101", "Modern Languages"],
+        ["50.0702", "Studio Art"],
+        ["52.0203", "Sustainable Supply Chain Management"],
+        ["26.0101", "Biology"]
+      ]
+    },
+    {
+      "id": 160612,
+      "add": [
+        ["Management", "B"]
+      ],
+      "remove": [
+        ["52.0201", "B"]
+      ],
+      "rename": [
+        ["15.0000", "Engineering Technology"],
+        ["15.0701", "Occupational Safety, Health, and Environment"],
+        ["09.0101", "Communication"],
+        ["09.0909", "Strategic Communication"],
+        ["31.0505", "Kinesiology"],
+        ["31.0504", "Sport Management"],
+        ["51.0204", "Communication Sciences and Disorders"],
+        ["43.0104", "Criminal Justice"],
+        ["50.0701", "Art"],
+        ["26.0101", "Biological Sciences"],
+        ["52.0203", "Supply Chain Management"],
+        ["51.3801", "Nursing"],
+        ["52.0201", "Business Administration"],
+        ["50.0501", "Theatre"],
+        ["15.0612", "Industrial Technology"]
+      ]
+    },
+    {
+      "id": 440916,
+      "add": [
+        ["Law", "D"]
+      ]
+    },
+    {
+      "id": 159656,
+      "add": [
+        ["Computer Information Systems", "B"],
+        ["Hip Hop and R&B", "B"],
+        ["Latin American Studies", "B"],
+        ["Management", "B"],
+        ["Mass Communication", "B"],
+        ["Popular and Commercial Music", "B"]
+      ],
+      "rename": [
+        ["52.1302", "Business Analytics"],
+        ["11.0101", "Computer Science"],
+        ["45.0401", "Criminology and Justice"],
+        ["50.0401", "Design"],
+        ["50.0402", "Graphic Design"],
+        ["50.0411", "Interactive Design"],
+        ["23.9999", "English"],
+        ["50.0602", "Filmmaking"],
+        ["16.0901", "French and Francophone Studies"],
+        ["50.0904", "Music Composition"],
+        ["42.2799", "Psychological Sciences"],
+        ["16.1299", "Classical Studies"],
+        ["40.0502", "Chemistry"],
+        ["40.0504", "Chemistry"],
+        ["50.1001", "Music Industry Studies"],
+        ["50.1099", "Music Industry Studies"],
+        ["16.0908", "Spanish"],
+        ["38.0199", "Philosophy"],
+        ["50.0799", "Fine Arts"],
+        ["30.9999", "Interdisciplinary Studies"],
+        ["24.0199", "Liberal Arts"]
+      ]
+    },
+    {
+      "id": 158662,
+      "rename": [
+        ["43.0107", "Criminal Justice"],
+        ["41.0000", "Science Laboratory Technology"],
+        ["47.0199", "Electronics Service Technology"],
+        ["24.0199", "Liberal Arts"],
+        ["43.0301", "Homeland Security and Emergency Management"],
+        ["52.0302", "Accounting"],
+        ["52.0101", "Business and Management"],
+        ["11.0301", "Computer Information Technology"]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "base": 79,
+  "stats": [
+    {
+      "value": "{n:61-77}%",
+      "label": "Est. junior {role} tickets models now close",
+      "detail": "Small bugs and renamed fields were how new {role} hires learned the codebase. The model learned it without an onboarding buddy."
+    },
+    {
+      "value": "−{n:38-54}%",
+      "label": "Modeled new-grad {role} postings vs 2022",
+      "detail": "Senior {role} openings held steady. Every senior was once a new grad, which the hiring plan now treats as a legacy system."
+    },
+    {
+      "value": "{n:420-1100}",
+      "label": "Est. applicants per new-grad {role} opening",
+      "detail": "The {role} posting came down after one afternoon. By then it had collected a year of reading."
+    },
+    {
+      "value": "{n:81-94}%",
+      "label": "Est. {role} teams using a code assistant daily",
+      "detail": "Each senior {role} now pairs with something that never asks where the tests live. That question used to be a salary."
+    },
+    {
+      "value": "−{n:8-17}%",
+      "label": "Modeled real new-grad {role} pay vs 2021",
+      "detail": "The new-grad {role} band was priced when juniors shipped features. The current benchmark is a seat license."
+    },
+    {
+      "value": "{n:4-9}×",
+      "label": "Modeled US vs offshore cost per {role} seat",
+      "detail": "The comparison never opened the code. It opened the budget, where the onshore {role} seat is the longest line."
+    },
+    {
+      "value": "{n:31-48}%",
+      "label": "Est. junior {role} hires holding a master's",
+      "detail": "The bootcamp route into {role} work closed first. A bachelor's in {degree} is now the bootcamp."
+    },
+    {
+      "value": "{n:14-29} mo",
+      "label": "Projected runway for new-grad {role} work",
+      "detail": "New-grad {role} equity vests over four years. The work it was granted for is on a shorter schedule."
+    },
+    {
+      "value": "{n:2-4} yrs",
+      "label": "Est. experience on entry-level {role} postings",
+      "detail": "Side projects count as zero of those {role} years. An internship counts as one, if the recruiter recognizes the logo."
+    },
+    {
+      "value": "{n:3-6}:1",
+      "label": "Est. junior seats absorbed per senior {role}",
+      "detail": "One senior {role} and an assistant now carry the backlog of a small team. The missing seats were never posted, so they never show up as layoffs."
+    },
+    {
+      "value": "{n:2-3}.{n:1-9}×",
+      "label": "Est. pull requests merged per {role} vs 2022",
+      "detail": "Merges per head went up and {role} headcount stayed flat. The hire you would have been was absorbed into velocity."
+    },
+    {
+      "value": "{n:11-22} mo",
+      "label": "Est. half-life of a school-taught {role} stack",
+      "detail": "The framework from your sophomore project is two major versions behind. The data structures course held up, as interview material."
+    },
+    {
+      "value": "{n:1-2}.{n:1-9}%",
+      "label": "Est. callback rate, cold new-grad applications",
+      "detail": "Cold {role} applications get a timed online assessment or silence. The assessment is the good outcome."
+    },
+    {
+      "value": "{n:21-37}%",
+      "label": "Est. junior {role} work moved to contractors",
+      "detail": "Contract {role} work comes with a scope, a laptop and an end date. The end date is the only part that never slips."
+    },
+    {
+      "value": "{n:83-96}%",
+      "label": "Est. {role} resumes ranked by software first",
+      "detail": "The ranker reads every {role} resume the way a linter reads code. It allows fewer exceptions."
+    },
+    {
+      "value": "{n:22-39}%",
+      "label": "Est. {role} postings now titled AI engineer",
+      "detail": "The renamed postings pay more and open fewer seats. The rename added a word to the title and three years to the requirements."
+    },
+    {
+      "value": "{n:57-76}%",
+      "label": "Est. {role} postings listing a code assistant",
+      "detail": "The posting asks for fluency with a code assistant. The {role} interview then bans the assistant and asks you to reverse a linked list."
+    },
+    {
+      "value": "{n:38-56}%",
+      "label": "Est. {role} intern return-offer rate",
+      "detail": "The {role} internship still ends with a final presentation. More of the exit conversations now mention headcount constraints."
+    },
+    {
+      "value": "{n:19-33}%",
+      "label": "Est. {role} reqs closed with no one hired",
+      "detail": "The {role} req survived four rounds and a team match, then its budget moved to compute. The email said the position had been filled."
+    },
+    {
+      "value": "{n:180-420}",
+      "label": "Est. practice problems solved per {role} offer",
+      "detail": "Each problem has a published optimal solution a model writes on the first try. The {role} interview still wants yours, typed live, in forty-five minutes."
+    }
+  ],
+  "locked": [
+    "New-grad reqs at {company}, by team",
+    "Your stack, ranked by months left",
+    "The next {role} tasks to go, with dates",
+    "What a new-grad {role} offer pays in {n:2028-2030}",
+    "The round that now ends most {role} loops",
+    "Alumni of {school} who can still refer you",
+    "Your odds with a return offer, and without one",
+    "The {n:4-7} repos that make a recruiter keep reading",
+    "How many practice problems actually move the odds",
+    "When new-grad {role} hiring bottoms out",
+    "Adjacent titles with half the applicants"
+  ],
+  "processing": [
+    "Closing {n:120-480} starter tickets without a new grad",
+    "Rewriting your capstone project: {n:4-9} seconds",
+    "Inverting a binary tree from memory: still required",
+    "Approving {n:40-120} pull requests from a code assistant",
+    "Checking your stack for deprecation warnings",
+    "Searching the org chart for anyone below senior",
+    "Paging on-call: acknowledged by a script",
+    "Linting your resume: {n:14-38} warnings",
+    "Comparing your side projects to {n:900-4000} identical ones"
+  ]
+}

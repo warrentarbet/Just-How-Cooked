@@ -1,0 +1,2496 @@
+{
+  "families": {
+    "swe": {
+      "base": 79,
+      "stats": [
+        {
+          "value": "{n:61-77}%",
+          "label": "Est. junior {role} tickets models now close",
+          "detail": "Small bugs and renamed fields were how new {role} hires learned the codebase. The model learned it without an onboarding buddy."
+        },
+        {
+          "value": "−{n:38-54}%",
+          "label": "Modeled new-grad {role} postings vs 2022",
+          "detail": "Senior {role} openings held steady. Every senior was once a new grad, which the hiring plan now treats as a legacy system."
+        },
+        {
+          "value": "{n:420-1100}",
+          "label": "Est. applicants per new-grad {role} opening",
+          "detail": "The {role} posting came down after one afternoon. By then it had collected a year of reading."
+        },
+        {
+          "value": "{n:81-94}%",
+          "label": "Est. {role} teams using a code assistant daily",
+          "detail": "Each senior {role} now pairs with something that never asks where the tests live. That question used to be a salary."
+        },
+        {
+          "value": "−{n:8-17}%",
+          "label": "Modeled real new-grad {role} pay vs 2021",
+          "detail": "The new-grad {role} band was priced when juniors shipped features. The current benchmark is a seat license."
+        },
+        {
+          "value": "{n:4-9}×",
+          "label": "Modeled US vs offshore cost per {role} seat",
+          "detail": "The comparison never opened the code. It opened the budget, where the onshore {role} seat is the longest line."
+        },
+        {
+          "value": "{n:31-48}%",
+          "label": "Est. junior {role} hires holding a master's",
+          "detail": "The bootcamp route into {role} work closed first. A bachelor's in {degree} is now the bootcamp."
+        },
+        {
+          "value": "{n:14-29} mo",
+          "label": "Projected runway for new-grad {role} work",
+          "detail": "New-grad {role} equity vests over four years. The work it was granted for is on a shorter schedule."
+        },
+        {
+          "value": "{n:2-4} yrs",
+          "label": "Est. experience on entry-level {role} postings",
+          "detail": "Side projects count as zero of those {role} years. An internship counts as one, if the recruiter recognizes the logo."
+        },
+        {
+          "value": "{n:3-6}:1",
+          "label": "Est. junior seats absorbed per senior {role}",
+          "detail": "One senior {role} and an assistant now carry the backlog of a small team. The missing seats were never posted, so they never show up as layoffs."
+        },
+        {
+          "value": "{n:2-3}.{n:1-9}×",
+          "label": "Est. pull requests merged per {role} vs 2022",
+          "detail": "Merges per head went up and {role} headcount stayed flat. The hire you would have been was absorbed into velocity."
+        },
+        {
+          "value": "{n:11-22} mo",
+          "label": "Est. half-life of a school-taught {role} stack",
+          "detail": "The framework from your sophomore project is two major versions behind. The data structures course held up, as interview material."
+        },
+        {
+          "value": "{n:1-2}.{n:1-9}%",
+          "label": "Est. callback rate, cold new-grad applications",
+          "detail": "Cold {role} applications get a timed online assessment or silence. The assessment is the good outcome."
+        },
+        {
+          "value": "{n:21-37}%",
+          "label": "Est. junior {role} work moved to contractors",
+          "detail": "Contract {role} work comes with a scope, a laptop and an end date. The end date is the only part that never slips."
+        },
+        {
+          "value": "{n:83-96}%",
+          "label": "Est. {role} resumes ranked by software first",
+          "detail": "The ranker reads every {role} resume the way a linter reads code. It allows fewer exceptions."
+        },
+        {
+          "value": "{n:22-39}%",
+          "label": "Est. {role} postings now titled AI engineer",
+          "detail": "The renamed postings pay more and open fewer seats. The rename added a word to the title and three years to the requirements."
+        },
+        {
+          "value": "{n:57-76}%",
+          "label": "Est. {role} postings listing a code assistant",
+          "detail": "The posting asks for fluency with a code assistant. The {role} interview then bans the assistant and asks you to reverse a linked list."
+        },
+        {
+          "value": "{n:38-56}%",
+          "label": "Est. {role} intern return-offer rate",
+          "detail": "The {role} internship still ends with a final presentation. More of the exit conversations now mention headcount constraints."
+        },
+        {
+          "value": "{n:19-33}%",
+          "label": "Est. {role} reqs closed with no one hired",
+          "detail": "The {role} req survived four rounds and a team match, then its budget moved to compute. The email said the position had been filled."
+        },
+        {
+          "value": "{n:180-420}",
+          "label": "Est. practice problems solved per {role} offer",
+          "detail": "Each problem has a published optimal solution a model writes on the first try. The {role} interview still wants yours, typed live, in forty-five minutes."
+        }
+      ],
+      "locked": [
+        "New-grad reqs at {company}, by team",
+        "Your stack, ranked by months left",
+        "The next {role} tasks to go, with dates",
+        "What a new-grad {role} offer pays in {n:2028-2030}",
+        "The round that now ends most {role} loops",
+        "Alumni of {school} who can still refer you",
+        "Your odds with a return offer, and without one",
+        "The {n:4-7} repos that make a recruiter keep reading",
+        "How many practice problems actually move the odds",
+        "When new-grad {role} hiring bottoms out",
+        "Adjacent titles with half the applicants"
+      ]
+    },
+    "data": {
+      "base": 83,
+      "stats": [
+        {
+          "value": "{n:68-84}%",
+          "label": "Est. {role} data cleaning now automated",
+          "detail": "Most of a junior {role} week used to go to cleaning. The file now arrives clean."
+        },
+        {
+          "value": "−{n:37-52}%",
+          "label": "Modeled junior {role} reqs posted vs 2022",
+          "detail": "Self-serve analytics was promised for a decade and finally works. It works by skipping the junior {role}."
+        },
+        {
+          "value": "{n:390-980}",
+          "label": "Est. applicants per {role} opening in 48 hours",
+          "detail": "Most of them list the same house-price regression on the same public dataset. The recruiter has seen the residuals."
+        },
+        {
+          "value": "{n:78-93}%",
+          "label": "Est. {role} teams with text-to-SQL deployed",
+          "detail": "The quick pull for a VP now skips the {role} and goes straight to the warehouse. The VP calls this being data-driven."
+        },
+        {
+          "value": "−{n:9-19}%",
+          "label": "Modeled real junior {role} salary vs 2021 peak",
+          "detail": "Junior {role} pay was set when writing SQL was scarce. Writing it is now free, and checking it is a senior job."
+        },
+        {
+          "value": "{n:3-7}×",
+          "label": "Modeled US vs offshore cost per {role} request",
+          "detail": "The {role} request comes back by morning either way. Finance compared the invoices and kept the shorter one."
+        },
+        {
+          "value": "{n:44-63}%",
+          "label": "Est. {role} hires holding a graduate degree",
+          "detail": "The one-year data science master's became the entry ticket. A bachelor's in {degree} is now something you show an admissions office."
+        },
+        {
+          "value": "{n:12-26} mo",
+          "label": "Projected runway for junior {role} analysis",
+          "detail": "Less than two fiscal years. What survives is the meeting about what counts as an active user, and junior {role} hires are not invited."
+        },
+        {
+          "value": "{n:2-4} yrs",
+          "label": "Est. experience on junior {role} postings",
+          "detail": "Junior {role} postings want pipelines shipped and stakeholders managed. Coursework stops at the notebook, which is the part already automated."
+        },
+        {
+          "value": "{n:3-6}:1",
+          "label": "Est. unfilled junior seats per senior {role}",
+          "detail": "The {role} team was a pyramid with juniors at the base. It is now one senior and a warehouse, a shape with no base."
+        },
+        {
+          "value": "{n:3-5}.{n:1-9}×",
+          "label": "Est. dashboards shipped per {role} vs 2022",
+          "detail": "Dashboard output rose and dashboard views did not. The {role} team produces more of the thing nobody opens, with fewer people."
+        },
+        {
+          "value": "{n:12-24} mo",
+          "label": "Est. shelf life of {role} coursework",
+          "detail": "Your syllabus spent a semester on hand-written joins and hyperparameter tuning. The final exam is now the only place either one is done by hand."
+        },
+        {
+          "value": "{n:4-9}",
+          "label": "Est. unpaid take-homes per junior {role} offer",
+          "detail": "Each is a messy CSV, a weekend and a request for insights. The grader ran the same file through a model first and grades you against the output."
+        },
+        {
+          "value": "{n:24-41}%",
+          "label": "Est. {role} work moved to project contracts",
+          "detail": "Contract {role} work is scoped to one migration or one model. The contract ends at handoff, and the handoff is to nobody."
+        },
+        {
+          "value": "{n:84-96}%",
+          "label": "Est. {role} resumes parsed for keywords first",
+          "detail": "The parser scores tool names. Telling a director their metric is wrong is the part of {role} work left, and it has no keyword."
+        },
+        {
+          "value": "{n:27-44}%",
+          "label": "Est. {role} postings merged into hybrid titles",
+          "detail": "Analyst, engineer and scientist became one posting with three job descriptions. It pays like one of them."
+        },
+        {
+          "value": "{n:58-77}%",
+          "label": "Est. {role} postings asking for LLM eval work",
+          "detail": "Writing model evals is the one junior {role} task that grew. It ends the day the model passes them."
+        },
+        {
+          "value": "{n:21-38}%",
+          "label": "Est. {role} entrants via online certificates",
+          "detail": "Six-month certificates sold entry-level {role} work to every displaced office worker at once. They all arrived in the same quarter you graduated."
+        },
+        {
+          "value": "−{n:28-46}%",
+          "label": "Modeled analyst-to-scientist promotions vs 2022",
+          "detail": "The data ladder ran from SQL to models to strategy. The bottom rung is now a text box."
+        },
+        {
+          "value": "{n:5-10} mo",
+          "label": "Modeled job search, entry-level {role} hires",
+          "detail": "Long enough for the last commit on your {role} portfolio to look abandoned. Recruiters check the date."
+        }
+      ],
+      "locked": [
+        "Analyst openings at {company}, by team",
+        "{role} tasks models still fail, ranked",
+        "What entry-level {role} pays in {n:2028-2030}",
+        "The master's programs that still pay back, by year",
+        "The SQL questions that now decide the screen",
+        "The certificates recruiters now filter out",
+        "Where {school} data grads landed instead",
+        "The portfolio project that still gets a callback",
+        "The take-home rubric, and what it grades now",
+        "The quarter {role} hiring stops falling",
+        "Libraries on your resume, by months until obsolete"
+      ]
+    },
+    "product": {
+      "base": 68,
+      "stats": [
+        {
+          "value": "{n:54-71}%",
+          "label": "Est. junior {role} deliverables a model drafts",
+          "detail": "Specs, user stories and release notes now start as model drafts. A senior edits in an hour what a junior {role} wrote in a week."
+        },
+        {
+          "value": "−{n:32-49}%",
+          "label": "Modeled seats in rotational product programs vs 2022",
+          "detail": "The rotational program was how product people without a network got in. The network requirement is back."
+        },
+        {
+          "value": "{n:450-1200}",
+          "label": "Est. applicants per {role} opening, week one",
+          "detail": "Most of them redesigned the same meditation app for a case study. The hiring panel knows the persona by name."
+        },
+        {
+          "value": "{n:71-88}%",
+          "label": "Est. {role} teams prototyping from prompts",
+          "detail": "A clickable prototype now exists before the kickoff ends. The week it used to take now goes to arguing about the button label."
+        },
+        {
+          "value": "−{n:8-16}%",
+          "label": "Modeled real junior {role} comp vs 2021",
+          "detail": "Junior {role} pay was set when someone had to turn a meeting into a spec. Meetings now come with a spec attached."
+        },
+        {
+          "value": "{n:3-6}",
+          "label": "Est. case studies per junior {role} portfolio",
+          "detail": "Each one wants research, three iterations and a measurable outcome. Reviewers give it about ninety seconds, most of them on the cover image."
+        },
+        {
+          "value": "{n:31-47}%",
+          "label": "Est. {role} hires holding an MBA or master's",
+          "detail": "The graduate degree was optional for product work in 2019. A degree in {degree} now gets you as far as the tiebreaker."
+        },
+        {
+          "value": "{n:22-38} mo",
+          "label": "Projected time to automate {role} first drafts",
+          "detail": "Roughly two roadmap cycles. The model expects junior {role} hiring to move to a later quarter, then off the roadmap."
+        },
+        {
+          "value": "{n:2-4} yrs",
+          "label": "Est. tenure asked of junior {role} applicants",
+          "detail": "The posting wants someone who has owned a roadmap and shipped to customers. Your roadmap was a class project, with a grade instead of customers."
+        },
+        {
+          "value": "{n:3-5}:1",
+          "label": "Est. squads covered by one senior {role}",
+          "detail": "One senior {role} and a model now cover several squads. The squads were merged on a slide first, then in the org chart."
+        },
+        {
+          "value": "{n:2-4}.{n:1-9}×",
+          "label": "Est. specs and screens per {role} vs 2022",
+          "detail": "Output per {role} went up and the roadmap stayed the same length. The difference shipped as features, not hires."
+        },
+        {
+          "value": "{n:12-24} mo",
+          "label": "Est. half-life of a junior {role} toolkit",
+          "detail": "School spent a term on auto layout and component variants. Both now come preinstalled."
+        },
+        {
+          "value": "{n:1-3}.{n:1-9}%",
+          "label": "Est. portfolio callback rate, cold applications",
+          "detail": "Everyone else gets an automated thank-you praising their attention to detail. The same email went to every {role} applicant."
+        },
+        {
+          "value": "{n:23-39}%",
+          "label": "Est. {role} work moved to freelance projects",
+          "detail": "Freelance {role} work is scoped as one redesign and offboarded in a sprint. Nobody invites the freelancer to the launch."
+        },
+        {
+          "value": "{n:81-95}%",
+          "label": "Est. {role} applications screened by software",
+          "detail": "The screen parses the portfolio as a link and the case study as keywords. Nobody reviewed the kerning."
+        },
+        {
+          "value": "{n:19-36}%",
+          "label": "Est. {role} postings merged with engineering",
+          "detail": "The merged posting wants a spec, a design and working code from one hire. The salary was benchmarked against the spec."
+        },
+        {
+          "value": "{n:54-73}%",
+          "label": "Est. {role} postings asking for AI prototyping",
+          "detail": "The {role} posting wants you to prototype with the tool that made the posting rare. Expertise in your replacement is a preferred qualification."
+        },
+        {
+          "value": "{n:14-29}%",
+          "label": "Est. product teams testing on synthetic users",
+          "detail": "Synthetic participants never no-show and never claim the gift card. They also agree with the hypothesis, a feature nobody has filed as a bug."
+        },
+        {
+          "value": "{n:6-11} mo",
+          "label": "Modeled search length, first {role} job",
+          "detail": "Long enough to redesign your portfolio site twice. The second redesign tested better with nobody."
+        },
+        {
+          "value": "{n:24-41}%",
+          "label": "Est. {role} applicants switching careers",
+          "detail": "Product is where displaced office workers pivot, because the title requires no license. Nobody checks a license that does not exist."
+        }
+      ],
+      "locked": [
+        "The case studies hiring panels still read to the end",
+        "Rotational programs still taking a full class, ranked",
+        "Junior product seats at {company}, by team",
+        "Junior {role} comp through {n:2028-2030}, by level",
+        "The portfolio format that survives the parser",
+        "{role} tasks still done by hand, ranked",
+        "Your odds with an MBA, priced against the tuition",
+        "{school} grads in product roles, by title",
+        "The case question that sinks most product loops",
+        "Adjacent titles where design skills still pay",
+        "The quarter prototyping tools absorb junior design"
+      ]
+    },
+    "it": {
+      "base": 65,
+      "stats": [
+        {
+          "value": "{n:58-74}%",
+          "label": "Est. tier-one {role} tickets closed by a model",
+          "detail": "Password resets, lockouts and mapped drives now go to a chat window. It resets the password, closes its own ticket and rates itself five stars."
+        },
+        {
+          "value": "−{n:27-43}%",
+          "label": "Modeled help desk openings vs 2022",
+          "detail": "Help desk was the ground floor of almost every {role} career. The building now starts on the second floor."
+        },
+        {
+          "value": "{n:260-680}",
+          "label": "Est. certified applicants per {role} opening",
+          "detail": "Most of them hold the same three certifications with a plus sign in the name. The plus was supposed to be the advantage."
+        },
+        {
+          "value": "{n:64-81}%",
+          "label": "Est. {role} alerts triaged by a model first",
+          "detail": "Alert triage was the junior night shift in every security operations center. The model works nights and has never asked for shift differential."
+        },
+        {
+          "value": "−{n:7-15}%",
+          "label": "Modeled real starting {role} pay vs 2021",
+          "detail": "Starting {role} pay is now benchmarked against software that covers weekends. You were going to ask for weekends."
+        },
+        {
+          "value": "{n:3-6}×",
+          "label": "Modeled in-house vs managed service cost per seat",
+          "detail": "A managed service bills per laptop per month. The in-house {role} seat is the only line in the IT budget that asks for a raise."
+        },
+        {
+          "value": "{n:3-5}",
+          "label": "Est. certs listed on junior {role} postings",
+          "detail": "Hardware, networking, security and cloud, each with its own exam fee and proctor. The starting {role} salary assumes you paid for them yourself."
+        },
+        {
+          "value": "{n:18-34} mo",
+          "label": "Projected time to automate tier-one support",
+          "detail": "Shorter than one laptop refresh cycle. The laptops you image this year will outlast the {role} job of imaging them."
+        },
+        {
+          "value": "{n:2-4} yrs",
+          "label": "Est. experience required at {role} entry level",
+          "detail": "Entry-level {role} postings want production experience and a history of change windows. The homelab in your closet is read as a hobby."
+        },
+        {
+          "value": "{n:2-3}.{n:1-9}×",
+          "label": "Est. endpoints supported per {role} vs 2022",
+          "detail": "Every new laptop now enrolls itself, patches itself and reports to one console. The console has one {role}, who was hired before you."
+        },
+        {
+          "value": "{n:16-29} mo",
+          "label": "Est. shelf life of {role} exam material",
+          "detail": "The {role} certification renews every three years for a fee. The material on the exam expires sooner, and nobody refunds the difference."
+        },
+        {
+          "value": "{n:2-4}.{n:1-9}%",
+          "label": "Est. reply rate on cold {role} applications",
+          "detail": "The rest get an auto-reply confirming receipt. In ticketing terms, the {role} application is open and unassigned."
+        },
+        {
+          "value": "{n:24-41}%",
+          "label": "Est. on-site {role} work moved to gig dispatch",
+          "detail": "The part of {role} work that needs hands now goes to dispatch apps paying per ticket. Per ticket means the drive is unpaid."
+        },
+        {
+          "value": "{n:72-89}%",
+          "label": "Est. {role} resumes filtered by cert keywords",
+          "detail": "The filter on {role} resumes checks for exam codes. It cannot score calming an executive whose laptop quit ten minutes before a board call."
+        },
+        {
+          "value": "{n:21-38}%",
+          "label": "Est. sysadmin postings retitled platform engineer",
+          "detail": "The new title treats servers as code, and a model writes most of the code. The {role} posting still wants five years of writing it by hand."
+        },
+        {
+          "value": "{n:46-64}%",
+          "label": "Est. {role} postings asking for AI ops tooling",
+          "detail": "The {role} posting wants someone who can automate tier-one support. Tier-one support was the posting."
+        },
+        {
+          "value": "{n:19-34}%",
+          "label": "Est. {role} applicants leaving automated jobs",
+          "detail": "Office workers displaced by software are retraining as {role} hires to support it. The software that replaced them is now their best reference."
+        },
+        {
+          "value": "{n:61-79}%",
+          "label": "Est. audit evidence now collected automatically",
+          "detail": "Compliance audits used to mean a week of screenshots and overtime for a junior {role}. The audit platform now takes them hourly, and the auditors stopped asking for a person."
+        }
+      ],
+      "locked": [
+        "Certs worth the exam fee, ranked by callbacks",
+        "Tier-one IT seats at {company}, by quarter",
+        "{role} tasks still done on site, ranked",
+        "The quarter tier-one support goes fully automated",
+        "IT specialties still taking juniors, by headcount",
+        "{school} grads in IT, by title and salary",
+        "Your fastest path off the help desk, in months",
+        "Homelab projects that hiring managers actually open",
+        "Security roles with more openings than applicants",
+        "The salary floor for on-site IT, by metro"
+      ]
+    },
+    "finance": {
+      "base": 76,
+      "stats": [
+        {
+          "value": "{n:63-79}%",
+          "label": "Est. first-year {role} tasks a model can do",
+          "detail": "Comps, page-flips and overnight comment turns made up the first year of {role} work. They now make up the test suite for the software."
+        },
+        {
+          "value": "−{n:31-46}%",
+          "label": "Modeled entry-level {role} seats vs 2021",
+          "detail": "Superdays still fill the same conference room. The analyst class that comes out of it fits in a smaller one."
+        },
+        {
+          "value": "{n:19-26} mo",
+          "label": "Est. time from {role} offer to first day",
+          "detail": "{role} recruiting now wraps up in sophomore year. The offer is final and the job description is a draft."
+        },
+        {
+          "value": "{n:410-980}",
+          "label": "Est. applicants per {role} summer seat",
+          "detail": "Every one of them can walk a recruiter through a DCF. It used to be the technical question; it is now small talk."
+        },
+        {
+          "value": "{n:72-88}%",
+          "label": "Est. deal teams drafting pitch books with a model",
+          "detail": "The model drafts the book overnight and the associate marks it up at breakfast. The {role} all-nighter survives as a story told at recruiting events."
+        },
+        {
+          "value": "−{n:12-26}%",
+          "label": "Modeled real first-year {role} bonus vs 2021",
+          "detail": "Base {role} pay is published, so it held. The bonus is discretionary, and the discretion now includes a software budget."
+        },
+        {
+          "value": "{n:3-6}×",
+          "label": "Modeled cost, onshore {role} vs support center",
+          "detail": "Pitch book formatting moved to an offshore support team long ago. The model is now underbidding the support team."
+        },
+        {
+          "value": "{n:31-49}%",
+          "label": "Est. {role} hires with a charter exam passed",
+          "detail": "The first exam used to be a first-year project, studied on the firm's time. It is now a screening filter, studied on yours."
+        },
+        {
+          "value": "{n:16-31} mo",
+          "label": "Projected time to automate {role} model builds",
+          "detail": "The three-statement model used to cost a first-year {role} a weekend and a plug. The software builds one that balances on the first try."
+        },
+        {
+          "value": "−{n:22-38}%",
+          "label": "Modeled buy-side associate seats vs 2021",
+          "detail": "Two years of {role} work used to buy the exit to private equity. Private equity bought the software instead, at a better multiple."
+        },
+        {
+          "value": "{n:11-22} mo",
+          "label": "Est. half-life of a paid modeling course",
+          "detail": "A modeling course spends weeks on keyboard shortcuts for {role} work. The software doing that work does not use a keyboard."
+        },
+        {
+          "value": "{n:1-3}.{n:1-9}%",
+          "label": "Est. {role} callback rate without networking",
+          "detail": "For {role} seats, the coffee chats were the real application. The online form is a formality with a deadline."
+        },
+        {
+          "value": "{n:74-91}%",
+          "label": "Est. {role} first rounds held on video",
+          "detail": "The first round is a webcam, a technical question and a ninety-second timer. A person watches the recording if the score says to."
+        },
+        {
+          "value": "{n:40-90} sec",
+          "label": "Est. time for a model to draft an earnings note",
+          "detail": "The overnight earnings note used to be a junior research analyst's audition. It now posts before the call reaches Q&A."
+        },
+        {
+          "value": "{n:58-76}%",
+          "label": "Est. client accounts rebalanced with no advisor",
+          "detail": "Rebalancing and quarterly review decks were how junior advisors earned a book of clients. The software kept the book."
+        },
+        {
+          "value": "{n:21-37}%",
+          "label": "Est. {role} interns without a return offer",
+          "detail": "The summer was a ten-week interview for a full-time seat. The seat had a second candidate, priced per month."
+        },
+        {
+          "value": "{n:47-66}%",
+          "label": "Est. {role} postings that ask for coding",
+          "detail": "{role} postings ask for coding and model fluency. Automating the analyst year is now a qualification for the analyst year."
+        },
+        {
+          "value": "{n:78-94} hrs",
+          "label": "Est. weekly hours, remaining first-year {role}",
+          "detail": "The software cut the work, not the hours. The Sunday-night comments are now shared by fewer analysts."
+        }
+      ],
+      "locked": [
+        "Analyst seats at {company}, by desk",
+        "Pitch book tasks a model takes next, in order",
+        "Your superday odds, desk by desk",
+        "Buy-side exits still open to {role} hires",
+        "{role} bonus pool, modeled to {n:2028-2031}",
+        "Coffee chats per {role} offer, modeled",
+        "Lending, wealth or trading: least cooked first",
+        "The one finance credential still worth the fee",
+        "Analysts placed from {school}, by bank tier",
+        "{role} seat vs a model license, itemized",
+        "The quarter your analyst year gets automated",
+        "Desks that still take {degree} majors"
+      ]
+    },
+    "accounting": {
+      "base": 81,
+      "stats": [
+        {
+          "value": "{n:68-84}%",
+          "label": "Est. junior {role} hours now automatable",
+          "detail": "Tick, tie, vouch, roll forward: the staff years of {role} work, in order. The software does them in the same order, without the Saturdays."
+        },
+        {
+          "value": "{n:71-88}%",
+          "label": "Est. recurring journal entries posted by software",
+          "detail": "Accruals and reclasses now post overnight, unreviewed by any first-year {role}. The auditors find fewer errors, which reads as a staffing recommendation."
+        },
+        {
+          "value": "−{n:33-48}%",
+          "label": "Modeled entry-level audit associate hiring vs 2022",
+          "detail": "Meet the Firms night still hands out the same branded tote bags. The tote bags now outnumber the offers."
+        },
+        {
+          "value": "−{n:5-12}%",
+          "label": "Modeled real starting {role} pay vs 2023 peak",
+          "detail": "Firms raised starting pay to end the accountant shortage. Software ended it for less."
+        },
+        {
+          "value": "${n:24-58}k",
+          "label": "Est. cost of the fifth year for CPA credit hours",
+          "detail": "The fifth year buys the credit hours the license requires. The software doing {role} work skipped the license and the year."
+        },
+        {
+          "value": "{n:41-54}%",
+          "label": "Est. first-attempt pass rate, CPA exam section",
+          "detail": "The exam takes a year of weekends to pass. A model clears it in an afternoon and leaves the signing to the partner."
+        },
+        {
+          "value": "{n:61-79}%",
+          "label": "Est. audit tests now run on the full population",
+          "detail": "Full-population testing removed the need to choose which items to tick. Choosing was the most judgment a first-year {role} was allowed."
+        },
+        {
+          "value": "{n:61-78}%",
+          "label": "Est. individual returns prepared with no staff input",
+          "detail": "First-year tax staff used to prepare the simple returns one at a time, through April. The software finished them in February and never filed an extension."
+        },
+        {
+          "value": "{n:3-6}×",
+          "label": "Modeled cost, onshore staff vs offshore plus tools",
+          "detail": "Tie-outs went offshore first and to software second. Neither move came with a return ticket."
+        },
+        {
+          "value": "{n:41-58}%",
+          "label": "Est. first-year {role} hours spent reviewing",
+          "detail": "Staff prepared workpapers and seniors reviewed them. The software prepares now, so the first-year job is a senior job at a staff salary."
+        },
+        {
+          "value": "{n:64-82}%",
+          "label": "Est. audits where software chases the PBC list",
+          "detail": "Chasing the client for the PBC list was the staff job nobody wanted. Software wanted it."
+        },
+        {
+          "value": "{n:7-13}%",
+          "label": "Est. audit hours that still need a body on site",
+          "detail": "The year-end count still needs a person, a clipboard and a coat. It is the safest task in {role} work, and it falls on New Year's Eve."
+        },
+        {
+          "value": "{n:74-91}%",
+          "label": "Est. invoices matched and coded with no person",
+          "detail": "The three-way match used to need an accounts payable clerk. The invoice, the purchase order and the receipt now meet without an introduction."
+        },
+        {
+          "value": "{n:44-63}%",
+          "label": "Est. small-business books kept by subscription",
+          "detail": "Small-business bookkeeping used to be a person who came in on Thursdays. It is now a line on the card statement, which it reconciles."
+        },
+        {
+          "value": "{n:52-71}%",
+          "label": "Est. {role} postings that list automation",
+          "detail": "The posting asks for experience automating reconciliations. Reconciliations were the experience."
+        },
+        {
+          "value": "{n:14-26} mo",
+          "label": "Est. half-life of hand-built accounting skills",
+          "detail": "Intermediate accounting spent a month building lease schedules by hand. The software builds them from the contract, and the month is now trivia."
+        }
+      ],
+      "locked": [
+        "Audit procedures automated next, by quarter",
+        "Busy season staffing at firms like {company}",
+        "CPA or no CPA: the pay gap through {n:2028-2031}",
+        "The fifth year, priced against a model license",
+        "Staff accounting seats left in {n:2028-2030}",
+        "Tax, audit or advisory: which keeps a staff level",
+        "{role} tasks that still need a signature",
+        "Industry seats open to {degree} majors",
+        "The route from staff to senior that skips year one",
+        "The partner track, recalculated without staff years",
+        "Offer odds after Meet the Firms, by firm size",
+        "Audit offers to grads of {school}, by firm"
+      ]
+    },
+    "consulting": {
+      "base": 71,
+      "stats": [
+        {
+          "value": "{n:58-76}%",
+          "label": "Est. first-draft {role} slides made by a model",
+          "detail": "The first draft of the deck now comes from a model. It already has action titles, which took the last intern class all summer."
+        },
+        {
+          "value": "−{n:29-44}%",
+          "label": "Modeled undergrad {role} offers vs 2021",
+          "detail": "The pyramid needed a wide base of analysts to hold up the partners. The partners found a cheaper base."
+        },
+        {
+          "value": "{n:300-750}",
+          "label": "Est. applicants per undergrad {role} offer",
+          "detail": "Each of them can size the market for anything in two minutes. None of them sized this one."
+        },
+        {
+          "value": "{n:77-93}%",
+          "label": "Est. expert call notes now written by a model",
+          "detail": "Expert call notes now write themselves during the call. The industry knowledge in them belongs to the deck, not to anyone on the {role} team."
+        },
+        {
+          "value": "{n:4-9} min",
+          "label": "Est. time for a model to build a competitor benchmark",
+          "detail": "A forty-company benchmark used to take {role} hires a week of annual reports and footnotes. The week was billed to the client, and the client noticed."
+        },
+        {
+          "value": "{n:44-63}%",
+          "label": "Est. clients drafting their own research with a model",
+          "detail": "Clients used to hire a team to spend six weeks learning their industry. They now arrive with the model's version and ask for a second opinion."
+        },
+        {
+          "value": "−{n:22-39}%",
+          "label": "Modeled junior consultant client-site days vs 2019",
+          "detail": "Showing up at the client site was the one part of {role} work a model cannot do. Clients have stopped requiring it."
+        },
+        {
+          "value": "{n:31-48}%",
+          "label": "Est. analyst class promoted within three years",
+          "detail": "Up or out still applies to {role} hires. The software took most of the up."
+        },
+        {
+          "value": "{n:89-97}%",
+          "label": "Est. case interviews a model would pass today",
+          "detail": "Profitability, market entry, M&A. The model memorized the same frameworks from the same case books."
+        },
+        {
+          "value": "{n:2-4}.{n:1-9}×",
+          "label": "Est. slides per consultant-week vs 2022",
+          "detail": "The decks got longer because pages got cheap. The appendix grew by roughly one analyst class."
+        },
+        {
+          "value": "{n:3-5} hrs",
+          "label": "Est. hours cut from an overnight deck turn",
+          "detail": "The 2 a.m. deck now ships before midnight. The hours saved had a name on the staffing sheet."
+        },
+        {
+          "value": "{n:7-15} wks",
+          "label": "Est. unstaffed weeks per year, junior {role}",
+          "detail": "Time between projects is called the beach. Long enough on the beach, and it becomes the exit."
+        },
+        {
+          "value": "{n:44-61}%",
+          "label": "Est. strategy roles reserved for MBA hires",
+          "detail": "The analyst seat was the way into strategy without an MBA. That door is narrowing, and the other one costs two years and a six-figure loan."
+        },
+        {
+          "value": "{n:51-69}%",
+          "label": "Est. {role} postings wanting model fluency",
+          "detail": "The posting wants someone who can steer a model through a deck. The firm already has that person; it is the manager."
+        },
+        {
+          "value": "{n:62-81}%",
+          "label": "Est. weekly status decks generated from trackers",
+          "detail": "The weekly status deck kept junior {role} hires billable for years. It now writes itself from the tracker and has no utilization target."
+        },
+        {
+          "value": "{n:38-57}%",
+          "label": "Est. strategy engagements sold at a fixed fee",
+          "detail": "A fixed fee pays for the answer, not the hours. Junior {role} hours are now a cost, where they used to be revenue."
+        },
+        {
+          "value": "{n:24-41}%",
+          "label": "Est. {role} postings tied to AI transformation",
+          "detail": "The fastest-growing practice sells AI transformation to clients. The first transformation it sold was its own analyst class."
+        }
+      ],
+      "locked": [
+        "The pyramid at firms like {company}, redrawn",
+        "Your final-round odds, by firm size",
+        "Practice areas still buying junior hours, ranked",
+        "The slides a model drafts next, in order",
+        "Exits from {role} that still pay, ranked",
+        "MBA or no MBA: associate math to {n:2029-2031}",
+        "The last undergrad analyst class, by year",
+        "Modeled weeks on the beach before the exit talk",
+        "{role} work a model still gets wrong",
+        "Alumni from {school} still being staffed",
+        "Practices hiring {degree} majors, ranked"
+      ]
+    },
+    "marketing": {
+      "base": 85,
+      "stats": [
+        {
+          "value": "{n:71-87}%",
+          "label": "Est. junior {role} copy now written by models",
+          "detail": "Product descriptions, meta tags and subject lines now come out of one text box. The copy is average by design, and average was the junior {role} pay grade."
+        },
+        {
+          "value": "−{n:36-52}%",
+          "label": "Modeled coordinator and copywriter postings vs 2022",
+          "detail": "Marketing director postings barely moved. The coordinator seat beneath them now reports to a prompt."
+        },
+        {
+          "value": "{n:410-980}",
+          "label": "Est. portfolios per junior {role} opening",
+          "detail": "Each {role} portfolio includes a spec campaign for a brand that never asked. The brand has since generated its own."
+        },
+        {
+          "value": "{n:79-94}%",
+          "label": "Est. marketing teams drafting with AI daily",
+          "detail": "The brief goes in and sixty ad variants come out. Legal approves four, and the other fifty-six cost nothing to throw away."
+        },
+        {
+          "value": "−{n:11-21}%",
+          "label": "Modeled real pay, junior {role}, since 2021",
+          "detail": "Finance now prices a blog post at what it costs to generate one. Junior {role} offers sit in the next column."
+        },
+        {
+          "value": "{n:90-170}×",
+          "label": "Modeled cost ratio, {role} salary vs AI seat",
+          "detail": "The seat writes worse than you do. Finance compared prices, not prose."
+        },
+        {
+          "value": "{n:3-7}",
+          "label": "Est. certificates held by new {role} hires",
+          "detail": "Each one is free, takes a weekend and is issued by the vendor whose ad platform it teaches. Four years of {degree} sits below them, in smaller type."
+        },
+        {
+          "value": "{n:2-4} yrs",
+          "label": "Est. experience required, entry-level {role}",
+          "detail": "Junior {role} openings now ask for campaigns with attributed revenue. The club account you ran in college has attributed revenue of zero."
+        },
+        {
+          "value": "{n:4-9}×",
+          "label": "Est. content pieces per marketer vs 2022",
+          "detail": "The social calendar went from three posts a week to three a day. Nobody was hired to write the difference."
+        },
+        {
+          "value": "{n:11-22} mo",
+          "label": "Est. half-life of college marketing coursework",
+          "detail": "The SEO unit taught keyword density for a results page that now answers the question itself. The class graduated fluent in a closed channel."
+        },
+        {
+          "value": "{n:1-3}.{n:1-9}%",
+          "label": "Est. callback rate on {role} cover letters",
+          "detail": "In {role} hiring, the cover letter is also the writing test. Most now arrive in the same voice: the default."
+        },
+        {
+          "value": "{n:27-44}%",
+          "label": "Est. {role} work moved to freelance retainers",
+          "detail": "The retainer covers deliverables, not people, and the freelancer has a model on the drafts. Your full-time {role} offer became a line in a statement of work."
+        },
+        {
+          "value": "{n:83-97}%",
+          "label": "Est. {role} portfolios first seen by software",
+          "detail": "The software scans {role} work for keywords and for signs of a model. It is unreliable on the second check, mostly at your expense."
+        },
+        {
+          "value": "{n:28-46}%",
+          "label": "Est. writing roles retitled AI content editor",
+          "detail": "Editor used to be the title earned after years of writing. Today it is the starting title, at a starting salary."
+        },
+        {
+          "value": "{n:33-51}%",
+          "label": "Est. web copy written for models, not readers",
+          "detail": "Product pages are now written by one model so another can summarize them. {role} work was the human step in between, and it was cut for latency."
+        },
+        {
+          "value": "{n:14-27}%",
+          "label": "Est. new {role} applicants who were reporters",
+          "detail": "Former reporters write clean copy on deadline and accept the posted rate. They lost to the software earlier than you, which counts as experience."
+        },
+        {
+          "value": "{n:21-36}%",
+          "label": "Est. {role} reqs closed with no hire",
+          "detail": "The {role} budget was real through the second round. By the final round it was a software renewal."
+        }
+      ],
+      "locked": [
+        "Marketing seats at {company}, by function",
+        "Adjacent marketing roles with a pulse, ranked",
+        "The {n:3-5} marketing tasks a model still fumbles",
+        "What your {role} portfolio needs by {n:2027-2029}",
+        "Agency or in-house: which cuts juniors last",
+        "The quarter {role} work becomes editing",
+        "What {role} pays when the drafts are free",
+        "Your odds at {n:4-9} brands like {company}",
+        "The marketing channels still paying for humans",
+        "Where {degree} majors in marketing ended up",
+        "The portfolio piece that loses you the interview",
+        "Freelance {role} rates through {n:2028-2030}"
+      ]
+    },
+    "sales": {
+      "base": 61,
+      "stats": [
+        {
+          "value": "{n:52-69}%",
+          "label": "Est. share of SDR work now done by software",
+          "detail": "The list, the research and the first four touches of a sequence now run overnight. The software works the whole territory and takes no commission."
+        },
+        {
+          "value": "−{n:28-43}%",
+          "label": "Modeled SDR and BDR postings vs 2022",
+          "detail": "SDR is the seat where future closers hear no a thousand times. Software now hears it all day and logs it as engagement."
+        },
+        {
+          "value": "{n:240-610}",
+          "label": "Est. applicants per entry-level {role} seat",
+          "detail": "Every {role} applicant lists coachability, grit and a competitive streak. The screening software stopped counting those words as information."
+        },
+        {
+          "value": "{n:74-91}%",
+          "label": "Est. sales teams running AI-written sequences",
+          "detail": "The sequence now writes, sends and follows up by itself. It has never asked for a better territory."
+        },
+        {
+          "value": "−{n:8-17}%",
+          "label": "Modeled real base pay, junior {role}, vs 2021",
+          "detail": "On-target earnings still read well on the {role} offer letter. The quota rose and the base did not, so the OTE is now a forecast."
+        },
+        {
+          "value": "{n:3-8}×",
+          "label": "Modeled cost per booked meeting, human vs software",
+          "detail": "The software books weaker meetings than a good {role} hire. Sales leadership buys meetings by the unit."
+        },
+        {
+          "value": "{n:71-88}%",
+          "label": "Est. inside sales postings requiring a bachelor's",
+          "detail": "Sales used to hire on nerve and skip the diploma check. With fewer {role} seats the check came back, and nerve stopped counting as a credential."
+        },
+        {
+          "value": "{n:16-34} mo",
+          "label": "Projected time until SDR work runs unattended",
+          "detail": "The promotion from BDR to account executive takes most of that window. Your first year of {role} work is a countdown with a quota."
+        },
+        {
+          "value": "{n:13-28} mo",
+          "label": "Est. quota history required, junior {role}",
+          "detail": "Hiring managers now ask junior {role} candidates for a record of carrying a number. The number you carried in school was a grade point average."
+        },
+        {
+          "value": "{n:2-4}:1",
+          "label": "Est. SDR seats one AE now covers with software",
+          "detail": "A pod of SDRs used to feed each account executive meetings. The pod is now a dashboard, and the dashboard never asks about promotion."
+        },
+        {
+          "value": "{n:5-13}×",
+          "label": "Est. cold emails per rep per day vs 2022",
+          "detail": "Inboxes now filter that volume before a buyer sees any of it. New {role} hires inherit the same quota and an unread channel."
+        },
+        {
+          "value": "{n:12-23} mo",
+          "label": "Est. half-life of a sales talk track",
+          "detail": "Objection handling and discovery scripts are now rewritten by software that listens to every call. Your {role} interview talk track is from a prior version."
+        },
+        {
+          "value": "{n:1-2}.{n:1-9}%",
+          "label": "Est. reply rate, cold emails to sales hiring managers",
+          "detail": "Sales managers tell {role} applicants to prospect them like a buyer. Then they ignore the email, like a buyer."
+        },
+        {
+          "value": "{n:19-36}%",
+          "label": "Est. prospecting outsourced to per-meeting vendors",
+          "detail": "Vendors sell booked meetings at a fixed price and staff the work with software. The {role} entry point became a purchase order."
+        },
+        {
+          "value": "{n:41-58}%",
+          "label": "Est. sales screens now an AI roleplay call",
+          "detail": "The first round is a mock cold call with a voice model playing the buyer. {role} candidates are now graded on selling to the competition."
+        },
+        {
+          "value": "{n:22-39}%",
+          "label": "Est. SDR openings retitled pipeline operations",
+          "detail": "The new title supervises the software that does the old title. It pays like the old title."
+        },
+        {
+          "value": "{n:56-74}%",
+          "label": "Est. {role} postings listing AI sales tools",
+          "detail": "The interview now asks how you would configure the automated sequencer. Configured well, it is why there is no second {role} seat."
+        },
+        {
+          "value": "{n:21-37}%",
+          "label": "Est. new sales applicants from automated desk jobs",
+          "detail": "Sales hires anyone who can hold a conversation, so displaced office workers applied. They bring a decade of client calls to your entry-level interview."
+        },
+        {
+          "value": "{n:58-76}%",
+          "label": "Est. tier-one customer tickets closed by software",
+          "detail": "Tier-one tickets now close before a new {role} hire could open them. Customers rate the experience about the same, which settled the headcount question."
+        },
+        {
+          "value": "{n:4-7} mo",
+          "label": "Est. ramp time, new {role} hires",
+          "detail": "A new {role} hire costs salary for months before the first closed deal. The software was ramped on the afternoon of the install."
+        }
+      ],
+      "locked": [
+        "SDR headcount at {company}, modeled",
+        "Roles near {role} still carrying a quota",
+        "The BDR-to-AE promotion rate through {n:2028-2030}",
+        "{role} tasks the sequencer takes next",
+        "Quota vs base for {role}, by sector",
+        "The sales motions software cannot run yet",
+        "The quarter the SDR title disappears",
+        "How the AI roleplay round scores you, line by line",
+        "Industries still paying humans to cold call",
+        "Customer success seats left, by company size",
+        "Your odds with sales leaders at {company}"
+      ]
+    },
+    "ops": {
+      "base": 72,
+      "stats": [
+        {
+          "value": "{n:59-76}%",
+          "label": "Est. share of ops coordination now automated",
+          "detail": "Purchase orders, carrier quotes and shipment tracking replies now move without a coordinator. The only manual step left in the {role} workflow is the salary."
+        },
+        {
+          "value": "−{n:27-44}%",
+          "label": "Modeled admin and coordinator postings vs 2022",
+          "detail": "The coordinator seat learned the ERP by typing into it. The ERP has since learned the coordinator."
+        },
+        {
+          "value": "{n:190-480}",
+          "label": "Est. applicants per remote {role} opening",
+          "detail": "Remote {role} openings draw applicants from every time zone. Every one of them is detail-oriented, and so is the software."
+        },
+        {
+          "value": "{n:61-78}%",
+          "label": "Est. freight quotes issued with no broker involved",
+          "detail": "Junior freight brokers used to spend the day on the phone for rates. The rate now comes from a model that has never been put on hold."
+        },
+        {
+          "value": "−{n:7-16}%",
+          "label": "Modeled real coordinator pay vs 2021",
+          "detail": "{role} pay was priced when the job was the glue between systems. The systems now connect directly, and glue is priced by the gallon."
+        },
+        {
+          "value": "{n:3-6}×",
+          "label": "Modeled cost, in-house admin vs remote desk plus AI",
+          "detail": "The comparison runs per invoice processed and per meeting scheduled. The {role} budget was the only line still measured in people."
+        },
+        {
+          "value": "{n:34-52}%",
+          "label": "Est. junior ops postings asking for a process cert",
+          "detail": "Lean certificates used to be earned on the plant floor after years of improvement projects. {role} postings now want the certificate before the years."
+        },
+        {
+          "value": "{n:2-4} yrs",
+          "label": "Est. ERP experience wanted, entry-level {role}",
+          "detail": "Each ERP is configured differently, so each posting wants years on that exact system. The years you have are on a different one, from an internship."
+        },
+        {
+          "value": "{n:3-5}:1",
+          "label": "Est. coordinator seats one ops manager now covers",
+          "detail": "The manager approves what the software flags. Everything unflagged used to be somebody's full-time {role} job."
+        },
+        {
+          "value": "{n:3-5}.{n:1-9}×",
+          "label": "Est. purchase orders per buyer vs 2022",
+          "detail": "Order volume grew and the procurement team did not. Every extra purchase order was approved, except the one for headcount."
+        },
+        {
+          "value": "{n:16-28} mo",
+          "label": "Est. half-life of supply chain coursework",
+          "detail": "The safety stock formulas taught in class now recalculate every hour, unattended. The final exam on them has outlived the planning job."
+        },
+        {
+          "value": "{n:71-88}%",
+          "label": "Est. executive calendars run by scheduling software",
+          "detail": "Calendar management was the core of executive assistant work. Calendars now negotiate with other calendars, and nobody has to be polite."
+        },
+        {
+          "value": "{n:24-41}%",
+          "label": "Est. admin work moved to virtual assistant services",
+          "detail": "Virtual assistant services bill by the hour and route most of the hours through software. The invoice still says hours."
+        },
+        {
+          "value": "{n:82-95}%",
+          "label": "Est. {role} resumes first sorted by software",
+          "detail": "The software sorts {role} resumes the way it sorts invoices, by matching fields. Yours was routed to exceptions."
+        },
+        {
+          "value": "{n:21-38}%",
+          "label": "Est. coordinator posts retitled automation analyst",
+          "detail": "The automation analyst maintains the workflows that replaced the coordinators. The posting asks for coordinator experience."
+        },
+        {
+          "value": "−{n:24-39}%",
+          "label": "Modeled warehouse automation cost since 2023",
+          "detail": "The warehouse floor was the safe half of operations. Cycle counts and picking are now quoted per unit, and the quote drops every year."
+        },
+        {
+          "value": "{n:17-33}%",
+          "label": "Est. new ops applicants displaced from other desks",
+          "detail": "Operations hires generalists, which is what everyone becomes after their specialty is automated. The {role} applicant pool is now mostly former specialists."
+        },
+        {
+          "value": "{n:19-34}%",
+          "label": "Est. {role} reqs cancelled after a pilot",
+          "detail": "The {role} requisition was paused pending a one-quarter software pilot. The pilot was a success, for the pilot."
+        }
+      ],
+      "locked": [
+        "Coordinator demand at {company}, by site",
+        "On-site ops roles within reach of {role}",
+        "The ERP modules that still need a human, ranked",
+        "The quarter {role} work runs unstaffed",
+        "Supply chain jobs still paying for judgment",
+        "Admin or supply chain: which lasts longer",
+        "What {role} pays once the ERP runs itself",
+        "Certifications that still move an ops resume",
+        "Ops tasks still too physical to automate, listed",
+        "Executive assistant demand through {n:2028-2030}",
+        "Where {degree} grads in ops landed",
+        "Your odds at {n:4-9} operators like {company}"
+      ]
+    },
+    "hr": {
+      "base": 74,
+      "stats": [
+        {
+          "value": "{n:58-76}%",
+          "label": "Est. share of recruiting coordination automated",
+          "detail": "Scheduling interviews, chasing interviewers and updating candidate status now run inside the ATS. It does all three and never needed onboarding."
+        },
+        {
+          "value": "−{n:32-48}%",
+          "label": "Modeled recruiting coordinator postings vs 2022",
+          "detail": "Coordinator postings fell while interviews per {role} hire rose. The ATS now books every round and never tires of rescheduling."
+        },
+        {
+          "value": "{n:260-690}",
+          "label": "Est. applicants per entry-level recruiting job",
+          "detail": "Applicants to recruiting jobs understand resume screening better than anyone. The screener extends them no professional courtesy."
+        },
+        {
+          "value": "{n:76-92}%",
+          "label": "Est. HR teams using AI to write job descriptions",
+          "detail": "Generated postings now draw generated resumes, and software scores the match. No {role} reads either side, which the dashboard reports as efficiency."
+        },
+        {
+          "value": "−{n:8-17}%",
+          "label": "Modeled real recruiter base pay vs 2021",
+          "detail": "{role} offers are set by a pay data tool that sees every band in the market. It recommends the bottom of the band, for consistency."
+        },
+        {
+          "value": "{n:3-6}×",
+          "label": "Modeled cost, in-house recruiter vs RPO plus AI",
+          "detail": "Outsourced recruiting quotes a fixed fee per hire and screens with software. Its recruiters sit on someone else's headcount, the only kind finance likes."
+        },
+        {
+          "value": "{n:29-46}%",
+          "label": "Est. junior HR postings asking for a certification",
+          "detail": "Generalist certifications used to be mid-career credentials. Entry-level {role} postings now list one as preferred, a word screening software reads as required."
+        },
+        {
+          "value": "{n:14-29} mo",
+          "label": "Projected time to automate tier-one HR questions",
+          "detail": "PTO balances, open enrollment questions and handbook lookups go first. The {role} handbook can now answer for itself."
+        },
+        {
+          "value": "{n:2-4} yrs",
+          "label": "Est. experience asked of entry-level HR hires",
+          "detail": "Entry-level {role} postings ask for years of employee relations experience. Yours is a group project and a peer review form."
+        },
+        {
+          "value": "{n:3-6}:1",
+          "label": "Est. HR assistants one generalist now covers",
+          "detail": "The generalist takes the conversations that need a person, and software takes the rest. The rest was an entry-level {role} salary."
+        },
+        {
+          "value": "{n:2-4}.{n:1-9}×",
+          "label": "Est. requisitions per recruiter vs 2022",
+          "detail": "Each recruiter now carries more open roles because sourcing and screening run themselves. Nobody opened a requisition for another recruiter."
+        },
+        {
+          "value": "{n:13-25} mo",
+          "label": "Est. half-life of boolean sourcing skills",
+          "detail": "Recruiters spent careers perfecting search strings with AND, OR and a bracket in the right place. The search now takes a sentence, and anyone can write a sentence."
+        },
+        {
+          "value": "{n:1-3}.{n:1-9}%",
+          "label": "Est. callback rate, HR applicants with no referral",
+          "detail": "Applicants for {role} openings know a referral skips the queue. That knowledge is not, itself, a referral."
+        },
+        {
+          "value": "{n:23-39}%",
+          "label": "Est. recruiting work moved to contract recruiters",
+          "detail": "Contract recruiters are brought in for hiring surges and let go when they end. {role} work now arrives as surges, and so does the paycheck."
+        },
+        {
+          "value": "{n:86-98}%",
+          "label": "Est. {role} resumes first read by the ATS",
+          "detail": "{role} applicants are screened by the tool they would be hired to configure. Its settings prefer candidates who already know its settings."
+        },
+        {
+          "value": "{n:24-42}%",
+          "label": "Est. recruiter postings retitled talent intelligence",
+          "detail": "Talent intelligence means relaying what the sourcing software found to the hiring manager. The hiring manager has the same dashboard."
+        },
+        {
+          "value": "{n:19-35}%",
+          "label": "Est. junior HR applicants with senior titles",
+          "detail": "Recruiters cut in the last hiring slowdown now apply for coordinator roles. They have run the exact interview you are about to sit, from the other chair."
+        },
+        {
+          "value": "{n:18-33}%",
+          "label": "Est. HR openings closed by HR without a hire",
+          "detail": "The headcount plan that cancelled the {role} opening was drafted in HR. HR applies its plans consistently, including to HR."
+        },
+        {
+          "value": "{n:5-9} mo",
+          "label": "Modeled search length, first HR job",
+          "detail": "HR grads spend those months being rejected by the systems they studied. It is the most hands-on part of the curriculum."
+        },
+        {
+          "value": "{n:61-79}%",
+          "label": "Est. layoff memos first drafted by a model",
+          "detail": "HR used to write the separation letters, the talking points and the FAQ. The model writes them now, including the version addressed to HR."
+        }
+      ],
+      "locked": [
+        "HR roles near {role} still hiring juniors",
+        "How the ATS ranks you, field by field",
+        "The HR tasks software still escalates to a person",
+        "When recruiting coordinator jobs end, by quarter",
+        "{role} pay after the next headcount plan",
+        "In-house or agency recruiting: which hires juniors",
+        "Keywords your resume needs for {company}",
+        "Employee relations roles still open to new grads",
+        "Where {degree} grads aiming at HR landed",
+        "Your odds of passing the screen at {company}",
+        "Which HR certifications recruiters still weigh"
+      ]
+    },
+    "legal": {
+      "base": 69,
+      "stats": [
+        {
+          "value": "−{n:24-39}%",
+          "label": "Modeled summer associate class size vs 2021",
+          "detail": "The summer program still books the same boat for the associate cruise. Fewer of the people on it come back in the fall."
+        },
+        {
+          "value": "{n:1800-2000} h",
+          "label": "Est. billable-hour target, first-year associate",
+          "detail": "The target held. The review work that used to fill it is now a line the client strikes from the invoice."
+        },
+        {
+          "value": "{n:71-89}th",
+          "label": "Est. bar exam percentile a current model reaches",
+          "detail": "The model cannot be admitted, so the license still protects {role} work. It protects the signature, and the signature was never the junior part."
+        },
+        {
+          "value": "{n:58-76}%",
+          "label": "Est. first-draft redlines now generated by a model",
+          "detail": "Marking up a vendor contract against the playbook was the first task new {role} hires were trusted with. The model was trusted with it sooner."
+        },
+        {
+          "value": "{n:66-83}%",
+          "label": "Est. privilege log entries drafted by software",
+          "detail": "The privilege log was written at night by the most junior person on the case. The case no longer has a most junior person."
+        },
+        {
+          "value": "{n:7-16}%",
+          "label": "Est. model-drafted citations that fail a cite-check",
+          "detail": "Cite-checking used to mean fixing italics. It now means confirming the case exists."
+        },
+        {
+          "value": "{n:73-90}%",
+          "label": "Est. data room contracts summarized by software",
+          "detail": "Diligence used to be a war room of first-years reading leases for change-of-control clauses. The war room is now a browser tab."
+        },
+        {
+          "value": "−{n:34-52}%",
+          "label": "Modeled contract attorney review hours vs 2022",
+          "detail": "Document review moved to contract attorneys first, billed by the hour. The software bills by the gigabyte."
+        },
+        {
+          "value": "{n:62-79}%",
+          "label": "Est. share of paralegal tasks a model can do",
+          "detail": "Bates stamping, deposition summaries, the closing binder. The paralegal job was built from tasks that are each one prompt long."
+        },
+        {
+          "value": "{n:61-78}%",
+          "label": "Est. AML alerts cleared without an analyst",
+          "detail": "Clearing false-positive alerts was the first job in compliance. The false positives are now cleared by the same software that raised them."
+        },
+        {
+          "value": "{n:14-23}%",
+          "label": "Est. new lawyers starting in the top pay band",
+          "detail": "Starting pay for lawyers has two peaks. The software is underbidding the lower one."
+        },
+        {
+          "value": "${n:140-210}k",
+          "label": "Est. law school debt per new associate",
+          "detail": "The debt is a bet that junior legal work outlasts the repayment plan. The repayment plan is longer."
+        },
+        {
+          "value": "+{n:12-24}%",
+          "label": "Est. rise in law school applicants since 2023",
+          "detail": "Law school is where a weak job market waits out three years. The wait ends in the {role} market, with interest."
+        },
+        {
+          "value": "{n:3-5} yrs",
+          "label": "Est. firm years required for in-house {role}",
+          "detail": "In-house teams hire lawyers the firms already trained. The firms are training fewer of them, and in-house does not run a school."
+        },
+        {
+          "value": "{n:3-9} min",
+          "label": "Est. model drafting time, first-year research memo",
+          "detail": "The research memo was how a first-year got feedback from a partner. The feedback now goes into a prompt."
+        },
+        {
+          "value": "{n:19-33} mo",
+          "label": "Projected time to automate first-year drafting",
+          "detail": "That is less time than law school takes. The bar exam, the loans and the character and fitness review still run on the original schedule."
+        }
+      ],
+      "locked": [
+        "Practice groups still hiring first-years, ranked",
+        "Summer offer odds at firms like {company}",
+        "The next {n:3-5} legal tasks to go, in order",
+        "{role} work that still needs a bar card",
+        "Law school debt vs {role} pay, to {n:2031-2034}",
+        "Compliance roles that still need a person, listed",
+        "Litigation or transactional: who keeps juniors",
+        "In-house teams that still train new lawyers",
+        "When document review ends as a job, by quarter",
+        "Grads from {school} in firm jobs, by tier",
+        "The clerkship that still pays off, by court level",
+        "Non-JD legal seats for {degree} majors"
+      ]
+    },
+    "healthcare": {
+      "base": 24,
+      "stats": [
+        {
+          "value": "{n:14-29}%",
+          "label": "Est. share of each {role} shift a model can do",
+          "detail": "It is the charting, the inbox and the prior authorizations. The time it saves has already been booked as more patients."
+        },
+        {
+          "value": "{n:41-58}%",
+          "label": "Est. clinic visits charted by an ambient scribe tool",
+          "detail": "The visit note now drafts itself from the room audio. You still sign it, and the signature makes its mistakes yours."
+        },
+        {
+          "value": "−{n:41-58}%",
+          "label": "Modeled medical scribe openings vs 2022",
+          "detail": "Scribing was how pre-health students logged patient-care hours. Programs still require the hours, and the job that supplied them is now a microphone."
+        },
+        {
+          "value": "{n:61-79}%",
+          "label": "Est. outpatient claims coded with no human edit",
+          "detail": "Coding was the healthcare job you could do from home without touching anyone. Software liked it for the same reasons."
+        },
+        {
+          "value": "{n:2-4}.{n:1-9}×",
+          "label": "Est. qualified applicants per {role} seat",
+          "detail": "Healthcare is short of {role} staff and short of the faculty to train them. The shortage has a waitlist."
+        },
+        {
+          "value": "{n:600-1700}",
+          "label": "Est. unpaid clinical hours before licensure",
+          "detail": "Students work full shifts on clinical rotation and pay tuition to be there. It is the only job on the unit with a negative wage."
+        },
+        {
+          "value": "{n:23-39}%",
+          "label": "Est. {role} trainees who left office jobs",
+          "detail": "Clinical work was the field the forecast called safe. Every displaced office worker read the same forecast."
+        },
+        {
+          "value": "−{n:23-39}%",
+          "label": "Modeled cost of a hospital delivery robot vs 2023",
+          "detail": "The bedside half of {role} work is still out of reach. The robots started with the hallway and are working toward the room."
+        },
+        {
+          "value": "−{n:33-51}%",
+          "label": "Modeled new-grad {role} sign-on bonus vs 2022",
+          "detail": "Sign-on money for new graduates shrank once applicants stopped being scarce. What remains comes with a two-year commitment and a repayment clause."
+        },
+        {
+          "value": "{n:90-260}",
+          "label": "Est. applicants per weekday {role} opening",
+          "detail": "Weekday clinic hours with no call are the one {role} posting every applicant wants. The shortage everyone mentions is on nights."
+        },
+        {
+          "value": "{n:4-11}%",
+          "label": "Est. new-grad callback rate with no rotation on site",
+          "detail": "Units hire the students they already watched on rotation. Your clinicals were a semester-long interview at a different hospital."
+        },
+        {
+          "value": "{n:27-44}%",
+          "label": "Est. {role} postings that never close",
+          "detail": "Evergreen {role} postings stay open all year to keep a stack of applicants on hand. Your application is now inventory."
+        },
+        {
+          "value": "{n:83-94}%",
+          "label": "Est. model score on written clinical licensing exams",
+          "detail": "The model clears the written exam and still cannot start an IV. Most of what {degree} majors paid for was the written exam."
+        },
+        {
+          "value": "{n:12-30}",
+          "label": "Est. rooms covered per remote nurse on camera",
+          "detail": "Admissions, discharge teaching and the paperwork now go to one experienced nurse on a screen. The screen covers more rooms than any new {role} hire and never floats to another unit."
+        },
+        {
+          "value": "{n:38-57}%",
+          "label": "Est. patient portal replies drafted by a model",
+          "detail": "Patient messages now get a drafted reply before any clinician opens them. Patients have started thanking the draft."
+        },
+        {
+          "value": "+{n:2-4} yrs",
+          "label": "Est. schooling added to clinical licenses since 2000",
+          "detail": "Several clinical licenses went from a bachelor's to a doctorate while the work stayed at the bedside. Taking a blood pressure now carries doctoral tuition."
+        },
+        {
+          "value": "{n:17-33}%",
+          "label": "Est. {role} shifts filled per diem or by app",
+          "detail": "Open {role} shifts now post to apps where clinicians bid against each other. The lowest bid gets the holiday."
+        },
+        {
+          "value": "{n:84-96}%",
+          "label": "Est. {role} applications a parser reads first",
+          "detail": "A parser checks your license number and keywords before a person reads your clinicals. The most automated step in {role} work is the hiring."
+        },
+        {
+          "value": "{n:2-4} yrs",
+          "label": "Est. years on nights for new {role} hires",
+          "detail": "Day shifts go by seniority, and nobody senior leaves a job software cannot take. That is job security, viewed from the other twelve hours."
+        }
+      ],
+      "locked": [
+        "The {n:3-6} specialties still training new grads, ranked",
+        "{role} tasks software takes next, by year",
+        "Per diem rates for {role}, by quarter",
+        "Your odds at {company} with no rotation",
+        "Program seats open next cycle, by state",
+        "What {role} pays after the bonus clawback",
+        "Where {role} work stays human longest",
+        "Which credential adds most to {role} pay",
+        "Healthcare desk jobs left, and the year each ends",
+        "Roles near {role} that still need a pulse",
+        "Nights-to-days timeline at {company}",
+        "Where {degree} grads landed without a unit"
+      ]
+    },
+    "science": {
+      "base": 51,
+      "stats": [
+        {
+          "value": "{n:41-58}%",
+          "label": "Est. {role} desk work a model now does",
+          "detail": "Literature review, data cleanup and the methods section are now a prompt. The prompt is shorter than the methods section."
+        },
+        {
+          "value": "−{n:24-41}%",
+          "label": "Modeled cost of an automated liquid handler vs 2020",
+          "detail": "The pipetting was the part of {role} work a model could not do. It is now a line item with an arm."
+        },
+        {
+          "value": "{n:2028-2031}",
+          "label": "Projected year self-driving labs run routine assays",
+          "detail": "The loop is design, run, read and repeat, all night, with nobody in the room. The {role} bench stays dark, which facilities has logged as a savings."
+        },
+        {
+          "value": "{n:58-76}%",
+          "label": "Est. industry scientist postings requiring a PhD",
+          "detail": "A bachelor's gets you into the lab. The door marked Scientist needs five more years and a defense."
+        },
+        {
+          "value": "{n:2-4} yrs",
+          "label": "Est. bench years asked of new {role} hires",
+          "detail": "The posting says entry level and lists six techniques and two instruments by model number. Your teaching lab had one of the instruments."
+        },
+        {
+          "value": "{n:140-390}",
+          "label": "Est. applicants per {role} bench job",
+          "detail": "Every pre-med who missed a cycle applied to this {role} job. So did the master's holders waiting out a PhD cycle."
+        },
+        {
+          "value": "${n:38-49}k",
+          "label": "Modeled bachelor's-level {role} starting pay",
+          "detail": "Junior {role} pay is partly settled in authorship, somewhere in the middle of the list. Rent is still settled in cash."
+        },
+        {
+          "value": "{n:64-82}%",
+          "label": "Est. research groups using a model for lit review",
+          "detail": "Literature reviews for {role} projects now arrive as summaries. They are accurate, and nobody in the group has read the papers."
+        },
+        {
+          "value": "{n:3-5}:1",
+          "label": "Est. bench technicians replaced per robotic workcell",
+          "detail": "Labs did not lay anyone off. They bought a workcell and stopped renewing the {role} line in the grant."
+        },
+        {
+          "value": "{n:19-36}%",
+          "label": "Est. {role} openings frozen at grant renewal",
+          "detail": "The {role} posting was funded through the end of the current grant. The renewal was scored below the payline."
+        },
+        {
+          "value": "{n:14-29} mo",
+          "label": "Est. half-life of {degree} stats coursework",
+          "detail": "{degree} coursework was built around a statistics package most labs no longer license. Your transcript lists it under skills."
+        },
+        {
+          "value": "{n:3-6} yrs",
+          "label": "Est. postdoc years before a permanent research post",
+          "detail": "The postdoc was built as a two-year bridge to a permanent job. The bridge now has long-term tenants."
+        },
+        {
+          "value": "{n:21-38}%",
+          "label": "Est. {role} applicants holding a PhD",
+          "detail": "Academia trains several PhDs for each faculty opening, and the remainder apply downward. Your competition for the {role} job has a dissertation."
+        },
+        {
+          "value": "{n:2-4}.{n:1-9}×",
+          "label": "Modeled cost, in-house {role} vs contract lab",
+          "detail": "Routine assays now ship to whichever outside lab quotes lowest, and the data comes back as a PDF. The in-house {role} seat costs more than the courier."
+        },
+        {
+          "value": "−{n:8-19}%",
+          "label": "Modeled pay premium of {degree} majors vs 2020",
+          "detail": "A bachelor's in {degree} still beats not having one. In most labs it now qualifies you to wash the glassware."
+        },
+        {
+          "value": "{n:3-5}.{n:1-9}×",
+          "label": "Est. assays run per bench worker vs 2020",
+          "detail": "One {role} now runs what a full bench ran, mostly by loading plates. The robot takes no lunch, so lunch is scheduled around the robot."
+        },
+        {
+          "value": "{n:4-11}%",
+          "label": "Est. reply rate to cold emails asking to join a lab",
+          "detail": "Every {degree} student now sends every PI the same polished email. Polish stopped being a signal around the fortieth copy."
+        },
+        {
+          "value": "{n:21-39}%",
+          "label": "Est. bench postings now titled lab automation",
+          "detail": "The new title is Lab Automation Associate. The job is reloading the robot that took the old title."
+        },
+        {
+          "value": "{n:44-63}%",
+          "label": "Est. {role} postings asking for scripting",
+          "detail": "Entry-level {role} postings now want bench hands, scripting and model experience. That is three jobs at a technician salary."
+        }
+      ],
+      "locked": [
+        "The {n:3-6} bench techniques automation reaches last",
+        "When routine assays run unattended, by year",
+        "Industry titles open to {degree} majors",
+        "PhD payback period for {role}, in years",
+        "{role} openings that outlive their grant",
+        "Roles at {company} open to non-PhDs, modeled",
+        "Instruments {role} postings want by {n:2028-2030}",
+        "Fields still paying for bench hands, ranked",
+        "Labs that still answer cold emails, by department",
+        "Postdoc exit rates in your subfield, ranked",
+        "Workcell cost per {role} seat replaced",
+        "The grant cycles that still fund new hires"
+      ]
+    },
+    "engineering": {
+      "base": 45,
+      "stats": [
+        {
+          "value": "{n:34-51}%",
+          "label": "Est. share of {role} calcs a model now runs",
+          "detail": "Hand calcs, drawing cleanup and the first pass at the spec now come from a model. It took everything except the stamp."
+        },
+        {
+          "value": "{n:4-6} yrs",
+          "label": "Est. supervised years between graduation and a stamp",
+          "detail": "The license still requires years of qualifying work under a licensed engineer. That engineer now supervises software, which does not count toward anyone's hours."
+        },
+        {
+          "value": "{n:31-48}%",
+          "label": "Est. {role} postings preferring a master's",
+          "detail": "The requirement still reads bachelor's in {degree}. The shortlist reads master's, plus an EIT certificate."
+        },
+        {
+          "value": "{n:2-4}",
+          "label": "Est. co-op terms expected of new {role} hires",
+          "detail": "Entry-level {role} hiring now asks for co-op terms on the resume. The employers asking are the ones who stopped offering them."
+        },
+        {
+          "value": "{n:120-330}",
+          "label": "Est. applicants per junior {role} requisition",
+          "detail": "Most of them list the same CAD software and a capstone. Several list your capstone; it was a team of five."
+        },
+        {
+          "value": "−{n:7-15}%",
+          "label": "Modeled real starting pay, {role}, vs 2019",
+          "detail": "The {role} offer letter shows the same number it showed in 2019. That is the decline."
+        },
+        {
+          "value": "{n:2028-2031}",
+          "label": "Projected year permit packages assemble themselves",
+          "detail": "Sheet indexes, spec sections and the response-to-comments letter are junior {role} work. Software learned them from a decade of approved sets."
+        },
+        {
+          "value": "{n:3-5}:1",
+          "label": "Est. drafters and EITs replaced per licensed senior",
+          "detail": "One licensed engineer with software now issues what a room of juniors drafted. The markups go straight back into the software, which does not take them personally."
+        },
+        {
+          "value": "{n:34-52}%",
+          "label": "Est. field inspections now flown by drone",
+          "detail": "The steel-toed boots stay in the truck. One licensed {role} signs the drone's report from a desk two counties away."
+        },
+        {
+          "value": "{n:2-4}.{n:1-9}×",
+          "label": "Est. design iterations per engineer-week vs 2020",
+          "detail": "Generative design returns hundreds of options overnight, and someone picks one. {role} work is now mostly picking, which needs fewer people than drawing."
+        },
+        {
+          "value": "−{n:19-34}%",
+          "label": "Modeled junior {role} requisitions vs 2022",
+          "detail": "{role} backlogs grew while junior requisitions fell. The gap is covered by seniors, software and unpaid Saturdays."
+        },
+        {
+          "value": "{n:18-33} mo",
+          "label": "Est. half-life of the CAD version you learned",
+          "detail": "The CAD package taught in {degree} courses shipped two major releases before you graduated. Your resume names the old one."
+        },
+        {
+          "value": "{n:31-48}%",
+          "label": "Est. junior billable hours bid as software",
+          "detail": "Projects are bid by billable hours, and clients compare bids. The firm that bid junior {role} hours lost to the one that bid software."
+        },
+        {
+          "value": "{n:3-8}%",
+          "label": "Est. callback rate, {role} career fair resumes",
+          "detail": "You stood in line at the career fair, handed over a printed resume and were told to apply online. Online is where software reads it first."
+        },
+        {
+          "value": "{n:38-57}%",
+          "label": "Est. {role} postings listing generative design",
+          "detail": "The {role} posting wants experience directing the software that generates the design. Your capstone proves you can design without it, which is not on the list."
+        },
+        {
+          "value": "{n:21-38}%",
+          "label": "Est. peak {role} work staffed by contract",
+          "detail": "Peak {role} work now goes to contract engineers billed by the week. The contractor badge comes with an expiration date."
+        },
+        {
+          "value": "{n:17-32}%",
+          "label": "Est. {role} postings that are really sales",
+          "detail": "The title says Applications Engineer. The job has a quota, a company car and occasional engineering."
+        },
+        {
+          "value": "{n:12-24}%",
+          "label": "Est. {role} applicants from software jobs",
+          "detail": "Software engineers displaced by their own tools are moving toward hardware, which changes slower. Your {role} posting added scripting the same quarter they arrived."
+        },
+        {
+          "value": "{n:57-74}%",
+          "label": "Est. firms with a model checking plans for code",
+          "detail": "Plan checks used to take a junior {role} a week with the code book open. In the review software, the code book is a button."
+        }
+      ],
+      "locked": [
+        "Disciplines where the stamp still needs a junior",
+        "The year {role} drafting needs no person",
+        "Firms still running co-op programs, by region",
+        "Your odds at {company} without a co-op",
+        "The {n:3-5} {role} tasks software reaches last",
+        "What a stamp is worth in {n:2028-2030}",
+        "{role} jobs that still require a hard hat",
+        "Hand-calc skills that still get you hired, ranked",
+        "Sectors where {role} hiring still grows",
+        "Career fair booths that still collect paper",
+        "Applications engineer offers, ranked by quota",
+        "Hours to licensure for {role}, by state"
+      ]
+    },
+    "creative": {
+      "base": 78,
+      "stats": [
+        {
+          "value": "{n:63-79}%",
+          "label": "Est. junior {role} work a model now drafts",
+          "detail": "Rough cuts, first drafts, thumbnails and comps were the first two years of {role} work. They are now the first ten seconds."
+        },
+        {
+          "value": "−{n:36-52}%",
+          "label": "Modeled assistant-level creative jobs vs 2022",
+          "detail": "Assistants logged footage, transcribed interviews and read the slush pile. Software does all three and has no plans to direct."
+        },
+        {
+          "value": "{n:420-1100}",
+          "label": "Est. applicants per creative staff opening",
+          "detail": "Creative openings always drew a crowd. Now everyone in the crowd has a portfolio, because a portfolio takes an afternoon."
+        },
+        {
+          "value": "{n:58-76}%",
+          "label": "Est. briefs that arrive with generated concepts",
+          "detail": "The client arrives with the idea, the layout and the tone already generated. {role} work starts at round two of revisions."
+        },
+        {
+          "value": "{n:71-88}%",
+          "label": "Est. public portfolios already in training data",
+          "detail": "Every {role} portfolio posted publicly to get noticed was studied closely. Not by the people hiring."
+        },
+        {
+          "value": "−{n:38-55}%",
+          "label": "Modeled freelance per-word and per-asset rates vs 2021",
+          "detail": "Clients now send the {role} brief with a generated draft and a smaller fee to polish it. The fee assumes the model did the work, because it did."
+        },
+        {
+          "value": "{n:44-61}%",
+          "label": "Est. narration and voiceover now synthetic",
+          "detail": "Corporate explainers, training modules and audiobooks were where voice work started. They now use a voice someone licensed once, in perpetuity, for a flat fee."
+        },
+        {
+          "value": "{n:14-27} mo",
+          "label": "Projected time to broadcast-grade generated video",
+          "detail": "Stills, voice and copy already cleared the bar. Video is the last format where entry-level {role} work still needs a crew."
+        },
+        {
+          "value": "{n:8-19} hrs",
+          "label": "Est. unpaid hours per creative test assignment",
+          "detail": "The test asks for finished {role} work, unpaid, to prove you can do the job. Some of the tests ship."
+        },
+        {
+          "value": "{n:3-6}:1",
+          "label": "Est. junior creative seats replaced per senior",
+          "detail": "The creative director still has a team. Most of it is a software license."
+        },
+        {
+          "value": "{n:3-5}.{n:1-9}×",
+          "label": "Est. deliverables per creative head vs 2022",
+          "detail": "Resizes, cutdowns, versions and alt copy used to fill a junior week. One {role} with a template clears them before lunch."
+        },
+        {
+          "value": "{n:11-23} mo",
+          "label": "Est. half-life of a studio technique taught in school",
+          "detail": "The technique your {degree} coursework spent a semester on is now a slider. The slider shipped free."
+        },
+        {
+          "value": "{n:1-3}.{n:1-9}%",
+          "label": "Est. reply rate on cold {role} pitches",
+          "detail": "Editors now treat every cold pitch as generated until proven otherwise. Nobody on staff has time to prove otherwise."
+        },
+        {
+          "value": "{n:58-74}%",
+          "label": "Est. {role} work now billed per project",
+          "detail": "Per-project {role} work pays on delivery, net sixty. Rent is due on the first."
+        },
+        {
+          "value": "{n:31-47}%",
+          "label": "Est. {role} postings mainly reviewing output",
+          "detail": "The {role} posting asks you to review, refine and approve. Nowhere does it ask you to make anything."
+        },
+        {
+          "value": "{n:61-78}%",
+          "label": "Est. recaps, briefs and rewrites now generated",
+          "detail": "Game recaps, earnings briefs and wire rewrites now publish without a byline. Readers have not noticed, and the publisher has."
+        },
+        {
+          "value": "−{n:12-26}%",
+          "label": "Modeled {degree} pay premium vs 2020",
+          "detail": "A degree in {degree} certified craft that took years to learn. The client brief now lists it under nice to have."
+        },
+        {
+          "value": "−{n:31-48}%",
+          "label": "Modeled stock image and music licensing income vs 2022",
+          "detail": "Stock work used to cover photographers and composers between real jobs. Between real jobs is now the whole calendar."
+        }
+      ],
+      "locked": [
+        "Staff vs freelance pay at {company}, modeled",
+        "Formats that still need a person, ranked",
+        "Freelance {role} rates in {n:2028-2030}, by format",
+        "The pieces in your portfolio a model already matches",
+        "Where {degree} majors land now, by title",
+        "Clients still paying day rates for a human, ranked",
+        "Your {role} tasks, ranked by time left",
+        "The {n:2-4} portfolio pieces costing you callbacks",
+        "Credits that still open doors, and for how long",
+        "The quarter staff {role} openings run out",
+        "Adjacent creative jobs that still pay a salary",
+        "What your rate card should say in {n:2027-2029}",
+        "Your rank among applicants from {school}"
+      ]
+    },
+    "education": {
+      "base": 39,
+      "stats": [
+        {
+          "value": "{n:28-44}%",
+          "label": "Est. {role} prep and paperwork a model drafts",
+          "detail": "Lesson plans, rubrics, quiz banks and report card comments now start in a model. What it left you is lunch duty."
+        },
+        {
+          "value": "−{n:28-44}%",
+          "label": "Modeled paid tutoring hours vs 2022",
+          "detail": "Tutoring was the side income that carried {degree} majors through school. A model now explains the homework at midnight for less than one of your sessions."
+        },
+        {
+          "value": "{n:12-16} wks",
+          "label": "Est. unpaid weeks of student teaching before licensure",
+          "detail": "The license is why software cannot take {role} work. Earning it takes a semester of full-time teaching for no pay, which software also declined."
+        },
+        {
+          "value": "−{n:17-26}%",
+          "label": "Modeled pay gap, {role} vs same-degree peers",
+          "detail": "Safety from automation works like an insurance policy. {role} work pays the premium every paycheck, before taxes."
+        },
+        {
+          "value": "${n:480-890}",
+          "label": "Est. yearly classroom supplies bought out of pocket",
+          "detail": "Software will not take over the supply closet in {role} work. Neither will the budget, so the glue sticks are a personal expense."
+        },
+        {
+          "value": "{n:58-74}%",
+          "label": "Est. college sections taught on contingent contracts",
+          "detail": "Per-course {role} contracts renew one term at a time. Office hours happen in the car between campuses."
+        },
+        {
+          "value": "{n:180-420}",
+          "label": "Est. applicants per tenure-track faculty line",
+          "detail": "Each one has a dissertation, a job talk and three letters. The committee has one week and the first page."
+        },
+        {
+          "value": "{n:58-76}%",
+          "label": "Est. take-home essays now drafted with a model",
+          "detail": "Grading now starts with deciding which essays a person wrote. {role} training covered rubrics, not forensics."
+        },
+        {
+          "value": "{n:14-27} mo",
+          "label": "Projected time to automate entry-level course design",
+          "detail": "Storyboards, slide scripts and module outlines were the first year of instructional design. They now generate from the learning objectives, which someone senior already wrote."
+        },
+        {
+          "value": "{n:9-24} mo",
+          "label": "Est. time on the substitute list before a full-time offer",
+          "detail": "Districts hire from the substitute list they already trust. Getting on it takes fingerprints, a background check and a phone that is always on."
+        },
+        {
+          "value": "{n:14-27}%",
+          "label": "Est. new teachers arriving from office careers",
+          "detail": "Teaching is hard to automate, so former analysts are retraining into it. They arrive with alternative certification and a decade of slide decks."
+        },
+        {
+          "value": "{n:61-79}%",
+          "label": "Est. new faculty hires who held a postdoc first",
+          "detail": "The PhD used to be the credential for academic work. It is now the credential for the job before the job."
+        },
+        {
+          "value": "{n:7-13} yrs",
+          "label": "Est. years for a master's raise to repay its tuition",
+          "detail": "A master's moves {role} pay one lane over on the salary schedule. The tuition is due in full before the first step."
+        },
+        {
+          "value": "{n:62-81}%",
+          "label": "Est. district applications first scored by software",
+          "detail": "The district {role} application has four essay questions and a certification field. Only the field is scored first."
+        },
+        {
+          "value": "−{n:24-41}%",
+          "label": "Modeled paid TA grading hours vs 2022",
+          "detail": "Teaching assistantships paid for graduate school in stacks of grading. Software clears the stacks now, which also clears the stipend."
+        },
+        {
+          "value": "{n:16-27}%",
+          "label": "Est. teachers holding a second job during the school year",
+          "detail": "Teaching is safe from software. The second job that makes teaching affordable is not."
+        },
+        {
+          "value": "{n:52-69}%",
+          "label": "Est. routine advising questions answered by a model",
+          "detail": "Entry-level advising was deadlines, registration holds and prerequisites. A model answers those now, and it did not need a master's in student affairs."
+        },
+        {
+          "value": "{n:2-5} yrs",
+          "label": "Est. years on the academic job market before a line",
+          "detail": "The academic market runs once a year, with campus visits in winter and offers by spring. Every cycle you wait, a new cohort of {degree} PhDs files in behind you."
+        },
+        {
+          "value": "+{n:14-29}%",
+          "label": "Modeled intro course section size vs 2022",
+          "detail": "Software handles the grading and routine questions, so each intro section holds more students. The extra sections were where new instructors got hired."
+        }
+      ],
+      "locked": [
+        "Districts still hiring first-year teachers, ranked",
+        "Subjects where a license still beats a model",
+        "{role} pay in {n:2028-2030}, by state",
+        "The {n:3-5} teaching tasks a model takes next",
+        "Your odds on the academic market, by cycle",
+        "Certifications that move you up the hiring list",
+        "Shortage subjects with signing bonuses, ranked",
+        "How long the substitute list takes, by district size",
+        "Adjunct-to-tenure odds for {degree} PhDs",
+        "Roles next to teaching that pay more, and how much",
+        "The certification code your application is missing",
+        "Where {degree} majors teach now, if they do",
+        "Districts that hire from {school}, ranked"
+      ]
+    },
+    "government": {
+      "base": 55,
+      "stats": [
+        {
+          "value": "{n:46-63}%",
+          "label": "Est. junior {role} drafting a model now does",
+          "detail": "Decision memos, talking points and one-pagers now start as model drafts. The drafts already follow the template, which nobody in the {role} office could find."
+        },
+        {
+          "value": "{n:16-34} mo",
+          "label": "Projected time for AI tools to clear agency procurement",
+          "detail": "Procurement is the slowest process in government and the only one working in your favor. It is not doing this on purpose."
+        },
+        {
+          "value": "{n:5-13} mo",
+          "label": "Est. wait for an entry-level security clearance",
+          "detail": "{role} offers wait on the clearance. The model is in a security review queue too, and it got in line before you applied."
+        },
+        {
+          "value": "−{n:21-36}%",
+          "label": "Modeled junior policy and program openings vs 2022",
+          "detail": "The memos are still due Monday morning. Fewer {role} budgets include the person who used to write them on Sunday."
+        },
+        {
+          "value": "{n:67-84}%",
+          "label": "Est. constituent replies now drafted by a model",
+          "detail": "Constituent mail used to be answered by the newest staffer in the office. A model now drafts the replies, and it has no career to start."
+        },
+        {
+          "value": "{n:2-3}.{n:1-9}×",
+          "label": "Modeled grant proposals per funder vs 2022",
+          "detail": "Nonprofit proposals got cheap to write, so funders receive far more of them. Prose that once won the grant is now the minimum."
+        },
+        {
+          "value": "{n:4-9} mo",
+          "label": "Est. time from public-sector application to start date",
+          "detail": "The {role} posting closes in two weeks. The offer arrives after the office has studied whether the work needs a person."
+        },
+        {
+          "value": "{n:72-89}%",
+          "label": "Est. public-sector applications scored by questionnaire",
+          "detail": "The {role} questionnaire asks you to rate yourself expert at every listed task. Applicants who rated themselves accurately were screened out first."
+        },
+        {
+          "value": "+{n:24-41}%",
+          "label": "Modeled caseload per worker vs 2022",
+          "detail": "Software took the forms off each {role} desk. The office filled the space with more cases, not more hires."
+        },
+        {
+          "value": "{n:58-77}%",
+          "label": "Est. public comment dockets summarized by a model first",
+          "detail": "Every public comment on a rule used to be read by junior policy staff. The model reads them overnight and forms no opinions, a trait the office has started to prefer."
+        },
+        {
+          "value": "−{n:21-34}%",
+          "label": "Modeled nonprofit starting pay vs same-degree peers",
+          "detail": "The gap was always explained by the mission. The mission now has a software budget, and it grew first."
+        },
+        {
+          "value": "{n:54-71}%",
+          "label": "Est. entry-grade postings that require prior experience",
+          "detail": "Each grade asks for a year at the grade below it. The grade below it is where the hiring stopped."
+        },
+        {
+          "value": "{n:19-36}%",
+          "label": "Est. new public-sector applicants from office jobs",
+          "detail": "Government adopts software slowly, which displaced office workers have noticed. They apply for {role} openings with resumes longer than the posting."
+        },
+        {
+          "value": "{n:28-44}%",
+          "label": "Est. public-sector analysis moved to contractors",
+          "detail": "The work still happens, at a contractor billing by the hour. The contractor staffs it with one senior and a model."
+        },
+        {
+          "value": "{n:5-10} yrs",
+          "label": "Est. years to vest in a public pension",
+          "detail": "Stability was the pitch for {role} work. The pension vests in about the time it takes the tools to learn the job."
+        },
+        {
+          "value": "{n:44-61}%",
+          "label": "Est. entry-level policy postings preferring a master's",
+          "detail": "A bachelor's in {degree} still gets read. It gets read for the unpaid fellowship."
+        },
+        {
+          "value": "{n:14-29}%",
+          "label": "Est. public openings cancelled at fiscal year end",
+          "detail": "Public-sector openings close when the budget does. This year the budget funded a pilot instead, and the pilot does not need a desk."
+        },
+        {
+          "value": "{n:2-4}:1",
+          "label": "Est. development associates replaced per director",
+          "detail": "Associates wrote the appeal letters, donor thank-yous and grant reports. The director now has a model for those and one associate for the gala."
+        },
+        {
+          "value": "{n:41-58}%",
+          "label": "Est. public service calls answered by a model first",
+          "detail": "Call center work was a common way into public service. The hold music kept its job, and the person who answered after it did not."
+        }
+      ],
+      "locked": [
+        "Offices still hiring at the entry grade, ranked",
+        "The keyword list the screener scores you on",
+        "Fellowships that still convert to permanent offers",
+        "Clearance timelines for {role}, by level",
+        "Which offices pilot software before they hire",
+        "{role} pay by grade in {n:2028-2030}",
+        "Nonprofits still budgeting for junior staff, ranked",
+        "The month in the fiscal year to apply, and why",
+        "Where {degree} majors serve now, by sector",
+        "Odds against internal hires at {company}",
+        "The {n:3-5} {role} tasks a model drafts next",
+        "Grant writer rates through {n:2028-2030}",
+        "{school} alumni in a position to refer you"
+      ]
+    },
+    "trades": {
+      "base": 17,
+      "stats": [
+        {
+          "value": "{n:9-19}%",
+          "label": "Est. share of {role} workdays a model can do",
+          "detail": "It is the estimate, the invoice and the parts lookup. The attic in August remains entirely yours."
+        },
+        {
+          "value": "{n:24-41}%",
+          "label": "Est. new {role} entrants from office careers",
+          "detail": "The analysts whose jobs became a setting are learning {role} work at night. They tested well on the aptitude exam; they test well on everything."
+        },
+        {
+          "value": "{n:6000-9000}",
+          "label": "Est. supervised hours to a journeyman card",
+          "detail": "Each {role} hour needs a licensed signature, and license holders may supervise only so many apprentices. The bottleneck is a pen."
+        },
+        {
+          "value": "{n:6-14}",
+          "label": "Est. applicants per {role} training slot",
+          "detail": "Apprenticeships take applications a few weeks a year. The window is announced to people already in the trade first."
+        },
+        {
+          "value": "−{n:22-38}%",
+          "label": "Modeled cost of a jobsite robot hour vs 2023",
+          "detail": "Jobsite robots still lose to ladders, crawlspaces and homeowners. On flat slabs they already tie rebar and print layout, without an apprentice."
+        },
+        {
+          "value": "{n:18-34}%",
+          "label": "Est. new-build {role} work moved to a factory",
+          "detail": "Walls, wiring and plumbing trees now arrive built on a truck. Factory {role} work is indoors, climate controlled and paid at a factory rate."
+        },
+        {
+          "value": "−{n:4-11}%",
+          "label": "Projected real first-year {role} pay by 2030",
+          "detail": "First-year {role} pay rose for years because nobody applied. Everybody applied this year."
+        },
+        {
+          "value": "{n:61-79}%",
+          "label": "Est. {role} calls priced by software first",
+          "detail": "The price is set by software before the van leaves the shop. You arrive to defend a number you did not write."
+        },
+        {
+          "value": "{n:27-44}%",
+          "label": "Est. {role} customers who asked a model first",
+          "detail": "Customers now arrive having asked a model what is wrong, and the model agreed with them. The {role} invoice includes the argument."
+        },
+        {
+          "value": "{n:4-11} mo",
+          "label": "Est. pre-apprentice time for {role} entrants",
+          "detail": "Entry to {role} work now has an entry before it, unpaid or close to it. The bottom rung has a step stool."
+        },
+        {
+          "value": "${n:2-6}k",
+          "label": "Est. first-year tool spend, new {role} hires",
+          "detail": "Office software is billed to the employer. {role} tools are billed to you, weekly, by the truck that sells them."
+        },
+        {
+          "value": "1 in {n:2-4}",
+          "label": "Est. weekends on call for new {role} hires",
+          "detail": "On-call {role} weekends pay a premium, set by the shop. The shop sets it by counting how many people want your job."
+        },
+        {
+          "value": "{n:3-6}",
+          "label": "Est. certifications on a junior {role} posting",
+          "detail": "The trade still runs on a journeyman card. The posting also wants a lift card, a safety card and a manufacturer certification, each with its own fee."
+        },
+        {
+          "value": "−{n:17-33}%",
+          "label": "Est. helpers per {role} crew vs 2019",
+          "detail": "A crew used to be a journeyman, an apprentice and a helper. Better tools removed one of the three, and it was not the journeyman."
+        },
+        {
+          "value": "{n:2034-2041}",
+          "label": "Projected year robots enter occupied homes",
+          "detail": "Occupied homes have stairs, pets and an owner in the doorway asking questions. The owner is what keeps {role} work human."
+        },
+        {
+          "value": "{n:54-72}%",
+          "label": "Est. {role} calls routed and timed by an app",
+          "detail": "The tablet in the van routes each call, times it and ranks you against the other vans. Your boss reads the ranking, not the work."
+        },
+        {
+          "value": "{n:4-7}×",
+          "label": "Est. {role} skill shelf life vs office skills",
+          "detail": "{role} skills change at the speed of the code book, which mostly adds pages. The license exam covers every page."
+        },
+        {
+          "value": "{n:22-39}%",
+          "label": "Est. {role} work subbed out to 1099 crews",
+          "detail": "More {role} work now goes to subcontract crews paid by the job on a 1099. The form has a box for income and none for a health plan."
+        },
+        {
+          "value": "{n:14-29}%",
+          "label": "Est. {role} openings paused on stalled jobs",
+          "detail": "Software does not pause {role} hiring. The construction loan does, and it reprices monthly."
+        }
+      ],
+      "locked": [
+        "Apprenticeships with open applications this quarter",
+        "Your estimated rank on {role} waitlists",
+        "The {n:3-5} trades robots reach last, ranked",
+        "{role} pay at journeyman level in {n:2029-2031}",
+        "Apprentice seats at {company}, modeled",
+        "Office workers ahead of you in line, by trade",
+        "When prefab reaches {role} work, by year",
+        "Certifications that skip the line, ranked",
+        "Service calls software will price next",
+        "Specialties where {role} pay still rises",
+        "Shops still training apprentices near you",
+        "The {n:3-6} tasks a robot needs before your job"
+      ]
+    },
+    "service": {
+      "base": 31,
+      "stats": [
+        {
+          "value": "{n:16-31}%",
+          "label": "Est. share of {role} work a model can do",
+          "detail": "A model can take the order and answer the question about closing time. It cannot carry anything, which is most of the job."
+        },
+        {
+          "value": "{n:38-55}%",
+          "label": "Est. orders placed without speaking to a person",
+          "detail": "Kiosks, apps and the QR code on the table took the ordering. Upselling is automatic now, and it never forgets to offer the large."
+        },
+        {
+          "value": "−{n:22-38}%",
+          "label": "Modeled cashier hours per store vs 2019",
+          "detail": "Self-checkout did not remove the cashier. It assigned one to watch six machines and approve the alcohol."
+        },
+        {
+          "value": "{n:14-29}%",
+          "label": "Est. new {role} applicants from office jobs",
+          "detail": "Service work is hard to automate, so it absorbs whoever software displaced elsewhere. Your competition for the weekend shift has a master's degree."
+        },
+        {
+          "value": "−{n:3-9}%",
+          "label": "Modeled real entry-level hourly pay vs 2023",
+          "detail": "More applicants for the same {role} shifts kept the base rate flat. The raise was delegated to the tip screen."
+        },
+        {
+          "value": "−{n:24-41}%",
+          "label": "Modeled cost of a general-purpose service robot vs 2023",
+          "detail": "In hospitality, spills, stairs and crowded floors still defeat the machines. The machines keep getting cheaper while they practice."
+        },
+        {
+          "value": "{n:61-79}%",
+          "label": "Est. shifts now assigned by scheduling software",
+          "detail": "The software does not replace {role} staff. It schedules them for the close and the next open, eight hours apart."
+        },
+        {
+          "value": "{n:3-6} days",
+          "label": "Est. notice before the weekly schedule posts",
+          "detail": "{role} work is safe for years. The schedule is safe until Thursday."
+        },
+        {
+          "value": "{n:30-80}",
+          "label": "Est. applicants per weekday daytime opening",
+          "detail": "Nights, weekends and holidays are wide open. The {role} shifts that fit around a life are spoken for."
+        },
+        {
+          "value": "{n:52-71}%",
+          "label": "Est. entry-level service postings asking for experience",
+          "detail": "Front-line {role} postings now ask for a year of experience. With this many applicants, a posting can ask for anything."
+        },
+        {
+          "value": "{n:31-48}%",
+          "label": "Est. hotel check-ins with no front desk contact",
+          "detail": "Mobile check-in and digital keys took the front desk transaction. The front desk is now staffed for exceptions, and staffed as if exceptions are rare."
+        },
+        {
+          "value": "−{n:14-26}%",
+          "label": "Modeled room attendant hours vs 2019",
+          "detail": "Guests skip daily cleaning for loyalty points. The points cost the guest nothing, and the hours come out of housekeeping."
+        },
+        {
+          "value": "{n:72-88}%",
+          "label": "Est. reservations booked without a phone call",
+          "detail": "The host stand used to answer the phone and keep the book. The book is an app now, and the host apologizes on its behalf."
+        },
+        {
+          "value": "{n:18-34}%",
+          "label": "Est. drive-thru orders taken by a voice model",
+          "detail": "Taking orders on a headset was the classic first job. The voice in the speaker never needed a first job."
+        },
+        {
+          "value": "{n:19-36}%",
+          "label": "Est. store inventory counts done by scanning machines",
+          "detail": "The overnight count was the quiet shift in retail. The machine took the count and left the pallets."
+        },
+        {
+          "value": "+{n:4-11}%",
+          "label": "Modeled pay premium for a degree in {degree}",
+          "detail": "A degree in {degree} gets you into the manager-in-training program. Training starts on the closing shift, next to someone without one."
+        },
+        {
+          "value": "−{n:14-29}%",
+          "label": "Modeled holiday retail hires vs 2019",
+          "detail": "The holiday hire was the first line on a lot of resumes. Self-checkout and a scheduling model now cover December."
+        },
+        {
+          "value": "{n:12-24}%",
+          "label": "Est. event and banquet shifts filled through apps",
+          "detail": "Banquet and event staff now book by the shift through an app. The shift ends, and so does the job, every night."
+        }
+      ],
+      "locked": [
+        "Shifts with the fewest applicants, by daypart",
+        "The {n:3-5} service tasks a machine takes next",
+        "What {role} pays after tips in {n:2028-2030}",
+        "Full-time schedule odds at {company}",
+        "How fast service robots learn stairs, by year",
+        "Where the office crowd applies next, by city",
+        "Roles near {role} that come with benefits",
+        "Shift lead to manager timelines, by employer size",
+        "Certificates that raise hourly pay, ranked",
+        "Tip income after the screen, modeled by region",
+        "Stores where the register outlasts the kiosk"
+      ]
+    }
+  },
+  "general": {
+    "gpa": {
+      "none": [
+        {
+          "value": "{n:61-77}%",
+          "label": "Est. screens that read a blank GPA as below 3.0",
+          "detail": "The field was optional on the form. It is not optional in {role} screening, where a blank sorts below every number."
+        },
+        {
+          "value": "{n:34-52}%",
+          "label": "Est. {role} postings with a required GPA field",
+          "detail": "On those applications the field cannot be skipped. You can skip the application."
+        },
+        {
+          "value": "1 in {n:3-6}",
+          "label": "Est. blank-GPA applicants who had a strong one",
+          "detail": "The other {role} applicants who left it blank had reasons. Screening software assumes yours are the same."
+        },
+        {
+          "value": "{n:2-4}.{n:1-9}×",
+          "label": "Modeled weight of GPA at the first job vs later",
+          "detail": "GPA stops mattering after the first {role} job. Until then, the blank is read before the rest of the page."
+        },
+        {
+          "value": "{n:12-26}%",
+          "label": "Est. applications where a blank GPA ends review",
+          "detail": "The rejection does not mention the blank. It does not mention anything, which is standard for {role} rejections."
+        },
+        {
+          "value": "{n:4-9}",
+          "label": "Est. other fields recruiters infer from the blank",
+          "detail": "Effort, transcript, attendance. {role} recruiters fill in the blanks themselves, conservatively."
+        },
+        {
+          "value": "{n:3-5} sec",
+          "label": "Est. time a recruiter spends on the missing line",
+          "detail": "A missing GPA gets less attention than a low one. {role} recruiters do not investigate; they open the next resume."
+        }
+      ],
+      "low": [
+        {
+          "value": "{gpa}",
+          "label": "GPA, as screened",
+          "detail": "A {gpa} sits under the 3.0 line most {role} filters still draw. A person set the line; software enforces it, and software does not round up."
+        },
+        {
+          "value": "{n:61-79}%",
+          "label": "Est. {role} filters that cut below 3.0",
+          "detail": "Those filters run before a person sees the resume. A {gpa} is read once, by something that cannot be charmed."
+        },
+        {
+          "value": "{n:1-2}.{n:1-9}%",
+          "label": "Est. callback rate, cold applications under 3.0",
+          "detail": "At a {gpa}, a cold {role} application mostly needs a referral. Referrals come from people who never saw the transcript."
+        },
+        {
+          "value": "{n:2-4}.{n:1-9}×",
+          "label": "Modeled weight of internships over GPA below 3.0",
+          "detail": "Below the line, {role} recruiters read experience first. A {gpa} with an internship is a story; without one it is a number."
+        },
+        {
+          "value": "{n:24-41}%",
+          "label": "Est. {role} employers that never ask for GPA",
+          "detail": "Those employers screen on experience instead, and a {gpa} stays private there. Their applicant count is not private, and it is higher."
+        },
+        {
+          "value": "{n:3-5} yrs",
+          "label": "Est. years until GPA leaves the resume",
+          "detail": "A {gpa} comes off the resume after the first {role} job. Until then it is the second line, right under your name."
+        },
+        {
+          "value": "{n:14-29}%",
+          "label": "Est. applicants under 3.0 who list it anyway",
+          "detail": "Listing a {gpa} reads as honest. {role} screening software has no field for honest."
+        }
+      ],
+      "mid": [
+        {
+          "value": "{gpa}",
+          "label": "GPA, as entered",
+          "detail": "A {gpa} clears most {role} filters and stops there. Past the filter, it is the same number as the next few hundred resumes."
+        },
+        {
+          "value": "{n:38-56}%",
+          "label": "Est. {role} applicants between 3.0 and 3.5",
+          "detail": "That band is where most {role} applicants sit. A {gpa} is a good place to be indistinguishable."
+        },
+        {
+          "value": "{n:7-13}%",
+          "label": "Modeled lift in callbacks, 3.5 vs 3.2",
+          "detail": "The difference shows up only in the first {role} screen. A {gpa} lands on the side of the line that gets read second."
+        },
+        {
+          "value": "{n:2-4} sec",
+          "label": "Est. recruiter seconds spent on a mid-range GPA",
+          "detail": "A {gpa} does not raise a question, which is its strength. It does not raise an eyebrow either."
+        },
+        {
+          "value": "{n:61-78}%",
+          "label": "Est. {role} openings where GPA is a tiebreaker",
+          "detail": "Ties are common at a {gpa}. The tiebreaker after that is a referral, and then a coin."
+        },
+        {
+          "value": "{n:19-34}%",
+          "label": "Est. postings that ask for 3.5 or higher",
+          "detail": "A {gpa} meets the requirement on most {role} postings. The ones it misses are the ones with the best names."
+        },
+        {
+          "value": "{n:44-61}%",
+          "label": "Est. {role} hires with a GPA in your range",
+          "detail": "Plenty of {role} hires had a {gpa} or close to it. Most of them were hired before the filters tightened."
+        }
+      ],
+      "high": [
+        {
+          "value": "{gpa}",
+          "label": "GPA, as submitted",
+          "detail": "A {gpa} clears every {role} filter on the market. The filters were the easy part."
+        },
+        {
+          "value": "{n:31-47}%",
+          "label": "Est. {role} applicants above 3.5",
+          "detail": "High GPAs are no longer rare among {role} applicants. A {gpa} proves mastery of coursework, the one subject the model has also mastered."
+        },
+        {
+          "value": "−{n:12-24}%",
+          "label": "Modeled value of a high GPA vs 2019",
+          "detail": "A {gpa} used to settle the question. It now opens the conversation, and the {role} conversation moves straight to experience."
+        },
+        {
+          "value": "{n:2-4}.{n:1-9}×",
+          "label": "Modeled callback lift, 3.8 and above vs 3.2",
+          "detail": "The lift is real and applies to the first {role} screen only. After that, a {gpa} is one line on a page that needs three more."
+        },
+        {
+          "value": "{n:84-96}%",
+          "label": "Est. {role} filters a high GPA clears",
+          "detail": "A {gpa} gets you past every filter a person set. The last one, set by the budget, does not read transcripts."
+        },
+        {
+          "value": "{n:21-38}%",
+          "label": "Est. high-GPA grads still searching at six months",
+          "detail": "A {gpa} no longer shortens the search for {role} work. It shortens the explanation of why the search is long."
+        },
+        {
+          "value": "{n:2-5}%",
+          "label": "Est. {role} interviews that weigh GPA",
+          "detail": "After the first screen, {role} interviewers stop looking at the {gpa}. They look for what a model cannot do, which takes longer to prove."
+        }
+      ]
+    },
+    "school": [
+      {
+        "value": "{n:180-460}",
+        "label": "Est. applicants from {school} for the same job",
+        "detail": "The software groups {role} applicants by the line that says {school}. Your batch shares a career fair, an alumni list and most of a cover letter."
+      },
+      {
+        "value": "{n:6-14} sec",
+        "label": "Est. time a screener spends on the school line",
+        "detail": "The line that says {school} is read before the line with your name. For {role} openings it is the only line read twice."
+      },
+      {
+        "value": "{n:31-49}%",
+        "label": "Est. {role} employers using a school list",
+        "detail": "The list was written years ago and is rarely revised. Whether {school} is on it was decided before you applied."
+      },
+      {
+        "value": "−{n:12-26}%",
+        "label": "Modeled weight of school name vs 2019",
+        "detail": "Recruiters weigh school names less than they did and referrals more. {school} on a resume now carries less, in both directions."
+      },
+      {
+        "value": "{n:2-4}.{n:1-9}×",
+        "label": "Est. referral value vs school name, entry level",
+        "detail": "At most {role} employers a referral outweighs the school name. Referrals come from alumni, which brings it back to {school}."
+      },
+      {
+        "value": "${n:41-89}k",
+        "label": "Est. cost per year of the school line on a resume",
+        "detail": "Tuition buys one line on every {role} application: {school}. It is the most expensive line on the page and the first one skimmed."
+      },
+      {
+        "value": "{n:12-26}%",
+        "label": "Est. classmates in {role} jobs within a year",
+        "detail": "Your classmates from {school} are your competition and your referral network at once. The competition part is growing faster."
+      }
+    ],
+    "company": [
+      {
+        "value": "{n:700-2100}",
+        "label": "Est. applicants per {company} opening",
+        "detail": "Recognizable names draw the most {role} applicants and the most software to sort them. An application to a name like {company} is sorted before it is read."
+      },
+      {
+        "value": "{n:3-5}.{n:1-9}×",
+        "label": "Est. applicant volume at name employers vs others",
+        "detail": "Well-known employers draw several times the applicants for the same {role} work. The work does not change with the logo; the line does."
+      },
+      {
+        "value": "{n:2-4}.{n:1-9}%",
+        "label": "Est. offer rate, cold applications to name employers",
+        "detail": "Most {role} offers at employers like {company} go to referrals and returning interns. Cold applications compete for what is left."
+      },
+      {
+        "value": "{n:61-79}%",
+        "label": "Est. large employers piloting AI in {role}",
+        "detail": "Large employers run AI pilots first because they have the budget for them. {role} applications to employers like {company} tend to arrive mid-pilot."
+      },
+      {
+        "value": "{n:18-34}%",
+        "label": "Est. {role} postings filled internal-first",
+        "detail": "Many postings at employers like {company} go to internal candidates before the public sees them. The public version runs for compliance."
+      },
+      {
+        "value": "{n:4-9}",
+        "label": "Est. interview rounds at name employers",
+        "detail": "Name employers add rounds because they can. Each {role} round at a place like {company} is a fresh chance to be the second choice."
+      },
+      {
+        "value": "−{n:14-29}%",
+        "label": "Modeled junior hiring at large employers vs 2022",
+        "detail": "Large employers bought the software first and froze junior headcount second. Applications to a place like {company} land inside that order of operations."
+      }
+    ],
+    "past": [
+      {
+        "value": "{n:19-34}%",
+        "label": "Est. past work that maps to {role} tasks",
+        "detail": "The rest is filed under transferable skills. {role} screening software does not open that folder."
+      },
+      {
+        "value": "{n:61-78}%",
+        "label": "Est. tasks from your past jobs a model now does",
+        "detail": "Most of what your past jobs taught you is on a model's resume too. It lists the same skills for {role} work, without dates."
+      },
+      {
+        "value": "{n:2-4}.{n:1-9}×",
+        "label": "Est. weight of a known name in past experience",
+        "detail": "{role} screeners weight past employers by recognition. A job nobody has heard of counts as a smaller job."
+      },
+      {
+        "value": "{n:6-11} sec",
+        "label": "Est. time spent on your experience section",
+        "detail": "The experience section gets the most space on the page and a few seconds of the {role} recruiter. Most of those seconds go to the employer names."
+      },
+      {
+        "value": "{n:24-41}%",
+        "label": "Est. ventures read as gaps by {role} screeners",
+        "detail": "A venture that did not become a company reads as a gap with a logo. Screeners do not ask how much you learned."
+      },
+      {
+        "value": "{n:31-48}%",
+        "label": "Est. entry-level jobs that still count as experience",
+        "detail": "Retail, food service and campus jobs still count. {role} screeners read them as proof of a work ethic, a trait every applicant claims."
+      },
+      {
+        "value": "+{n:12-26}%",
+        "label": "Modeled weight of prior experience vs 2019",
+        "detail": "Experience matters more as entry-level {role} work disappears. It is the one requirement that has to have happened before you apply."
+      },
+      {
+        "value": "{n:1-3}",
+        "label": "Est. past entries a screener reads in full",
+        "detail": "Screeners read the most recent entry and the most recognizable one. When those are the same entry, that is the whole {role} resume."
+      }
+    ]
+  }
+}

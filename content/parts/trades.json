@@ -1,0 +1,125 @@
+{
+  "base": 17,
+  "stats": [
+    {
+      "value": "{n:9-19}%",
+      "label": "Est. share of {role} workdays a model can do",
+      "detail": "It is the estimate, the invoice and the parts lookup. The attic in August remains entirely yours."
+    },
+    {
+      "value": "{n:24-41}%",
+      "label": "Est. new {role} entrants from office careers",
+      "detail": "The analysts whose jobs became a setting are learning {role} work at night. They tested well on the aptitude exam; they test well on everything."
+    },
+    {
+      "value": "{n:6000-9000}",
+      "label": "Est. supervised hours to a journeyman card",
+      "detail": "Each {role} hour needs a licensed signature, and license holders may supervise only so many apprentices. The bottleneck is a pen."
+    },
+    {
+      "value": "{n:6-14}",
+      "label": "Est. applicants per {role} training slot",
+      "detail": "Apprenticeships take applications a few weeks a year. The window is announced to people already in the trade first."
+    },
+    {
+      "value": "−{n:22-38}%",
+      "label": "Modeled cost of a jobsite robot hour vs 2023",
+      "detail": "Jobsite robots still lose to ladders, crawlspaces and homeowners. On flat slabs they already tie rebar and print layout, without an apprentice."
+    },
+    {
+      "value": "{n:18-34}%",
+      "label": "Est. new-build {role} work moved to a factory",
+      "detail": "Walls, wiring and plumbing trees now arrive built on a truck. Factory {role} work is indoors, climate controlled and paid at a factory rate."
+    },
+    {
+      "value": "−{n:4-11}%",
+      "label": "Projected real first-year {role} pay by 2030",
+      "detail": "First-year {role} pay rose for years because nobody applied. Everybody applied this year."
+    },
+    {
+      "value": "{n:61-79}%",
+      "label": "Est. {role} calls priced by software first",
+      "detail": "The price is set by software before the van leaves the shop. You arrive to defend a number you did not write."
+    },
+    {
+      "value": "{n:27-44}%",
+      "label": "Est. {role} customers who asked a model first",
+      "detail": "Customers now arrive having asked a model what is wrong, and the model agreed with them. The {role} invoice includes the argument."
+    },
+    {
+      "value": "{n:4-11} mo",
+      "label": "Est. pre-apprentice time for {role} entrants",
+      "detail": "Entry to {role} work now has an entry before it, unpaid or close to it. The bottom rung has a step stool."
+    },
+    {
+      "value": "${n:2-6}k",
+      "label": "Est. first-year tool spend, new {role} hires",
+      "detail": "Office software is billed to the employer. {role} tools are billed to you, weekly, by the truck that sells them."
+    },
+    {
+      "value": "1 in {n:2-4}",
+      "label": "Est. weekends on call for new {role} hires",
+      "detail": "On-call {role} weekends pay a premium, set by the shop. The shop sets it by counting how many people want your job."
+    },
+    {
+      "value": "{n:3-6}",
+      "label": "Est. certifications on a junior {role} posting",
+      "detail": "The trade still runs on a journeyman card. The posting also wants a lift card, a safety card and a manufacturer certification, each with its own fee."
+    },
+    {
+      "value": "−{n:17-33}%",
+      "label": "Est. helpers per {role} crew vs 2019",
+      "detail": "A crew used to be a journeyman, an apprentice and a helper. Better tools removed one of the three, and it was not the journeyman."
+    },
+    {
+      "value": "{n:2034-2041}",
+      "label": "Projected year robots enter occupied homes",
+      "detail": "Occupied homes have stairs, pets and an owner in the doorway asking questions. The owner is what keeps {role} work human."
+    },
+    {
+      "value": "{n:54-72}%",
+      "label": "Est. {role} calls routed and timed by an app",
+      "detail": "The tablet in the van routes each call, times it and ranks you against the other vans. Your boss reads the ranking, not the work."
+    },
+    {
+      "value": "{n:4-7}×",
+      "label": "Est. {role} skill shelf life vs office skills",
+      "detail": "{role} skills change at the speed of the code book, which mostly adds pages. The license exam covers every page."
+    },
+    {
+      "value": "{n:22-39}%",
+      "label": "Est. {role} work subbed out to 1099 crews",
+      "detail": "More {role} work now goes to subcontract crews paid by the job on a 1099. The form has a box for income and none for a health plan."
+    },
+    {
+      "value": "{n:14-29}%",
+      "label": "Est. {role} openings paused on stalled jobs",
+      "detail": "Software does not pause {role} hiring. The construction loan does, and it reprices monthly."
+    }
+  ],
+  "locked": [
+    "Apprenticeships with open applications this quarter",
+    "Your estimated rank on {role} waitlists",
+    "The {n:3-5} trades robots reach last, ranked",
+    "{role} pay at journeyman level in {n:2029-2031}",
+    "Apprentice seats at {company}, modeled",
+    "Office workers ahead of you in line, by trade",
+    "When prefab reaches {role} work, by year",
+    "Certifications that skip the line, ranked",
+    "Service calls software will price next",
+    "Specialties where {role} pay still rises",
+    "Shops still training apprentices near you",
+    "The {n:3-6} tasks a robot needs before your job"
+  ],
+  "processing": [
+    "Locating a crawlspace a robot can enter: still searching",
+    "Logging supervised hours: {n:12-90} of 8000",
+    "Counting former analysts in the apprenticeship queue",
+    "Checking the apprenticeship application window: closed",
+    "Sending a 2 a.m. burst pipe to a model: no answer",
+    "Estimating attic temperature in August",
+    "Quoting the service call before the van leaves",
+    "Matching tasks to robots that climb ladders",
+    "Repricing the construction loan"
+  ]
+}

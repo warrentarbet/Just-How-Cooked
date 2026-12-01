@@ -1,0 +1,128 @@
+{
+  "base": 83,
+  "stats": [
+    {
+      "value": "{n:68-84}%",
+      "label": "Est. {role} data cleaning now automated",
+      "detail": "Most of a junior {role} week used to go to cleaning. The file now arrives clean."
+    },
+    {
+      "value": "−{n:37-52}%",
+      "label": "Modeled junior {role} reqs posted vs 2022",
+      "detail": "Self-serve analytics was promised for a decade and finally works. It works by skipping the junior {role}."
+    },
+    {
+      "value": "{n:390-980}",
+      "label": "Est. applicants per {role} opening in 48 hours",
+      "detail": "Most of them list the same house-price regression on the same public dataset. The recruiter has seen the residuals."
+    },
+    {
+      "value": "{n:78-93}%",
+      "label": "Est. {role} teams with text-to-SQL deployed",
+      "detail": "The quick pull for a VP now skips the {role} and goes straight to the warehouse. The VP calls this being data-driven."
+    },
+    {
+      "value": "−{n:9-19}%",
+      "label": "Modeled real junior {role} salary vs 2021 peak",
+      "detail": "Junior {role} pay was set when writing SQL was scarce. Writing it is now free, and checking it is a senior job."
+    },
+    {
+      "value": "{n:3-7}×",
+      "label": "Modeled US vs offshore cost per {role} request",
+      "detail": "The {role} request comes back by morning either way. Finance compared the invoices and kept the shorter one."
+    },
+    {
+      "value": "{n:44-63}%",
+      "label": "Est. {role} hires holding a graduate degree",
+      "detail": "The one-year data science master's became the entry ticket. A bachelor's in {degree} is now something you show an admissions office."
+    },
+    {
+      "value": "{n:12-26} mo",
+      "label": "Projected runway for junior {role} analysis",
+      "detail": "Less than two fiscal years. What survives is the meeting about what counts as an active user, and junior {role} hires are not invited."
+    },
+    {
+      "value": "{n:2-4} yrs",
+      "label": "Est. experience on junior {role} postings",
+      "detail": "Junior {role} postings want pipelines shipped and stakeholders managed. Coursework stops at the notebook, which is the part already automated."
+    },
+    {
+      "value": "{n:3-6}:1",
+      "label": "Est. unfilled junior seats per senior {role}",
+      "detail": "The {role} team was a pyramid with juniors at the base. It is now one senior and a warehouse, a shape with no base."
+    },
+    {
+      "value": "{n:3-5}.{n:1-9}×",
+      "label": "Est. dashboards shipped per {role} vs 2022",
+      "detail": "Dashboard output rose and dashboard views did not. The {role} team produces more of the thing nobody opens, with fewer people."
+    },
+    {
+      "value": "{n:12-24} mo",
+      "label": "Est. shelf life of {role} coursework",
+      "detail": "Your syllabus spent a semester on hand-written joins and hyperparameter tuning. The final exam is now the only place either one is done by hand."
+    },
+    {
+      "value": "{n:4-9}",
+      "label": "Est. unpaid take-homes per junior {role} offer",
+      "detail": "Each is a messy CSV, a weekend and a request for insights. The grader ran the same file through a model first and grades you against the output."
+    },
+    {
+      "value": "{n:24-41}%",
+      "label": "Est. {role} work moved to project contracts",
+      "detail": "Contract {role} work is scoped to one migration or one model. The contract ends at handoff, and the handoff is to nobody."
+    },
+    {
+      "value": "{n:84-96}%",
+      "label": "Est. {role} resumes parsed for keywords first",
+      "detail": "The parser scores tool names. Telling a director their metric is wrong is the part of {role} work left, and it has no keyword."
+    },
+    {
+      "value": "{n:27-44}%",
+      "label": "Est. {role} postings merged into hybrid titles",
+      "detail": "Analyst, engineer and scientist became one posting with three job descriptions. It pays like one of them."
+    },
+    {
+      "value": "{n:58-77}%",
+      "label": "Est. {role} postings asking for LLM eval work",
+      "detail": "Writing model evals is the one junior {role} task that grew. It ends the day the model passes them."
+    },
+    {
+      "value": "{n:21-38}%",
+      "label": "Est. {role} entrants via online certificates",
+      "detail": "Six-month certificates sold entry-level {role} work to every displaced office worker at once. They all arrived in the same quarter you graduated."
+    },
+    {
+      "value": "−{n:28-46}%",
+      "label": "Modeled analyst-to-scientist promotions vs 2022",
+      "detail": "The data ladder ran from SQL to models to strategy. The bottom rung is now a text box."
+    },
+    {
+      "value": "{n:5-10} mo",
+      "label": "Modeled job search, entry-level {role} hires",
+      "detail": "Long enough for the last commit on your {role} portfolio to look abandoned. Recruiters check the date."
+    }
+  ],
+  "locked": [
+    "Analyst openings at {company}, by team",
+    "{role} tasks models still fail, ranked",
+    "What entry-level {role} pays in {n:2028-2030}",
+    "The master's programs that still pay back, by year",
+    "The SQL questions that now decide the screen",
+    "The certificates recruiters now filter out",
+    "Where {school} data grads landed instead",
+    "The portfolio project that still gets a callback",
+    "The take-home rubric, and what it grades now",
+    "The quarter {role} hiring stops falling",
+    "Libraries on your resume, by months until obsolete"
+  ],
+  "processing": [
+    "Dropping null rows, including junior {role}",
+    "Routing {n:40-120} ad hoc requests straight to the warehouse",
+    "Checking dashboard views since launch: {n:2-9}",
+    "Fitting a trend line to {role} postings",
+    "Testing significance of the decline: p < 0.01",
+    "Compressing your notebook into one prompt",
+    "Joining resume to open reqs: {n:1-4} rows returned",
+    "Imputing missing experience: declined"
+  ]
+}

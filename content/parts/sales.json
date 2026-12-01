@@ -1,0 +1,129 @@
+{
+  "base": 61,
+  "stats": [
+    {
+      "value": "{n:52-69}%",
+      "label": "Est. share of SDR work now done by software",
+      "detail": "The list, the research and the first four touches of a sequence now run overnight. The software works the whole territory and takes no commission."
+    },
+    {
+      "value": "−{n:28-43}%",
+      "label": "Modeled SDR and BDR postings vs 2022",
+      "detail": "SDR is the seat where future closers hear no a thousand times. Software now hears it all day and logs it as engagement."
+    },
+    {
+      "value": "{n:240-610}",
+      "label": "Est. applicants per entry-level {role} seat",
+      "detail": "Every {role} applicant lists coachability, grit and a competitive streak. The screening software stopped counting those words as information."
+    },
+    {
+      "value": "{n:74-91}%",
+      "label": "Est. sales teams running AI-written sequences",
+      "detail": "The sequence now writes, sends and follows up by itself. It has never asked for a better territory."
+    },
+    {
+      "value": "−{n:8-17}%",
+      "label": "Modeled real base pay, junior {role}, vs 2021",
+      "detail": "On-target earnings still read well on the {role} offer letter. The quota rose and the base did not, so the OTE is now a forecast."
+    },
+    {
+      "value": "{n:3-8}×",
+      "label": "Modeled cost per booked meeting, human vs software",
+      "detail": "The software books weaker meetings than a good {role} hire. Sales leadership buys meetings by the unit."
+    },
+    {
+      "value": "{n:71-88}%",
+      "label": "Est. inside sales postings requiring a bachelor's",
+      "detail": "Sales used to hire on nerve and skip the diploma check. With fewer {role} seats the check came back, and nerve stopped counting as a credential."
+    },
+    {
+      "value": "{n:16-34} mo",
+      "label": "Projected time until SDR work runs unattended",
+      "detail": "The promotion from BDR to account executive takes most of that window. Your first year of {role} work is a countdown with a quota."
+    },
+    {
+      "value": "{n:13-28} mo",
+      "label": "Est. quota history required, junior {role}",
+      "detail": "Hiring managers now ask junior {role} candidates for a record of carrying a number. The number you carried in school was a grade point average."
+    },
+    {
+      "value": "{n:2-4}:1",
+      "label": "Est. SDR seats one AE now covers with software",
+      "detail": "A pod of SDRs used to feed each account executive meetings. The pod is now a dashboard, and the dashboard never asks about promotion."
+    },
+    {
+      "value": "{n:5-13}×",
+      "label": "Est. cold emails per rep per day vs 2022",
+      "detail": "Inboxes now filter that volume before a buyer sees any of it. New {role} hires inherit the same quota and an unread channel."
+    },
+    {
+      "value": "{n:12-23} mo",
+      "label": "Est. half-life of a sales talk track",
+      "detail": "Objection handling and discovery scripts are now rewritten by software that listens to every call. Your {role} interview talk track is from a prior version."
+    },
+    {
+      "value": "{n:1-2}.{n:1-9}%",
+      "label": "Est. reply rate, cold emails to sales hiring managers",
+      "detail": "Sales managers tell {role} applicants to prospect them like a buyer. Then they ignore the email, like a buyer."
+    },
+    {
+      "value": "{n:19-36}%",
+      "label": "Est. prospecting outsourced to per-meeting vendors",
+      "detail": "Vendors sell booked meetings at a fixed price and staff the work with software. The {role} entry point became a purchase order."
+    },
+    {
+      "value": "{n:41-58}%",
+      "label": "Est. sales screens now an AI roleplay call",
+      "detail": "The first round is a mock cold call with a voice model playing the buyer. {role} candidates are now graded on selling to the competition."
+    },
+    {
+      "value": "{n:22-39}%",
+      "label": "Est. SDR openings retitled pipeline operations",
+      "detail": "The new title supervises the software that does the old title. It pays like the old title."
+    },
+    {
+      "value": "{n:56-74}%",
+      "label": "Est. {role} postings listing AI sales tools",
+      "detail": "The interview now asks how you would configure the automated sequencer. Configured well, it is why there is no second {role} seat."
+    },
+    {
+      "value": "{n:21-37}%",
+      "label": "Est. new sales applicants from automated desk jobs",
+      "detail": "Sales hires anyone who can hold a conversation, so displaced office workers applied. They bring a decade of client calls to your entry-level interview."
+    },
+    {
+      "value": "{n:58-76}%",
+      "label": "Est. tier-one customer tickets closed by software",
+      "detail": "Tier-one tickets now close before a new {role} hire could open them. Customers rate the experience about the same, which settled the headcount question."
+    },
+    {
+      "value": "{n:4-7} mo",
+      "label": "Est. ramp time, new {role} hires",
+      "detail": "A new {role} hire costs salary for months before the first closed deal. The software was ramped on the afternoon of the install."
+    }
+  ],
+  "locked": [
+    "SDR headcount at {company}, modeled",
+    "Roles near {role} still carrying a quota",
+    "The BDR-to-AE promotion rate through {n:2028-2030}",
+    "{role} tasks the sequencer takes next",
+    "Quota vs base for {role}, by sector",
+    "The sales motions software cannot run yet",
+    "The quarter the SDR title disappears",
+    "How the AI roleplay round scores you, line by line",
+    "Industries still paying humans to cold call",
+    "Customer success seats left, by company size",
+    "Your odds with sales leaders at {company}"
+  ],
+  "processing": [
+    "Replaying {n:200-900} discovery calls at double speed",
+    "Building a {n:2000-9000}-contact prospect list: territory covered",
+    "Pricing a booked meeting, human against sequencer",
+    "Checking your quota history: none on file",
+    "Forecasting the BDR-to-AE promotion rate",
+    "Counting SDR seats per account executive",
+    "Routing tier-one tickets around customer success",
+    "Cold-calling the hiring manager: voicemail",
+    "Sequencing {n:6-11} follow-ups to an inbox that filters them"
+  ]
+}

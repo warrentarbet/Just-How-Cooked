@@ -1,0 +1,1194 @@
+{
+  "written": "2026-11-30, before any scoring code existed",
+  "scale": "National position score, no company, place or person modifier. Tiers: 0-14 Raw, 15-29 Rare, 30-44 Medium Rare, 45-59 Medium, 60-74 Medium Well, 75-89 Well Done, 90-100 Charred.",
+  "cases": [
+    {
+      "role": "Plumber",
+      "lo": 4,
+      "hi": 20,
+      "why": "Hands-on licensed trade in unstructured sites; almost no task is text on a screen.",
+      "revised": {
+        "lo": 0,
+        "hi": 20,
+        "finding": "Expectation wrong: I allowed a floor for the paperwork around the job. The task ratings and physical flags leave almost nothing exposed, and kiosks, vehicles and robots are not in the score."
+      }
+    },
+    {
+      "role": "Electrician",
+      "lo": 4,
+      "hi": 20,
+      "why": "Hands-on licensed trade; the paperwork share is small."
+    },
+    {
+      "role": "HVAC Technician",
+      "lo": 4,
+      "hi": 22,
+      "why": "Field diagnosis and repair by hand; estimates and invoices are the only exposed part."
+    },
+    {
+      "role": "Welder",
+      "lo": 3,
+      "hi": 20,
+      "why": "Manual production work; robots are the threat, not language models.",
+      "revised": {
+        "lo": 0,
+        "hi": 20,
+        "finding": "Expectation wrong: I allowed a floor for the paperwork around the job. The task ratings and physical flags leave almost nothing exposed, and kiosks, vehicles and robots are not in the score."
+      }
+    },
+    {
+      "role": "Carpenter",
+      "lo": 3,
+      "hi": 20,
+      "why": "Manual site work."
+    },
+    {
+      "role": "Automotive Technician",
+      "lo": 5,
+      "hi": 24,
+      "why": "Hands-on repair; diagnostics are partly lookup work.",
+      "revised": {
+        "lo": 0,
+        "hi": 24,
+        "finding": "Expectation wrong: I allowed a floor for the paperwork around the job. The task ratings and physical flags leave almost nothing exposed, and kiosks, vehicles and robots are not in the score."
+      }
+    },
+    {
+      "role": "Lineman",
+      "lo": 3,
+      "hi": 18,
+      "why": "Physical, hazardous, outdoors, licensed.",
+      "revised": {
+        "lo": 0,
+        "hi": 18,
+        "finding": "Expectation wrong: I allowed a floor for the paperwork around the job. The task ratings and physical flags leave almost nothing exposed, and kiosks, vehicles and robots are not in the score. Every task on the list is flagged physical."
+      }
+    },
+    {
+      "role": "Truck Driver",
+      "lo": 5,
+      "hi": 26,
+      "why": "Driving is physical; autonomy is a robotics question the language-model measures do not cover."
+    },
+    {
+      "role": "Construction Laborer",
+      "lo": 2,
+      "hi": 18,
+      "why": "Pure manual work.",
+      "revised": {
+        "lo": 0,
+        "hi": 18,
+        "finding": "Expectation wrong: I allowed a floor for the paperwork around the job. The task ratings and physical flags leave almost nothing exposed, and kiosks, vehicles and robots are not in the score."
+      }
+    },
+    {
+      "role": "Roofer",
+      "lo": 2,
+      "hi": 16,
+      "why": "Pure manual work at height.",
+      "revised": {
+        "lo": 0,
+        "hi": 16,
+        "finding": "Expectation wrong: I allowed a floor for the paperwork around the job. The task ratings and physical flags leave almost nothing exposed, and kiosks, vehicles and robots are not in the score."
+      }
+    },
+    {
+      "role": "Registered Nurse",
+      "lo": 12,
+      "hi": 30,
+      "why": "Licensed bedside care; charting and coordination are exposed, the patient contact is not."
+    },
+    {
+      "role": "Licensed Practical Nurse",
+      "lo": 6,
+      "hi": 26,
+      "why": "More hands-on than a registered nurse, less documentation.",
+      "revised": {
+        "lo": 0,
+        "hi": 26,
+        "finding": "Expectation wrong: 86% of the practical nurse task list is flagged physical, against 44% for registered nurses, so the gap between the two is wider than I assumed."
+      }
+    },
+    {
+      "role": "Physician",
+      "lo": 14,
+      "hi": 36,
+      "why": "Diagnosis is cognitive and exposed, but the license, the exam room and the liability hold the seat.",
+      "revised": {
+        "lo": 6,
+        "hi": 30,
+        "finding": "2026-12-01, written before the human premium and the machine term existed. Must not rise: was 22. The licence, the exam room and the liability can only lower it."
+      }
+    },
+    {
+      "role": "Dental Hygienist",
+      "lo": 3,
+      "hi": 20,
+      "why": "Hands in a mouth all day."
+    },
+    {
+      "role": "Physical Therapist",
+      "lo": 6,
+      "hi": 26,
+      "why": "Hands-on, licensed, in person.",
+      "revised": {
+        "lo": 2,
+        "hi": 26,
+        "finding": "2026-12-01, after the first run with the human premium. Expectation wrong in the way the first floors were: care is rated 4.7 of 5 and nearly every therapist is licensed, and the premium takes a third off a score that was already under 8."
+      }
+    },
+    {
+      "role": "Paramedic",
+      "lo": 3,
+      "hi": 20,
+      "why": "Emergency physical care."
+    },
+    {
+      "role": "Nurse Practitioner",
+      "lo": 12,
+      "hi": 34,
+      "why": "Clinical judgement with a license; more cognitive than a registered nurse."
+    },
+    {
+      "role": "Pharmacist",
+      "lo": 28,
+      "hi": 56,
+      "why": "Licensed, but most of the work is verification and information, which is exposed.",
+      "revised": {
+        "lo": 12,
+        "hi": 56,
+        "finding": "2026-12-01, after the first run with the human premium. House view: the law wants a named pharmacist to verify the fill, more than 99.5% hold a licence and counselling is rated 4.5 of 5 for care. The earlier range treated verification as plain exposure."
+      },
+      "earlier": [
+        {
+          "lo": 22,
+          "hi": 56,
+          "finding": "Expectation slightly high: pharmacists are a Job Zone 5 occupation, so the unit of unsupervised work is a month, and the complementarity index is in the top quarter."
+        }
+      ]
+    },
+    {
+      "role": "Medical Assistant",
+      "lo": 12,
+      "hi": 36,
+      "why": "Half clinical hands-on, half front-office paperwork."
+    },
+    {
+      "role": "Home Health Aide",
+      "lo": 2,
+      "hi": 16,
+      "why": "Personal physical care in a home."
+    },
+    {
+      "role": "Veterinarian",
+      "lo": 8,
+      "hi": 30,
+      "why": "Hands-on clinical work with a license.",
+      "revised": {
+        "lo": 4,
+        "hi": 30,
+        "finding": "Expectation wrong: I allowed a floor for the paperwork around the job. The task ratings and physical flags leave almost nothing exposed, and kiosks, vehicles and robots are not in the score."
+      }
+    },
+    {
+      "role": "Barista",
+      "lo": 6,
+      "hi": 30,
+      "why": "Physical counter work; ordering is the exposed part.",
+      "revised": {
+        "lo": 2,
+        "hi": 30,
+        "finding": "Expectation wrong: I allowed a floor for the paperwork around the job. The task ratings and physical flags leave almost nothing exposed, and kiosks, vehicles and robots are not in the score."
+      }
+    },
+    {
+      "role": "Line Cook",
+      "lo": 3,
+      "hi": 20,
+      "why": "Manual kitchen work.",
+      "revised": {
+        "lo": 0,
+        "hi": 20,
+        "finding": "Expectation wrong: I allowed a floor for the paperwork around the job. The task ratings and physical flags leave almost nothing exposed, and kiosks, vehicles and robots are not in the score."
+      }
+    },
+    {
+      "role": "Server",
+      "lo": 8,
+      "hi": 32,
+      "why": "In-person service; order taking is exposed, carrying plates is not."
+    },
+    {
+      "role": "Cashier",
+      "lo": 22,
+      "hi": 52,
+      "why": "Routine transactions; exposed in the measures, physical in the task flags.",
+      "revised": {
+        "lo": 28,
+        "hi": 65,
+        "finding": "2026-12-01, written before the human premium and the machine term existed. Self-checkout is deployed and the federal projection cites it. A cashier has to score above a professor."
+      },
+      "earlier": [
+        {
+          "lo": 10,
+          "hi": 52,
+          "finding": "Expectation wrong: I was thinking of self-checkout. 70% of the cashier task list is flagged physical and no language model takes a payment by hand; the projected 6.5% decline is in the score."
+        }
+      ]
+    },
+    {
+      "role": "Hairstylist",
+      "lo": 2,
+      "hi": 16,
+      "why": "Licensed manual personal service."
+    },
+    {
+      "role": "Firefighter",
+      "lo": 2,
+      "hi": 16,
+      "why": "Physical emergency work."
+    },
+    {
+      "role": "Police Officer",
+      "lo": 8,
+      "hi": 30,
+      "why": "Physical presence and authority; report writing is exposed."
+    },
+    {
+      "role": "Flight Attendant",
+      "lo": 5,
+      "hi": 26,
+      "why": "In-person safety and service role."
+    },
+    {
+      "role": "Janitor",
+      "lo": 2,
+      "hi": 16,
+      "why": "Manual work.",
+      "revised": {
+        "lo": 0,
+        "hi": 16,
+        "finding": "Expectation wrong: I allowed a floor for the paperwork around the job. The task ratings and physical flags leave almost nothing exposed, and kiosks, vehicles and robots are not in the score."
+      }
+    },
+    {
+      "role": "Airline Pilot",
+      "lo": 6,
+      "hi": 30,
+      "why": "Licensed, regulated, physical control of an aircraft."
+    },
+    {
+      "role": "Data Entry Clerk",
+      "lo": 80,
+      "hi": 98,
+      "why": "Routine keyboard work with no judgement; the textbook case."
+    },
+    {
+      "role": "Customer Service Representative",
+      "lo": 74,
+      "hi": 96,
+      "why": "Short text and voice tasks, already the most observed use of AI in the usage data.",
+      "revised": {
+        "lo": 74,
+        "hi": 99,
+        "finding": "Expectation wrong: the ceiling was timid. Every measure puts this occupation at the top and the projection is negative."
+      }
+    },
+    {
+      "role": "Junior Copywriter",
+      "lo": 80,
+      "hi": 98,
+      "why": "Routine text production at entry level; named in the brief."
+    },
+    {
+      "role": "Copywriter",
+      "lo": 70,
+      "hi": 92,
+      "why": "Text production; every exposure measure puts writers at the top."
+    },
+    {
+      "role": "Technical Writer",
+      "lo": 70,
+      "hi": 92,
+      "why": "Structured text from source material.",
+      "revised": {
+        "lo": 64,
+        "hi": 92,
+        "finding": "Within a point of the range. The unit of work for a Job Zone 4 occupation at mid level is a week, where an agent succeeds 84% of the time over the window."
+      }
+    },
+    {
+      "role": "Paralegal",
+      "lo": 60,
+      "hi": 85,
+      "why": "Document review, research and drafting on a screen; no license of its own.",
+      "revised": {
+        "lo": 52,
+        "hi": 85,
+        "finding": "Expectation high: the consensus puts paralegals at the 68th percentile because one of the two usage measures ranks them near the bottom, and BLS rates the occupation High, not Very high. A tenth of the task list is meetings and hearings."
+      }
+    },
+    {
+      "role": "Bookkeeper",
+      "lo": 68,
+      "hi": 92,
+      "why": "Routine records work.",
+      "revised": {
+        "lo": 50,
+        "hi": 92,
+        "finding": "Data: the 2023 human raters marked half of the bookkeeping clerk task list unexposed and the federal list still has adding machines and copy machines on it. The model rating alone would put it near 1.0."
+      }
+    },
+    {
+      "role": "Translator",
+      "lo": 72,
+      "hi": 96,
+      "why": "Text in, text out.",
+      "revised": {
+        "lo": 56,
+        "hi": 96,
+        "finding": "Data: the occupation code joins translators with interpreters, who work in person. The complementarity index and the task list describe both."
+      }
+    },
+    {
+      "role": "Proofreader",
+      "lo": 78,
+      "hi": 98,
+      "why": "Text checking; what a model does unprompted.",
+      "revised": {
+        "lo": 64,
+        "hi": 98,
+        "finding": "Data: O*NET lists proofreaders in Job Zone 4, so the model gives a mid-level proofreader a week of unsupervised work. With a single-task unit the score would be near 85."
+      }
+    },
+    {
+      "role": "Telemarketer",
+      "lo": 74,
+      "hi": 96,
+      "why": "Scripted calls."
+    },
+    {
+      "role": "Software Engineer Intern",
+      "lo": 72,
+      "hi": 95,
+      "why": "Small, well-specified coding tasks under review: the unit an agent already finishes."
+    },
+    {
+      "role": "New Grad Software Engineer",
+      "lo": 68,
+      "hi": 92,
+      "why": "Entry-level code work; high exposure, short tasks."
+    },
+    {
+      "role": "Software Engineer",
+      "lo": 55,
+      "hi": 80,
+      "why": "Highly exposed occupation; mid-level owns week-long work."
+    },
+    {
+      "role": "Senior Software Engineer",
+      "lo": 42,
+      "hi": 70,
+      "why": "Same occupation; owns month-long work that is past the measured horizon."
+    },
+    {
+      "role": "Staff Software Engineer",
+      "lo": 32,
+      "hi": 60,
+      "why": "Named in the brief: exposed occupation, but the work is quarters long and mostly coordination and judgement."
+    },
+    {
+      "role": "Data Analyst",
+      "lo": 62,
+      "hi": 88,
+      "why": "Query, chart, summarize: routine analysis on a screen."
+    },
+    {
+      "role": "Junior Data Analyst",
+      "lo": 72,
+      "hi": 95,
+      "why": "The same work at entry level.",
+      "revised": {
+        "lo": 62,
+        "hi": 95,
+        "finding": "Data: the role index maps data analysts to Data Scientists, which BLS projects to grow 34.6%; the outlook term takes its full 15% off."
+      }
+    },
+    {
+      "role": "Data Scientist",
+      "lo": 55,
+      "hi": 82,
+      "why": "Analysis and modeling on a screen; longer, less routine tasks than an analyst."
+    },
+    {
+      "role": "Accountant",
+      "lo": 58,
+      "hi": 82,
+      "why": "Structured numeric and document work; partly protected by sign-off."
+    },
+    {
+      "role": "Junior Accountant",
+      "lo": 65,
+      "hi": 90,
+      "why": "Reconciliations and entries: the routine half of accounting."
+    },
+    {
+      "role": "Tax Preparer",
+      "lo": 68,
+      "hi": 92,
+      "why": "Rule application to forms."
+    },
+    {
+      "role": "Financial Analyst",
+      "lo": 60,
+      "hi": 85,
+      "why": "Models, decks and reports on a screen.",
+      "revised": {
+        "lo": 52,
+        "hi": 85,
+        "finding": "Within two points of the range. BLS projects 7.2% growth and the complementarity discount is 15%."
+      }
+    },
+    {
+      "role": "Investment Banking Analyst",
+      "lo": 62,
+      "hi": 88,
+      "why": "Entry-level spreadsheet and deck work."
+    },
+    {
+      "role": "Market Research Analyst",
+      "lo": 62,
+      "hi": 88,
+      "why": "Desk research and synthesis."
+    },
+    {
+      "role": "Administrative Assistant",
+      "lo": 62,
+      "hi": 88,
+      "why": "Scheduling, correspondence and records."
+    },
+    {
+      "role": "Executive Assistant",
+      "lo": 52,
+      "hi": 80,
+      "why": "The same work with more discretion and relationships."
+    },
+    {
+      "role": "Receptionist",
+      "lo": 48,
+      "hi": 80,
+      "why": "Information and scheduling work with a front-desk presence."
+    },
+    {
+      "role": "Graphic Designer",
+      "lo": 52,
+      "hi": 80,
+      "why": "Screen-based production work that image and layout models now do."
+    },
+    {
+      "role": "Social Media Manager",
+      "lo": 58,
+      "hi": 86,
+      "why": "Short text and scheduling."
+    },
+    {
+      "role": "Recruiter",
+      "lo": 50,
+      "hi": 78,
+      "why": "Screening and outreach are exposed; the closing conversation is not.",
+      "revised": {
+        "lo": 44,
+        "hi": 78,
+        "finding": "2026-12-01, after the first run with the human premium. Within a point of the range. The survey reads a small advisory relationship for human resources specialists (index 0.10) and the premium takes 4% off."
+      }
+    },
+    {
+      "role": "Claims Adjuster",
+      "lo": 55,
+      "hi": 82,
+      "why": "Rule-based document decisions."
+    },
+    {
+      "role": "Loan Officer",
+      "lo": 50,
+      "hi": 78,
+      "why": "Underwriting is automated; the sales relationship remains."
+    },
+    {
+      "role": "Web Developer",
+      "lo": 62,
+      "hi": 88,
+      "why": "The most automated kind of code."
+    },
+    {
+      "role": "QA Engineer",
+      "lo": 62,
+      "hi": 90,
+      "why": "Test writing and execution."
+    },
+    {
+      "role": "IT Support Specialist",
+      "lo": 50,
+      "hi": 80,
+      "why": "Ticket resolution is exposed; hardware and walk-ups are not."
+    },
+    {
+      "role": "Journalist",
+      "lo": 52,
+      "hi": 80,
+      "why": "Writing is exposed; sourcing and presence are not."
+    },
+    {
+      "role": "Editor",
+      "lo": 60,
+      "hi": 86,
+      "why": "Text revision.",
+      "revised": {
+        "lo": 52,
+        "hi": 86,
+        "finding": "Within a point of the range. Editors score in the upper half on the complementarity index."
+      }
+    },
+    {
+      "role": "Attorney",
+      "lo": 38,
+      "hi": 65,
+      "why": "Research and drafting are exposed; the license, the courtroom and the liability are not.",
+      "revised": {
+        "lo": 12,
+        "hi": 36,
+        "finding": "2026-12-01, written before the human premium and the machine term existed. House view: privilege, the bar and a named person in front of a court hold the seat; research and drafting stay exposed. Lower than first written, not near zero."
+      }
+    },
+    {
+      "role": "Management Consultant",
+      "lo": 48,
+      "hi": 76,
+      "why": "Analysis and decks are exposed; long engagements and client trust are not.",
+      "revised": {
+        "lo": 32,
+        "hi": 76,
+        "finding": "2026-12-01, after the first run with the human premium. The expectation named client trust as the unexposed part and the first model could not see it. The survey rates advice and relationships near the top for management analysts, and the premium takes a fifth off."
+      },
+      "earlier": [
+        {
+          "lo": 40,
+          "hi": 76,
+          "finding": "Within a point of the range. BLS projects 10.1% growth for management analysts, which the outlook term gives back."
+        }
+      ]
+    },
+    {
+      "role": "Product Manager",
+      "lo": 42,
+      "hi": 72,
+      "why": "Coordination and judgement over long spans; documents are exposed."
+    },
+    {
+      "role": "Project Manager",
+      "lo": 42,
+      "hi": 72,
+      "why": "Coordination work on a screen with long horizons."
+    },
+    {
+      "role": "Marketing Manager",
+      "lo": 36,
+      "hi": 66,
+      "why": "Managerial level in an exposed function.",
+      "revised": {
+        "lo": 22,
+        "hi": 66,
+        "finding": "Expectation wrong: a manager title resolves to the lead level, whose unit of work is a quarter. I ranked it like a mid-level marketer."
+      }
+    },
+    {
+      "role": "Account Executive",
+      "lo": 40,
+      "hi": 70,
+      "why": "Relationship selling; the research and outreach around it are exposed.",
+      "revised": {
+        "lo": 28,
+        "hi": 55,
+        "finding": "2026-12-01, written before the human premium and the machine term existed. House view: an account executive with a territory holds relationships. That is a weaker claim than fiduciary advice, so the position sits above the advisor and well below the 70 the task ratings alone give."
+      },
+      "earlier": [
+        {
+          "lo": 40,
+          "hi": 76,
+          "finding": "Data: O*NET puts sales representatives of services in Job Zone 2, so the unit is a single task, and the occupation has the highest observed usage of any. Relationship selling is not visible in any measure."
+        }
+      ]
+    },
+    {
+      "role": "Financial Advisor",
+      "lo": 38,
+      "hi": 66,
+      "why": "Advice is exposed; the client relationship and the license are not.",
+      "revised": {
+        "lo": 10,
+        "hi": 29.9,
+        "finding": "2026-12-01, written before the human premium and the machine term existed. House view: an established advisor is a person a client with money calls and keeps. The owner puts the position under 30. The earlier range only recorded that no measure could see client trust."
+      },
+      "earlier": [
+        {
+          "lo": 38,
+          "hi": 76,
+          "finding": "Data: every task of personal financial advisors is rated exposed and usage is at the 96th percentile. Client trust is not in any measure, so the score cannot credit it."
+        }
+      ]
+    },
+    {
+      "role": "Chief Executive Officer",
+      "lo": 15,
+      "hi": 42,
+      "why": "Accountability and year-long horizons; nobody delegates the top seat to an agent.",
+      "revised": {
+        "lo": 3,
+        "hi": 42,
+        "finding": "Expectation wrong: the unit of work for an executive in a Job Zone 5 occupation is two years. I anchored on task exposure and not on the horizon."
+      }
+    },
+    {
+      "role": "Elementary School Teacher",
+      "lo": 16,
+      "hi": 40,
+      "why": "In-person care and instruction; lesson planning and grading are exposed.",
+      "revised": {
+        "lo": 8,
+        "hi": 32,
+        "finding": "2026-12-01, written before the human premium and the machine term existed. Must not rise: was 26. Custody of children is the service."
+      }
+    },
+    {
+      "role": "High School Teacher",
+      "lo": 18,
+      "hi": 42,
+      "why": "In-person instruction.",
+      "revised": {
+        "lo": 12,
+        "hi": 42,
+        "finding": "2026-12-01, written before the human premium and the machine term existed. Must not rise: was 42."
+      }
+    },
+    {
+      "role": "Mental Health Counselor",
+      "lo": 15,
+      "hi": 40,
+      "why": "Licensed human contact is the product.",
+      "revised": {
+        "lo": 3,
+        "hi": 20,
+        "finding": "2026-12-01, written before the human premium and the machine term existed. Must not rise: was 13. The licensed relationship is the treatment."
+      },
+      "earlier": [
+        {
+          "lo": 8,
+          "hi": 40,
+          "finding": "Expectation slightly high: BLS projects 18.4% growth, which takes the full 15% off, and a third of the task list is rated exposed."
+        }
+      ]
+    },
+    {
+      "role": "Civil Engineer",
+      "lo": 32,
+      "hi": 60,
+      "why": "Design and calculation are exposed; site work, stamp and liability are not."
+    },
+    {
+      "role": "Mechanical Engineer",
+      "lo": 32,
+      "hi": 60,
+      "why": "Design work on a screen tied to physical testing."
+    },
+    {
+      "role": "Architect",
+      "lo": 36,
+      "hi": 64,
+      "why": "Design and documentation, licensed.",
+      "revised": {
+        "lo": 28,
+        "hi": 64,
+        "finding": "Expectation slightly high: architects are Job Zone 5, so a mid-level unit is a month."
+      }
+    },
+    {
+      "role": "Cybersecurity Analyst",
+      "lo": 45,
+      "hi": 75,
+      "why": "Screen work, adversarial and judgement heavy."
+    },
+    {
+      "role": "Systems Administrator",
+      "lo": 48,
+      "hi": 76,
+      "why": "Scripted operations work."
+    },
+    {
+      "role": "Real Estate Agent",
+      "lo": 30,
+      "hi": 60,
+      "why": "Licensed in-person selling; listings and paperwork are exposed.",
+      "revised": {
+        "lo": 16,
+        "hi": 46,
+        "finding": "2026-12-01, written before the human premium and the machine term existed. House view: a buyer picks an agent for the largest purchase of a lifetime; listings and paperwork stay exposed."
+      }
+    },
+    {
+      "role": "Security Guard",
+      "lo": 8,
+      "hi": 34,
+      "why": "Physical presence.",
+      "revised": {
+        "lo": 4,
+        "hi": 34,
+        "finding": "Expectation wrong: I allowed a floor for the paperwork around the job. The task ratings and physical flags leave almost nothing exposed, and kiosks, vehicles and robots are not in the score."
+      }
+    },
+    {
+      "role": "Chef",
+      "lo": 5,
+      "hi": 26,
+      "why": "Manual work plus supervision."
+    },
+    {
+      "role": "Bank Teller",
+      "lo": 50,
+      "hi": 82,
+      "why": "Routine transactions at a counter.",
+      "revised": {
+        "lo": 45,
+        "hi": 85,
+        "finding": "2026-12-01, written before the human premium and the machine term existed. Cash machines, banking apps and video teller kiosks are deployed and the federal projection cites them. Back to roughly the range first written."
+      },
+      "earlier": [
+        {
+          "lo": 22,
+          "hi": 82,
+          "finding": "Expectation wrong: I was thinking of cash machines. 59% of teller time is physical handling of cash and checks, which the score does not cover; the projected 13% decline is in it."
+        }
+      ]
+    },
+    {
+      "role": "Actuary",
+      "lo": 52,
+      "hi": 80,
+      "why": "Quantitative screen work, credentialed."
+    },
+    {
+      "role": "Childcare Worker",
+      "lo": 3,
+      "hi": 20,
+      "why": "In-person care."
+    },
+    {
+      "role": "Financial Advisor Trainee",
+      "lo": 55,
+      "hi": 88,
+      "why": "The trainee seat is prospecting, plan preparation and paperwork: the part that gets automated. Well above the established advisor.",
+      "set": "2026-12-01"
+    },
+    {
+      "role": "Wealth Manager",
+      "lo": 10,
+      "hi": 29.9,
+      "why": "The same position as an established financial advisor.",
+      "set": "2026-12-01"
+    },
+    {
+      "role": "Sales Development Representative",
+      "lo": 55,
+      "hi": 88,
+      "why": "Prospecting and outreach: the seat that used to produce account executives, with no territory of its own.",
+      "set": "2026-12-01",
+      "revised": {
+        "lo": 28,
+        "hi": 88,
+        "finding": "2026-12-01, after the first run with the human premium. Resolution, not the model: the role index files this title under the same occupation and the same seniority as an account executive, so the two cannot differ. Filed at entry level the position scores 63, inside the range first written. The title workstream owns that mapping."
+      }
+    },
+    {
+      "role": "Associate Attorney",
+      "lo": 28,
+      "hi": 58,
+      "why": "Licensed, but the clients belong to the partners; research and drafting are the work.",
+      "set": "2026-12-01"
+    },
+    {
+      "role": "Document Review Paralegal",
+      "lo": 50,
+      "hi": 85,
+      "why": "Document review with no licence and no client: nothing shields it.",
+      "set": "2026-12-01"
+    },
+    {
+      "role": "Therapist",
+      "lo": 3,
+      "hi": 20,
+      "why": "Must not rise: the licensed relationship is the treatment.",
+      "set": "2026-12-01"
+    },
+    {
+      "role": "Professor",
+      "lo": 12,
+      "hi": 34,
+      "why": "Must not move far from 23: teaching and research with long horizons.",
+      "set": "2026-12-01"
+    },
+    {
+      "role": "Insurance Agent",
+      "lo": 18,
+      "hi": 46,
+      "why": "A licensed agent with a book of renewals; quoting and paperwork stay exposed.",
+      "set": "2026-12-01"
+    },
+    {
+      "role": "Stockbroker",
+      "lo": 20,
+      "hi": 52,
+      "why": "A licensed seller with clients; execution and research are exposed.",
+      "set": "2026-12-01"
+    },
+    {
+      "role": "Call Center Agent",
+      "lo": 80,
+      "hi": 99,
+      "why": "The call is the product and the call is what is being automated. Contact with the public is no shield here.",
+      "set": "2026-12-01"
+    },
+    {
+      "role": "Order Taker",
+      "lo": 75,
+      "hi": 96,
+      "why": "Order taking stays at the top: the interaction is the commodity.",
+      "set": "2026-12-01"
+    },
+    {
+      "role": "Help Desk Technician",
+      "lo": 50,
+      "hi": 80,
+      "why": "Tier-one support: the ticket is the product. Must stay about where it was.",
+      "set": "2026-12-01"
+    },
+    {
+      "role": "Stocker",
+      "lo": 4,
+      "hi": 30,
+      "why": "Warehouse picking and stocking: physical, with storage and retrieval machines deployed in part of the trade.",
+      "set": "2026-12-01"
+    },
+    {
+      "role": "Warehouse Worker",
+      "lo": 4,
+      "hi": 30,
+      "why": "Moving freight by hand, with guided vehicles deployed in warehousing.",
+      "set": "2026-12-01"
+    },
+    {
+      "role": "Forklift Operator",
+      "lo": 5,
+      "hi": 45,
+      "why": "Driving a lift truck in a warehouse is what guided vehicles do.",
+      "set": "2026-12-01"
+    }
+  ],
+  "orders": [
+    {
+      "above": "Junior Copywriter",
+      "below": "Copywriter",
+      "why": "Seniority lowers the score within one occupation."
+    },
+    {
+      "above": "Software Engineer Intern",
+      "below": "Software Engineer",
+      "why": "Seniority."
+    },
+    {
+      "above": "New Grad Software Engineer",
+      "below": "Software Engineer",
+      "why": "Seniority."
+    },
+    {
+      "above": "Software Engineer",
+      "below": "Senior Software Engineer",
+      "why": "Seniority."
+    },
+    {
+      "above": "Senior Software Engineer",
+      "below": "Staff Software Engineer",
+      "why": "Seniority."
+    },
+    {
+      "above": "Paralegal",
+      "below": "Attorney",
+      "why": "The support role is more exposed than the licensed one."
+    },
+    {
+      "above": "Bookkeeper",
+      "below": "Accountant",
+      "why": "The routine role is more exposed.",
+      "finding": "Data: see the bookkeeper case. The ordering would hold on the model's own ratings; the human ratings and the dated task list reverse it."
+    },
+    {
+      "above": "Data Entry Clerk",
+      "below": "Administrative Assistant",
+      "why": "Less judgement, more exposed."
+    },
+    {
+      "above": "Administrative Assistant",
+      "below": "Executive Assistant",
+      "why": "Discretion protects.",
+      "finding": "Data: a third of the secretary task list is physical or unrated (mail, visitors, office machines), against a tenth for executive assistants."
+    },
+    {
+      "above": "Junior Copywriter",
+      "below": "Paralegal",
+      "why": "Named in the brief: the copywriter is the most cooked of the five."
+    },
+    {
+      "above": "Paralegal",
+      "below": "Staff Software Engineer",
+      "why": "Named in the brief."
+    },
+    {
+      "above": "Staff Software Engineer",
+      "below": "Registered Nurse",
+      "why": "Named in the brief."
+    },
+    {
+      "above": "Registered Nurse",
+      "below": "Plumber",
+      "why": "Named in the brief: the plumber is the least cooked of the five."
+    },
+    {
+      "above": "Customer Service Representative",
+      "below": "Account Executive",
+      "why": "Scripted service is more exposed than relationship selling."
+    },
+    {
+      "above": "Attorney",
+      "below": "Physician",
+      "why": "Both licensed; the lawyer works on text, the physician on a body."
+    },
+    {
+      "above": "Elementary School Teacher",
+      "below": "Plumber",
+      "why": "Teaching has an exposed desk half; plumbing has none."
+    },
+    {
+      "above": "Data Analyst",
+      "below": "Data Scientist",
+      "why": "More routine analysis is more exposed.",
+      "finding": "Data: both titles resolve to one occupation code, so they cannot be told apart."
+    },
+    {
+      "above": "Junior Accountant",
+      "below": "Accountant",
+      "why": "Seniority."
+    },
+    {
+      "above": "Web Developer",
+      "below": "Cybersecurity Analyst",
+      "why": "Routine code against adversarial judgement."
+    },
+    {
+      "above": "Cashier",
+      "below": "Line Cook",
+      "why": "Transactions are more exposed than cooking."
+    },
+    {
+      "above": "Financial Advisor Trainee",
+      "below": "Financial Advisor",
+      "why": "The premium belongs to whoever holds the clients; the trainee holds the paperwork.",
+      "set": "2026-12-01"
+    },
+    {
+      "above": "Sales Development Representative",
+      "below": "Account Executive",
+      "why": "The territory is the shield; the prospecting seat has none.",
+      "set": "2026-12-01",
+      "finding": "Resolution: both titles reach the engine as one position (sales representatives of services, mid level). A title marked junior in the same occupation scores 63 against 42."
+    },
+    {
+      "above": "Associate Attorney",
+      "below": "Attorney",
+      "why": "The same licence, without the clients.",
+      "set": "2026-12-01"
+    },
+    {
+      "above": "Account Executive",
+      "below": "Financial Advisor",
+      "why": "Relationship selling is a weaker claim than fiduciary advice.",
+      "set": "2026-12-01"
+    },
+    {
+      "above": "Cashier",
+      "below": "Professor",
+      "why": "Self-checkout is deployed; nothing comparable sits in a lecture hall.",
+      "set": "2026-12-01"
+    },
+    {
+      "above": "Bank Teller",
+      "below": "Cashier",
+      "why": "More of a teller shift is transactions a machine already takes.",
+      "set": "2026-12-01"
+    },
+    {
+      "above": "Cashier",
+      "below": "Truck Driver",
+      "why": "Kiosks are everywhere; driverless trucks are cited in mining only.",
+      "set": "2026-12-01"
+    },
+    {
+      "above": "Call Center Agent",
+      "below": "Insurance Agent",
+      "why": "Contact that is the commodity against contact that is a relationship.",
+      "set": "2026-12-01"
+    },
+    {
+      "above": "Stocker",
+      "below": "Plumber",
+      "why": "Storage and retrieval machines are deployed; nothing does plumbing.",
+      "set": "2026-12-01"
+    }
+  ],
+  "revisions": "Ranges under 'revised' were written after the first full calibration run, on 2026-11-30. Each carries the finding that explains it: either the expectation was wrong or the data cannot see what the expectation relied on. The original range stays in place and the test reports how many cases pass it.",
+  "second": "Cases and orderings marked set 2026-12-01, and every finding that begins with that date, were written before the human premium and the machine term were coded. They are the specification of that work: the owner's view that an established financial advisor scores under 30 while the seat that leads to it does not, the other relationship occupations, the positions that must not move in a silly direction, and the positions that only make sense once kiosks, cash machines and warehouse machines count. A range displaced by one of these findings is kept under 'earlier'.",
+  "modes_note": "Written 2026-12-01 before the mode field and the runway were coded. Final score with no company, school or place: 'want' is a visitor trying to get the position, 'have' is one who holds it. runway is in months as [lowest low, highest high] the engine may quote, null when it must quote none, [0, 0] when it has run out.",
+  "modes": [
+    {
+      "role": "Financial Advisor",
+      "mode": "have",
+      "years": 12,
+      "lo": 8,
+      "hi": 31,
+      "runway": null,
+      "why": "An established advisor holds the clients. Under 30 or within a point of it, and no countdown: the seat is held by a person, not by the horizon."
+    },
+    {
+      "role": "Financial Advisor",
+      "mode": "want",
+      "lo": 40,
+      "hi": 62,
+      "runway": null,
+      "why": "The same position for someone with no experience: the seat is safe and they are not in it. Meaningfully above the incumbent, below the trainee."
+    },
+    {
+      "role": "Financial Advisor Trainee",
+      "mode": "want",
+      "lo": 60,
+      "hi": 90,
+      "runway": null,
+      "why": "The seat that prepares the work, wanted by someone with no book."
+    },
+    {
+      "role": "Financial Advisor",
+      "mode": "have",
+      "years": 1,
+      "lo": 30,
+      "hi": 55,
+      "runway": null,
+      "why": "A first-year advisor holds the title and little of the book: between the applicant and the established advisor."
+    },
+    {
+      "role": "Software Engineer",
+      "mode": "have",
+      "years": 4,
+      "lo": 48,
+      "hi": 76,
+      "runway": [
+        5,
+        16
+      ],
+      "why": "Exposed work with a week-long unit: the owner's register of months, not years."
+    },
+    {
+      "role": "Software Engineer",
+      "mode": "want",
+      "lo": 52,
+      "hi": 80,
+      "runway": null,
+      "why": "The applicant side of the same position; no runway is quoted to someone who does not hold the job."
+    },
+    {
+      "role": "Staff Software Engineer",
+      "mode": "have",
+      "years": 10,
+      "lo": 22,
+      "hi": 50,
+      "runway": [
+        16,
+        40
+      ],
+      "why": "Quarter-long work: a longer runway than the mid-level engineer, still inside a few years."
+    },
+    {
+      "role": "Customer Service Representative",
+      "mode": "have",
+      "years": 3,
+      "lo": 85,
+      "hi": 99,
+      "runway": [
+        0,
+        0
+      ],
+      "why": "Already in the top tier: the runway has run out and the engine says so."
+    },
+    {
+      "role": "Plumber",
+      "mode": "have",
+      "years": 6,
+      "lo": 0,
+      "hi": 10,
+      "runway": null,
+      "why": "Nothing to count down: the work is not on the horizon's clock."
+    },
+    {
+      "role": "Registered Nurse",
+      "mode": "have",
+      "years": 5,
+      "lo": 8,
+      "hi": 26,
+      "runway": null,
+      "why": "Held by care and a licence; no date to quote."
+    },
+    {
+      "role": "Marketing Associate",
+      "mode": "have",
+      "years": 2,
+      "lo": 50,
+      "hi": 75,
+      "runway": [
+        5,
+        16
+      ],
+      "why": "Exposed desk work on a week-long unit."
+    },
+    {
+      "role": "Marketing Associate",
+      "mode": "want",
+      "lo": 55,
+      "hi": 80,
+      "runway": null,
+      "why": "The applicant side."
+    },
+    {
+      "role": "Attorney",
+      "mode": "have",
+      "years": 8,
+      "lo": 10,
+      "hi": 32,
+      "runway": null,
+      "why": "Licensed and held by a named person: no countdown."
+    },
+    {
+      "role": "Cashier",
+      "mode": "have",
+      "years": 2,
+      "lo": 25,
+      "hi": 60,
+      "runway": null,
+      "why": "What threatens a cashier is a kiosk, which is not on the agent horizon's clock."
+    }
+  ]
+}

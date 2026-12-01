@@ -1,0 +1,20 @@
+{
+  "programEdits": [
+    { "id": 168342, "rename": [["45.9999", "Political Economy"]] },
+    { "id": 217156, "rename": [["05.0201", "Africana Studies"]] },
+    { "id": 121345, "rename": [["09.0102", "Media Studies"]] },
+    { "id": 190415, "rename": [["09.0101", "Communication"]] },
+    { "id": 141060, "rename": [["50.0799", "Art"]] },
+    { "id": 135717, "rename": [["52.0299", "Supervision and Management"], ["43.9999", "Public Safety Management"]] },
+    { "id": 140951, "add": [["Graphic Design and Visual Experience", "B"], ["Graphic Design and Visual Experience", "M"], ["Industrial Design", "B"], ["Industrial Design", "M"], ["Motion Media Design", "B"], ["Motion Media Design", "M"], ["Sequential Art", "B"], ["Sequential Art", "M"], ["Visual Effects", "B"], ["Visual Effects", "M"], ["Interactive Design and Game Development", "B"], ["Interactive Design and Game Development", "M"], ["Jewelry", "B"], ["Jewelry", "M"], ["Furniture Design", "B"], ["Furniture Design", "M"], ["Accessory Design", "B"], ["Accessory Design", "M"], ["Themed Entertainment Design", "B"], ["Themed Entertainment Design", "M"], ["Advertising and Branding", "B"], ["Luxury and Brand Management", "B"], ["Business of Beauty and Fragrance", "B"], ["Design Management", "M"], ["Luxury and Fashion Management", "M"]], "remove": [["14.0103"], ["14.3601"], ["15.1301"], ["15.1302"], ["15.1303"], ["09.0701", "B"], ["09.0702"], ["50.0401", "B"], ["11.1005", "M"], ["52.1399"]], "rename": [["04.0902", "Architecture"], ["30.0601", "Service Design"], ["23.1303", "Writing"], ["50.0504", "Dramatic Writing"], ["50.0712", "Fibers"], ["50.0602", "Film and Television"], ["50.0502", "Production Design"], ["50.0501", "Performing Arts"], ["30.3101", "User Experience Design"], ["10.0203", "Sound Design"], ["01.0507", "Equestrian Studies"], ["19.0905", "Fashion Marketing and Management"]] },
+    { "id": 164748, "add": [["Film Scoring", "B"], ["Songwriting", "B"], ["Professional Music", "B"], ["Electronic Production and Design", "B"], ["Contemporary Writing and Production", "B"], ["Jazz Composition", "B"], ["Music Production and Engineering", "B"]] },
+    { "id": 183026, "add": [["Information Technology", "A"], ["Information Technology", "B"], ["Information Technology", "M"]], "remove": [["Information Technology", "*"]] },
+    { "id": 104179, "add": [["Electrical and Computer Engineering", "B"], ["Electrical and Computer Engineering", "M"], ["Electrical and Computer Engineering", "D"]], "remove": [["Electrical and Computer Engineering", "*"]] },
+    { "id": 131399, "add": [["Electrical Engineering", "B"], ["Electrical Engineering", "M"]], "remove": [["Electrical Engineering", "*"]] },
+    { "id": 145637, "add": [["Econometrics and Quantitative Economics", "B"]], "remove": [["45.0603", "B"]] },
+    { "id": 198969, "add": [["Nursing", "B"]], "remove": [["51.3803", "B"]] },
+    { "id": 107512, "add": [["Nursing", "B"]], "remove": [["51.3803", "B"]] },
+    { "id": 226231, "add": [["Nursing", "B"]], "remove": [["51.3813", "B"]] },
+    { "id": 178396, "add": [["Accounting", "B"], ["Accounting", "M"], ["Business Administration", "B"], ["Business Administration", "M"], ["Business Administration", "D"]], "remove": [["Accountancy", "*"], ["Business Administration", "*"]] }
+  ]
+}

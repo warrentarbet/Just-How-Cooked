@@ -1,0 +1,124 @@
+{
+  "base": 51,
+  "stats": [
+    {
+      "value": "{n:41-58}%",
+      "label": "Est. {role} desk work a model now does",
+      "detail": "Literature review, data cleanup and the methods section are now a prompt. The prompt is shorter than the methods section."
+    },
+    {
+      "value": "−{n:24-41}%",
+      "label": "Modeled cost of an automated liquid handler vs 2020",
+      "detail": "The pipetting was the part of {role} work a model could not do. It is now a line item with an arm."
+    },
+    {
+      "value": "{n:2028-2031}",
+      "label": "Projected year self-driving labs run routine assays",
+      "detail": "The loop is design, run, read and repeat, all night, with nobody in the room. The {role} bench stays dark, which facilities has logged as a savings."
+    },
+    {
+      "value": "{n:58-76}%",
+      "label": "Est. industry scientist postings requiring a PhD",
+      "detail": "A bachelor's gets you into the lab. The door marked Scientist needs five more years and a defense."
+    },
+    {
+      "value": "{n:2-4} yrs",
+      "label": "Est. bench years asked of new {role} hires",
+      "detail": "The posting says entry level and lists six techniques and two instruments by model number. Your teaching lab had one of the instruments."
+    },
+    {
+      "value": "{n:140-390}",
+      "label": "Est. applicants per {role} bench job",
+      "detail": "Every pre-med who missed a cycle applied to this {role} job. So did the master's holders waiting out a PhD cycle."
+    },
+    {
+      "value": "${n:38-49}k",
+      "label": "Modeled bachelor's-level {role} starting pay",
+      "detail": "Junior {role} pay is partly settled in authorship, somewhere in the middle of the list. Rent is still settled in cash."
+    },
+    {
+      "value": "{n:64-82}%",
+      "label": "Est. research groups using a model for lit review",
+      "detail": "Literature reviews for {role} projects now arrive as summaries. They are accurate, and nobody in the group has read the papers."
+    },
+    {
+      "value": "{n:3-5}:1",
+      "label": "Est. bench technicians replaced per robotic workcell",
+      "detail": "Labs did not lay anyone off. They bought a workcell and stopped renewing the {role} line in the grant."
+    },
+    {
+      "value": "{n:19-36}%",
+      "label": "Est. {role} openings frozen at grant renewal",
+      "detail": "The {role} posting was funded through the end of the current grant. The renewal was scored below the payline."
+    },
+    {
+      "value": "{n:14-29} mo",
+      "label": "Est. half-life of {degree} stats coursework",
+      "detail": "{degree} coursework was built around a statistics package most labs no longer license. Your transcript lists it under skills."
+    },
+    {
+      "value": "{n:3-6} yrs",
+      "label": "Est. postdoc years before a permanent research post",
+      "detail": "The postdoc was built as a two-year bridge to a permanent job. The bridge now has long-term tenants."
+    },
+    {
+      "value": "{n:21-38}%",
+      "label": "Est. {role} applicants holding a PhD",
+      "detail": "Academia trains several PhDs for each faculty opening, and the remainder apply downward. Your competition for the {role} job has a dissertation."
+    },
+    {
+      "value": "{n:2-4}.{n:1-9}×",
+      "label": "Modeled cost, in-house {role} vs contract lab",
+      "detail": "Routine assays now ship to whichever outside lab quotes lowest, and the data comes back as a PDF. The in-house {role} seat costs more than the courier."
+    },
+    {
+      "value": "−{n:8-19}%",
+      "label": "Modeled pay premium of {degree} majors vs 2020",
+      "detail": "A bachelor's in {degree} still beats not having one. In most labs it now qualifies you to wash the glassware."
+    },
+    {
+      "value": "{n:3-5}.{n:1-9}×",
+      "label": "Est. assays run per bench worker vs 2020",
+      "detail": "One {role} now runs what a full bench ran, mostly by loading plates. The robot takes no lunch, so lunch is scheduled around the robot."
+    },
+    {
+      "value": "{n:4-11}%",
+      "label": "Est. reply rate to cold emails asking to join a lab",
+      "detail": "Every {degree} student now sends every PI the same polished email. Polish stopped being a signal around the fortieth copy."
+    },
+    {
+      "value": "{n:21-39}%",
+      "label": "Est. bench postings now titled lab automation",
+      "detail": "The new title is Lab Automation Associate. The job is reloading the robot that took the old title."
+    },
+    {
+      "value": "{n:44-63}%",
+      "label": "Est. {role} postings asking for scripting",
+      "detail": "Entry-level {role} postings now want bench hands, scripting and model experience. That is three jobs at a technician salary."
+    }
+  ],
+  "locked": [
+    "The {n:3-6} bench techniques automation reaches last",
+    "When routine assays run unattended, by year",
+    "Industry titles open to {degree} majors",
+    "PhD payback period for {role}, in years",
+    "{role} openings that outlive their grant",
+    "Roles at {company} open to non-PhDs, modeled",
+    "Instruments {role} postings want by {n:2028-2030}",
+    "Fields still paying for bench hands, ranked",
+    "Labs that still answer cold emails, by department",
+    "Postdoc exit rates in your subfield, ranked",
+    "Workcell cost per {role} seat replaced",
+    "The grant cycles that still fund new hires"
+  ],
+  "processing": [
+    "Summarizing {n:4000-9000} papers in your subfield: done",
+    "Checking the grant renewal against the payline",
+    "Counting authors between you and first author",
+    "Rerunning your undergraduate assays overnight",
+    "Estimating postdoc years before a permanent post",
+    "Dating the instruments in {degree} labs",
+    "Loading {n:40-96} plates: one person, one robot",
+    "Reading the methods section the model already wrote"
+  ]
+}

@@ -1,0 +1,2 @@
+.rs-run { margin-top: var(--sp-2); font-size: var(--fs-title); line-height: 24px; font-weight: var(--fw-med); letter-spacing: var(--tr-snug); color: var(--tx-1); text-wrap: balance; }
+.rs-run + .rs-vline { margin-top: var(--sp-1); min-height: calc(var(--lh-lead) * 2); }

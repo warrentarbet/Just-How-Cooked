@@ -1,0 +1,35 @@
+{
+  "state": "SD",
+  "edits": [
+    { "id": 219356, "aliases": ["SDSU", "South Dakota State", "SD State"] },
+    { "id": 219471, "aliases": ["USD", "South Dakota", "U of South Dakota", "Sanford School of Medicine", "Knudson School of Law", "USD Law", "Beacom School of Business", "U of SD", "USD Sioux Falls", "University Center Sioux Falls", "Community College for Sioux Falls"] },
+    { "id": 219426, "aliases": ["Southeast Tech", "Southeast Technical Institute"] },
+    { "id": 219082, "aliases": ["DSU", "Dakota State"] },
+    { "id": 219143, "aliases": ["Lake Area Tech", "LATC", "Lake Area Technical Institute"] },
+    { "id": 219000, "aliases": ["Augie", "Augustana", "Augustana College Sioux Falls"] },
+    { "id": 219347, "aliases": ["South Dakota Mines", "SD Mines", "SDSM&T", "School of Mines", "Mines", "SDSMT"] },
+    { "id": 219383, "aliases": ["USF", "U of Sioux Falls", "Sioux Falls College"] },
+    { "id": 219046, "aliases": ["BHSU", "Black Hills State", "Black Hills", "BHSU Rapid City"] },
+    { "id": 219189, "aliases": ["Mitchell Tech", "MTC", "Mitchell Technical Institute"] },
+    { "id": 219259, "aliases": ["NSU", "Northern State"] },
+    { "id": 219204, "name": "National American University", "aliases": ["NAU", "National American"] },
+    { "id": 219240, "aliases": ["Kairos", "Sioux Falls Seminary", "North American Baptist Seminary"] },
+    { "id": 219091, "aliases": ["DWU", "Dakota Wesleyan"] },
+    { "id": 219198, "aliases": ["MMU", "Mount Marty", "Mount Marty College"] },
+    { "id": 219277, "aliases": ["OLC"] },
+    { "id": 219480, "aliases": ["Western Dakota Tech", "WDT", "Western Dakota Technical Institute", "WDTC"] },
+    { "id": 485546, "aliases": ["CIU"] },
+    { "id": 219374, "aliases": ["SGU", "Sinte Gleska"] },
+    { "id": 219408, "aliases": ["SWC", "Sisseton Wahpeton Community College"] }
+  ],
+  "add": [],
+  "programEdits": [
+    { "id": 219356, "add": [["Precision Agriculture", "B"], ["Artificial Intelligence Engineering", "B"], ["Artificial Intelligence Engineering", "M"], ["Artificial Intelligence Engineering", "D"], ["Concrete Industry Management", "B"], ["Healthcare Systems Engineering", "B"], ["Human Biology", "B"], ["Human Biology", "M"], ["Health Studies", "B"], ["Sport Management", "B"], ["Sport Management", "M"], ["Finance", "B"], ["Ecology and Environmental Science", "B"], ["Mental Health Counseling", "M"], ["Physics", "D"], ["Biochemistry", "M"]], "rename": [["11.0101", "Computer Science"], ["51.2003", "Pharmaceutical Sciences"], ["14.0301", "Agricultural and Biosystems Engineering"], ["01.0201", "Agricultural Systems Technology"], ["15.1501", "Operations Management"], ["49.0101", "Aviation"], ["52.0601", "Business Economics"], ["01.0000", "Agricultural Science"]] },
+    { "id": 219471, "rename": [["11.0101", "Computer Science"], ["51.1503", "Social Work"], ["51.1501", "Addiction Counseling and Prevention"], ["09.0102", "Media and Journalism"], ["52.1399", "Business Analytics"]], "add": [["Agribusiness Leadership", "B"], ["Public Health", "B"], ["Public Health", "M"], ["Human Resources Management", "B"], ["Sport Marketing and Media", "B"], ["Artificial Intelligence", "M"], ["Data Science and Engineering", "D"], ["Mental Health Counseling", "M"], ["School Psychology", "D"], ["Nurse Anesthesia", "D"], ["Sustainability Studies", "D"]], "remove": [["51.2208", "M"]] },
+    { "id": 219347, "rename": [["14.3901", "Geological Engineering"], ["14.2101", "Mining Engineering and Management"], ["14.3501", "Industrial Engineering and Engineering Management"], ["40.0401", "Atmospheric and Environmental Sciences"], ["11.0101", "Computer Science"], ["30.9999", "Interdisciplinary Sciences"], ["26.0101", "Applied Biological Sciences"]] },
+    { "id": 219082, "add": [["Cyber Operations", "B"], ["Artificial Intelligence in Organizations", "B"]], "rename": [["11.0101", "Computer Science"], ["11.1002", "Network and Security Administration"], ["11.0803", "Digital Arts and Design"], ["11.0401", "Information Systems"], ["29.0202", "Cyber Leadership and Intelligence"], ["51.0706", "Health Information Administration"]] },
+    { "id": 219000, "add": [["Data Science", "B"], ["Neuroscience", "B"], ["Criminal Justice", "B"], ["Social Work", "B"], ["American Politics and Policy", "B"], ["Bioinformatics", "B"]], "rename": [["11.0701", "Computer Science and Software Engineering"], ["11.0101", "Computer Management Information Systems"], ["16.1603", "Sign Language Interpreting"], ["51.1005", "Medical Laboratory Science"], ["09.0101", "Communication Studies"]] },
+    { "id": 219383, "add": [["Data Science", "B"], ["Computational Economics", "B"], ["Computer Information Systems", "B"], ["History and Political Science", "B"], ["Social Media Marketing", "A"], ["Workforce and Career Studies", "A"], ["Radiologic Technology", "A"], ["Radiologic Technology", "B"]], "remove": [["11.0101", "B"], ["51.0907", "*"]], "rename": [["09.0906", "Sports Marketing and Media"], ["39.0501", "Music Ministry"]] },
+    { "id": 219426, "add": [["Industrial Maintenance Technology", "A"], ["Mechanical Systems", "A"], ["Behavioral and Mental Health Technician", "A"], ["Medical Laboratory Technician", "A"], ["Respiratory Therapy", "A"], ["Software Development", "A"], ["Digital Media Production Technology", "A"], ["Media Design Technology", "A"]] }
+  ]
+}

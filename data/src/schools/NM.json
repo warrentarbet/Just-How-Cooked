@@ -1,0 +1,131 @@
+{
+  "state": "NM",
+  "edits": [
+    { "id": 187985, "name": "University of New Mexico", "aliases": ["UNM", "New Mexico", "U of New Mexico", "UNM Albuquerque", "University of New Mexico-Main Campus", "Anderson School of Management", "UNM Anderson", "UNM School of Law", "UNM Law", "UNM School of Medicine", "UNM Health Sciences Center", "Lobos"] },
+    { "id": 188030, "name": "New Mexico State University", "aliases": ["NMSU", "New Mexico State", "NM State", "NMSU Las Cruces", "NMSU Global", "NMSU Global Campus", "New Mexico State University Global Campus", "NMSU Online", "New Mexico State University-Main Campus"] },
+    { "id": 187532, "aliases": ["CNM", "Central New Mexico", "CNM Community College", "TVI", "Albuquerque TVI", "Albuquerque Technical Vocational Institute"] },
+    { "id": 187648, "name": "Eastern New Mexico University", "aliases": ["ENMU", "Eastern New Mexico", "ENMU-Portales", "ENMU Portales", "Eastern", "Eastern NM", "Eastern New Mexico University-Main Campus"] },
+    { "id": 187620, "name": "Doña Ana Community College", "aliases": ["DACC", "Dona Ana Community College", "Dona Ana CC", "NMSU-Dona Ana", "NMSU Doña Ana", "Doña Ana Branch Community College", "New Mexico State University-Dona Ana"] },
+    { "id": 188304, "aliases": ["WNMU", "Western New Mexico", "Western", "Western NM"] },
+    { "id": 187897, "aliases": ["NMHU", "Highlands", "New Mexico Highlands", "Highlands University"] },
+    { "id": 188100, "aliases": ["SJC", "San Juan", "San Juan Community College", "SJCC"] },
+    { "id": 187639, "aliases": ["CCC", "Clovis", "Clovis CC", "Clovis Community College New Mexico", "Clovis NM"] },
+    { "id": 187967, "aliases": ["New Mexico Tech", "NM Tech", "NMT", "NMIMT", "New Mexico School of Mines"] },
+    { "id": 188182, "aliases": ["USW", "College of the Southwest"] },
+    { "id": 187903, "aliases": ["NMJC"] },
+    { "id": 187958, "name": "University of New Mexico-Gallup", "aliases": ["UNM-Gallup", "UNM Gallup", "University of New Mexico-Gallup Campus", "UNM Gallup Campus"] },
+    { "id": 187666, "name": "Eastern New Mexico University-Roswell", "aliases": ["ENMU-Roswell", "ENMU Roswell", "Eastern New Mexico University-Roswell Campus"] },
+    { "id": 188137, "aliases": ["SFCC", "Santa Fe CC", "Santa Fe Community College New Mexico", "SFCC New Mexico"] },
+    { "id": 188058, "aliases": ["NNMC", "Northern New Mexico", "Northern", "Northern New Mexico Community College", "Northern NM"] },
+    { "id": 488554, "aliases": ["BCOM", "Burrell", "Burrell College"] },
+    { "id": 444088, "aliases": ["Brookline College", "Brookline", "Brookline Albuquerque"] },
+    { "id": 105543, "aliases": ["Pima Medical", "PMI", "PMI Albuquerque", "Pima Medical Institute"] },
+    { "id": 188261, "aliases": ["Mesalands", "Mesa Technical College"] },
+    { "id": 245652, "aliases": ["St. John's", "SJC", "Saint John's College", "St. John's College Santa Fe", "St. John's Santa Fe"] },
+    { "id": 187912, "aliases": ["NMMI", "New Mexico Military"] },
+    { "id": 187596, "aliases": ["NTU", "Navajo Tech", "Crownpoint Institute of Technology", "Navajo Technical College"] },
+    { "id": 188003, "aliases": ["SENMC", "Southeast New Mexico", "NMSU Carlsbad", "NMSU-Carlsbad", "New Mexico State University-Carlsbad", "Southeast NM"] },
+    { "id": 188225, "name": "University of New Mexico-Taos", "aliases": ["UNM-Taos", "UNM Taos", "University of New Mexico-Taos Campus", "UNM Taos Campus"] },
+    { "id": 442602, "aliases": ["Carrington College", "Carrington", "Carrington Albuquerque"] },
+    { "id": 188049, "name": "University of New Mexico-Valencia", "aliases": ["UNM-Valencia", "UNM Valencia", "UNM Valencia Campus", "University of New Mexico-Valencia County Campus", "UNM Valencia County"] },
+    { "id": 187745, "name": "Institute of American Indian Arts", "aliases": ["IAIA", "American Indian Arts", "Institute of American Indian and Alaska Native Culture and Arts Development"] },
+    { "id": 187994, "aliases": ["NMSU-A", "NMSU Alamogordo", "NMSUA"] },
+    { "id": 363633, "aliases": ["Luna", "LCC", "Luna CC", "Luna Vocational Technical Institute"] },
+    { "id": 188021, "aliases": ["NMSU-Grants", "NMSU Grants", "NMSU-G"] },
+    { "id": 187976, "name": "University of New Mexico-Los Alamos", "aliases": ["UNM-Los Alamos", "UNM Los Alamos", "UNM-LA", "University of New Mexico-Los Alamos Campus", "UNM Los Alamos Campus"] },
+    { "id": 383996, "name": "Eastern New Mexico University-Ruidoso", "aliases": ["ENMU-Ruidoso", "ENMU Ruidoso", "ENMU-Ruidoso Branch Community College"] },
+    { "id": 188207, "aliases": ["SWC", "Southwestern College Santa Fe"] },
+    { "id": 188216, "aliases": ["SIPI", "Southwestern Indian Polytechnic"] },
+    { "id": 499981, "aliases": ["SUNM"] }
+  ],
+  "programEdits": [
+    {
+      "id": 187985,
+      "add": [["Communication", "B"], ["Exercise Science", "B"], ["Construction Management", "B"]],
+      "rename": [
+        ["11.0101", "Computer Science"],
+        ["43.0102", "Criminology"],
+        ["51.2207", "Population Health"],
+        ["50.0601", "Film and Digital Arts"],
+        ["19.0101", "Family and Child Studies"],
+        ["19.0501", "Nutrition and Dietetics"],
+        ["51.2003", "Pharmaceutical Sciences"],
+        ["51.0204", "Speech and Hearing Sciences"],
+        ["51.0904", "Emergency Medical Services"],
+        ["51.1004", "Medical Laboratory Sciences"],
+        ["51.0907", "Radiation Therapy"],
+        ["04.0401", "Environmental Planning and Design"],
+        ["40.0601", "Earth and Planetary Sciences"],
+        ["14.0899", "Construction Engineering"],
+        ["05.0203", "Chicana and Chicano Studies"],
+        ["05.0202", "Native American Studies"],
+        ["05.0201", "Africana Studies"],
+        ["24.0101", "Liberal Arts"]
+      ]
+    },
+    {
+      "id": 188030,
+      "rename": [
+        ["11.0101", "Computer Science"],
+        ["10.0304", "Animation and Visual Effects"],
+        ["50.0602", "Digital Filmmaking"],
+        ["11.0103", "Information and Communication Technology"],
+        ["15.0000", "Engineering Technology"],
+        ["14.0201", "Aerospace Engineering"],
+        ["31.0505", "Kinesiology"],
+        ["45.1001", "Government"],
+        ["51.2207", "Public Health"],
+        ["26.0503", "Microbiology"],
+        ["03.0601", "Fish, Wildlife and Conservation Ecology"],
+        ["52.0901", "Hospitality, Restaurant and Tourism Management"],
+        ["19.0701", "Human Development and Family Science"],
+        ["19.0901", "Fashion Merchandising and Design"],
+        ["52.0101", "General Business"],
+        ["13.1301", "Agricultural and Extension Education"],
+        ["43.0104", "Criminal Justice"]
+      ]
+    },
+    {
+      "id": 187532,
+      "rename": [
+        ["51.0000", "Health Sciences"],
+        ["13.1210", "Early Childhood Multicultural Education"],
+        ["51.0904", "Emergency Medical Services"]
+      ]
+    },
+    {
+      "id": 187967,
+      "rename": [
+        ["14.2101", "Mineral Engineering"],
+        ["23.1303", "Technical Communication"],
+        ["40.0601", "Earth Science"],
+        ["40.0101", "Basic Sciences"],
+        ["14.1401", "Environmental Engineering"]
+      ]
+    },
+    {
+      "id": 187648,
+      "rename": [
+        ["51.0204", "Communicative Disorders"],
+        ["51.1503", "Social Work"],
+        ["03.0601", "Wildlife and Fisheries Sciences"],
+        ["43.0406", "Forensic Science"],
+        ["24.0102", "University Studies"],
+        ["43.0104", "Criminal Justice"]
+      ]
+    },
+    {
+      "id": 187897,
+      "add": [["Anthropology", "B"], ["Sociology", "B"], ["Exercise and Sport Sciences", "B"], ["Computer Science", "M"], ["Geology", "M"], ["History and Political Science", "M"], ["Mental Health Counseling", "M"], ["Rehabilitation Counseling", "M"], ["Family Nurse Practitioner", "M"], ["Nursing Practice", "D"]],
+      "rename": [
+        ["11.0101", "Computer Science"],
+        ["51.1503", "Social Work"],
+        ["50.0602", "Media Arts"],
+        ["10.9999", "Media Arts"],
+        ["11.0401", "Software Design"],
+        ["13.1209", "Early Childhood Multicultural Education"],
+        ["05.0199", "Southwest Studies"]
+      ]
+    }
+  ]
+}

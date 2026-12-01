@@ -1,0 +1,32 @@
+{
+  "state": "NV",
+  "edits": [
+    {"id": 182281, "name": "University of Nevada, Las Vegas", "aliases": ["UNLV", "Nevada Las Vegas", "William S. Boyd School of Law", "Boyd School of Law", "UNLV Law", "Kirk Kerkorian School of Medicine", "UNLV School of Medicine", "William F. Harrah College of Hospitality", "Harrah College of Hospitality", "Lee Business School", "UNLV School of Dental Medicine", "Kirk Kerkorian School of Medicine at UNLV"]},
+    {"id": 182290, "name": "University of Nevada, Reno", "aliases": ["UNR", "Nevada", "University of Nevada", "Nevada Reno", "UNR Med", "University of Nevada, Reno School of Medicine", "Reynolds School of Journalism", "Orvis School of Nursing", "Sierra Nevada University", "Sierra Nevada College", "University of Nevada, Reno at Lake Tahoe"]},
+    {"id": 182005, "aliases": ["CSN", "Southern Nevada", "Community College of Southern Nevada", "CCSN", "Clark County Community College"]},
+    {"id": 182500, "aliases": ["TMCC"]},
+    {"id": 441900, "aliases": ["NSU", "NSC", "Nevada State College"]},
+    {"id": 182564, "aliases": ["WNC", "Western Nevada", "Western Nevada Community College"]},
+    {"id": 445735, "aliases": ["University of Southern Nevada", "Nevada College of Pharmacy", "Roseman College of Medicine", "Roseman University College of Medicine", "Roseman College of Dental Medicine"]},
+    {"id": 459824, "aliases": ["TUN", "Touro Nevada", "Touro University Nevada College of Osteopathic Medicine", "TUNCOM"]},
+    {"id": 182306, "aliases": ["GBC", "Northern Nevada Community College"]},
+    {"id": 486938, "name": "Chamberlain University-Las Vegas", "aliases": ["Chamberlain College of Nursing-Las Vegas", "Chamberlain University"]},
+    {"id": 482547, "keep": false},
+    {"id": 499671, "name": "Galen College of Nursing-Las Vegas", "aliases": ["Galen College of Nursing", "Galen"]},
+    {"id": 182148, "aliases": ["Everest College-Henderson", "Everest College Henderson", "Altierus Career College", "Las Vegas Business College"]}
+  ],
+  "add": [
+    {"name": "Hawaii Pacific University-Las Vegas", "city": "Las Vegas", "aliases": ["HPU Las Vegas", "Hawaii Pacific University", "HPU"], "programs": [["Physical Therapy", "D"], ["Occupational Therapy", "D"]]},
+    {"name": "Nova Southeastern University-Henderson", "city": "Henderson", "aliases": ["NSU Nevada", "Nova Southeastern University Nevada", "Nova Southeastern University", "Nova"], "programs": [["Anesthesia (Anesthesiologist Assistant)", "M"]]}
+  ],
+  "programEdits": [
+    {"id": 182281, "add": [["Entertainment Engineering and Design", "B"], ["Sport Hospitality Management", "B"], ["Cybersecurity", "B"], ["Neuroscience", "B"], ["Audio Production", "B"], ["Insurance and Risk Management", "B"], ["Children's Behavioral Health Psychology", "B"], ["Clinical Mental Health Counseling", "M"], ["Emergency and Crisis Management", "M"], ["Athletic Training", "M"], ["Quantitative Finance", "M"], ["Nursing Practice", "D"]], "rename": [["52.0901", "Hospitality Management"], ["31.0505", "Kinesiology"], ["51.3801", "Nursing"], ["09.0102", "Journalism and Media Studies"], ["09.0101", "Communication Studies"], ["11.0301", "Management Information Systems"], ["26.0101", "Biological Sciences"], ["45.1001", "Political Science"], ["23.0101", "English"], ["50.0601", "Film"], ["43.0104", "Criminal Justice"]]},
+    {"id": 182290, "add": [["Information Systems", "B"], ["Aerospace Engineering", "B"], ["Industrial Engineering", "B"], ["Computational Linguistics", "B"], ["Statistics and Data Science", "B"], ["Social Research Analytics", "B"], ["Aerospace Engineering", "M"], ["Robotics", "M"], ["Information Systems", "M"], ["Applied Behavior Analysis", "M"], ["Aerospace Engineering", "D"], ["Applied Behavior Analysis", "D"], ["Physical Therapy", "D"]], "remove": [["11.0101", "*"]], "rename": [["11.0701", "Computer Science and Engineering"], ["43.0103", "Criminal Justice"], ["51.3801", "Nursing"], ["01.1302", "Veterinary Science"], ["26.0908", "Kinesiology"], ["14.0501", "Biomedical Engineering"], ["14.1001", "Electrical Engineering"], ["51.3199", "Nutrition"], ["45.1001", "Political Science"], ["23.0101", "English"], ["51.0203", "Speech Pathology"], ["01.0000", "Agricultural Science"], ["43.0403", "Cybersecurity"], ["27.0502", "Statistics and Data Science"], ["22.9999", "Judicial Studies"], ["05.0299", "Gender, Race and Identity"], ["42.2799", "Psychology"]]},
+    {"id": 182005, "rename": [["41.9999", "General Science"], ["51.3801", "Nursing"], ["43.0403", "Cybersecurity"], ["12.0503", "Culinary Arts"]]},
+    {"id": 441900, "add": [["Data Science", "B"]], "rename": [["51.3801", "Nursing"], ["43.0107", "Criminal Justice"], ["43.0103", "Law Enforcement"], ["50.0602", "Visual Media"], ["03.0104", "Environmental and Resource Science"], ["51.0000", "Allied Health Sciences"], ["51.0203", "Speech Pathology"]]},
+    {"id": 182500, "rename": [["41.9999", "General Science"], ["51.3801", "Nursing"], ["51.0907", "Radiologic Technology"], ["52.0101", "Business"], ["52.0203", "Logistics Operations Management"]]},
+    {"id": 445735, "add": [["Medicine", "D"]]},
+    {"id": 459824, "add": [["Family Nurse Practitioner", "M"]], "remove": [["51.3808", "M"]], "rename": [["51.0000", "Medical Health Sciences"]]},
+    {"id": 182306, "add": [["Management and Supervision", "B"], ["Addiction Counseling", "B"], ["Cardio-Respiratory Care Science", "A"]], "remove": [["52.0201", "B"]], "rename": [["15.0803", "Diesel Technology"], ["15.0614", "Welding Technology"]]}
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "state": "DE",
+  "edits": [
+    { "id": 130943, "aliases": ["UD", "UDel", "U of D", "UofD", "Delaware", "Lerner College of Business and Economics", "Lerner College"] },
+    { "id": 131113, "aliases": ["WilmU", "Wilmington U", "Wilmington College Delaware"] },
+    { "id": 130907, "name": "Delaware Technical Community College", "aliases": ["Delaware Tech", "Del Tech", "DelTech", "DTCC", "Delaware Tech Terry Campus", "Delaware Tech Owens Campus", "Delaware Tech Stanton Campus", "Delaware Tech Wilmington Campus", "Del Tech Dover", "Del Tech Georgetown", "Del Tech CC"] },
+    { "id": 130934, "aliases": ["DSU", "Del State", "DelState", "Delaware State", "Wesley College", "DSU Wesley", "DSU Downtown", "Wesley College of Health and Behavioral Sciences"] },
+    { "id": 130989, "aliases": ["GBC", "Goldey Beacom"] },
+    { "id": 450298, "aliases": ["Strayer", "Strayer University"] }
+  ],
+  "add": [
+    {
+      "name": "Widener University Delaware Law School",
+      "city": "Wilmington",
+      "aliases": ["Delaware Law School", "Delaware Law", "Widener Law", "Widener Delaware Law", "Widener University School of Law"],
+      "programs": [
+        ["Law", "D"],
+        ["Juridical Science", "D"],
+        ["Law (LL.M.)", "M"],
+        ["Jurisprudence", "M"]
+      ]
+    }
+  ],
+  "programEdits": [
+    {
+      "id": 130943,
+      "add": [
+        ["Mathematics and Data Science", "B"],
+        ["Computer Science and Business", "B"],
+        ["Dance", "B"],
+        ["Public Health", "B"],
+        ["Artificial Intelligence Engineering", "B"],
+        ["Artificial Intelligence", "M"],
+        ["Art Conservation", "B"],
+        ["Art Conservation", "M"],
+        ["Sports Health", "B"],
+        ["Sports Performance Analytics", "B"],
+        ["Sustainable Food Systems", "B"],
+        ["Animal Biosciences", "B"],
+        ["Human Relations Administration", "B"],
+        ["Management", "B"],
+        ["Earth Sciences", "B"],
+        ["Civic Leadership and Policy Studies", "B"],
+        ["Business Administration", "A"],
+        ["Health Sciences", "A"],
+        ["Community and Nonprofit Leadership", "A"]
+      ],
+      "remove": [["40.0601", "B"]],
+      "rename": [
+        ["09.0101", "Communication"],
+        ["42.2799", "Psychology"],
+        ["11.0101", "Computer Science"],
+        ["19.0901", "Fashion Merchandising and Management"],
+        ["50.0407", "Fashion Design and Product Innovation"],
+        ["51.2207", "Health Behavior Science"],
+        ["51.0999", "Medical Diagnostics"],
+        ["01.1302", "Pre-Veterinary Medicine"],
+        ["52.0999", "Hospitality and Event Business Management"],
+        ["52.0904", "Hospitality Industry Management"],
+        ["45.0401", "Criminal Justice"],
+        ["26.1302", "Marine Science"],
+        ["03.0601", "Wildlife Ecology and Conservation"],
+        ["05.0201", "Africana Studies"],
+        ["30.2001", "Global Studies"],
+        ["14.3301", "Construction Engineering and Management"],
+        ["26.0901", "Human Physiology"],
+        ["50.0401", "Visual Communications"],
+        ["40.0899", "Applied Physics"],
+        ["16.1202", "Ancient Greek and Roman Studies"],
+        ["50.0411", "Game Studies and Esports"],
+        ["01.0101", "Food and Agribusiness Marketing and Management"],
+        ["51.3101", "Nutrition and Dietetics"],
+        ["30.7104", "Fintech"],
+        ["30.4401", "Geography"]
+      ]
+    },
+    {
+      "id": 131113,
+      "add": [
+        ["Accounting", "A"],
+        ["Applied Behavioral Health", "A"],
+        ["Applied Technology", "A"],
+        ["Biology", "A"],
+        ["Business Management", "A"],
+        ["Chemistry", "A"],
+        ["Criminal Justice", "A"],
+        ["Applied Business", "B"],
+        ["Applied Mathematics", "B"],
+        ["Applied Technology", "B"],
+        ["Business Management", "B"],
+        ["Chemistry", "B"],
+        ["Computer Science", "M"],
+        ["Data Science", "M"],
+        ["Health Sciences", "M"],
+        ["Management", "M"],
+        ["Professional Studies", "M"]
+      ],
+      "remove": [["22.0101", "D"]],
+      "rename": [
+        ["45.0101", "Behavioral Science"],
+        ["03.0103", "Environmental Science"]
+      ]
+    },
+    {
+      "id": 130907,
+      "add": [["Cardiovascular Sonography", "A"]],
+      "rename": [
+        ["51.0812", "Respiratory Care"],
+        ["51.0802", "Medical Laboratory Technician"],
+        ["50.0402", "Visual Communications"]
+      ]
+    },
+    {
+      "id": 130934,
+      "add": [
+        ["Information Technology", "B"],
+        ["International Studies", "A"],
+        ["Integrated Studies", "B"]
+      ],
+      "remove": [
+        ["13.1322", "B"], ["13.1329", "B"], ["13.1330", "B"], ["13.1317", "B"], ["13.1320", "B"],
+        ["13.1303", "B"], ["13.1306", "B"], ["13.1305", "B"], ["19.0402", "B"]
+      ],
+      "rename": [
+        ["45.0401", "Criminal Justice"],
+        ["31.0505", "Kinesiology"],
+        ["09.0102", "Mass Communications"],
+        ["05.0199", "International Studies"],
+        ["24.0199", "Liberal Studies"],
+        ["19.0901", "Textiles and Apparel Studies"],
+        ["03.0301", "Wildlife and Fisheries Management"],
+        ["49.0101", "Aviation (Professional Pilot)"]
+      ]
+    },
+    {
+      "id": 130989,
+      "rename": [["52.1206", "Information Technology"]]
+    }
+  ]
+}

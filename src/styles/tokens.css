@@ -1,0 +1,200 @@
+:root {
+  --bg: #000;
+  --s-0: #030303;
+  --s-1: #060606;
+  --s-1f: #090909;
+  --s-2: #070707;
+  --s-3: #0b0b0b;
+  --s-pop: #080808;
+  --s-hover: rgba(255, 255, 255, 0.04);
+  --s-active: rgba(255, 255, 255, 0.07);
+  --s-chip: rgba(255, 255, 255, 0.05);
+  --s-skel: rgba(255, 255, 255, 0.14);
+  --sheen: linear-gradient(180deg, rgba(255, 255, 255, 0.035), rgba(255, 255, 255, 0.01));
+  --sheen-btn: linear-gradient(175deg, rgba(255, 255, 255, 0.06) 0%, rgba(255, 255, 255, 0.02) 15%, transparent 50%, rgba(255, 255, 255, 0.04) 100%);
+  --edge: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.14), transparent);
+  --edge-red: linear-gradient(90deg, transparent 4%, rgba(255, 42, 51, 0.7) 50%, transparent 96%);
+
+  --line: rgba(255, 255, 255, 0.075);
+  --line-soft: rgba(255, 255, 255, 0.06);
+  --line-ctl: rgba(255, 255, 255, 0.08);
+  --line-btn: rgba(255, 255, 255, 0.12);
+  --line-hover: rgba(255, 255, 255, 0.14);
+  --line-pop: rgba(255, 255, 255, 0.14);
+  --line-strong: rgba(255, 255, 255, 0.22);
+  --line-focus: rgba(255, 255, 255, 0.32);
+  --hl-top: rgba(255, 255, 255, 0.05);
+  --hl-pop: rgba(255, 255, 255, 0.12);
+
+  --tx-1: #fff;
+  --tx-body: rgba(255, 255, 255, 0.86);
+  --tx-2: rgba(255, 255, 255, 0.66);
+  --tx-3: rgba(255, 255, 255, 0.48);
+  --tx-4: rgba(255, 255, 255, 0.28);
+  --tx-ink: #0a0a0a;
+
+  --red: #ff2a33;
+  --red-hi: #ff4a52;
+  --red-lo: #e0121d;
+  --red-deep: #7d0a10;
+  --red-ink: #1a0405;
+  --red-wash: rgba(255, 42, 51, 0.08);
+  --red-tint: rgba(255, 42, 51, 0.14);
+  --red-line: rgba(255, 42, 51, 0.36);
+  --red-line-hi: rgba(255, 42, 51, 0.6);
+  --ember: rgba(255, 42, 51, 0.55);
+  --ember-soft: rgba(255, 42, 51, 0.18);
+  --ember-faint: rgba(255, 42, 51, 0.07);
+  --red-grad: linear-gradient(180deg, #ff3d45 0%, #e0121d 100%);
+  --heat-grad: linear-gradient(90deg, #3a0508 0%, #7d0a10 45%, #ff2a33 100%);
+
+  --font: "Host Grotesk", "Host Grotesk Fallback", "Host Grotesk Fallback Roboto", system-ui, sans-serif;
+  --mono: ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+
+  --fw-light: 300;
+  --fw-reg: 400;
+  --fw-med: 500;
+  --fw-semi: 600;
+
+  --fs-micro: 10px;
+  --fs-meta: 11px;
+  --fs-small: 12px;
+  --fs-hint: 13px;
+  --fs-body: 15px;
+  --fs-row: 15px;
+  --fs-row-sub: 12px;
+  --fs-input: 17px;
+  --fs-btn: 15px;
+  --fs-lead: 15px;
+  --fs-title: 18px;
+  --fs-display: 28px;
+  --fs-prompt: 24px;
+  --fs-figure: 28px;
+  --fs-price: 32px;
+  --fs-score: 120px;
+
+  --lh-hint: 18px;
+  --lh-body: 22px;
+  --lh-lead: 22px;
+  --lh-prompt: 28px;
+  --lh-display: 32px;
+
+  --tr-caps: 0.16em;
+  --tr-brand: 0.2em;
+  --tr-tight: -0.02em;
+  --tr-snug: -0.01em;
+  --tr-num: -0.015em;
+  --tr-score: -0.055em;
+
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+
+  --r-xs: 3px;
+  --r-s: 6px;
+  --r-m: 8px;
+  --r-l: 12px;
+  --r-xl: 16px;
+  --r-pill: 999px;
+
+  --sh-card: inset 0 1px 0 var(--hl-top), 0 1px 2px rgba(0, 0, 0, 0.6);
+  --sh-frame: inset 0 1px 0 var(--hl-top), 0 1px 2px rgba(0, 0, 0, 0.6), 0 24px 60px rgba(0, 0, 0, 0.55);
+  --sh-pop: inset 0 1px 0 var(--hl-pop), 0 18px 40px rgba(0, 0, 0, 0.65);
+  --sh-field: inset 0 1px 3px rgba(0, 0, 0, 0.7);
+  --sh-focus: inset 0 1px 3px rgba(0, 0, 0, 0.7), 0 0 0 3px rgba(255, 255, 255, 0.05);
+  --sh-btn: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  --sh-red: inset 0 1px 0 rgba(255, 255, 255, 0.28), 0 6px 18px rgba(255, 42, 51, 0.18);
+  --sh-red-hover: inset 0 1px 0 rgba(255, 255, 255, 0.34), 0 8px 26px rgba(255, 42, 51, 0.3);
+  --sh-red-card: inset 0 1px 0 rgba(255, 42, 51, 0.22), 0 24px 60px rgba(0, 0, 0, 0.7);
+  --glow-dot: 0 0 0 3px rgba(255, 42, 51, 0.14), 0 0 10px rgba(255, 42, 51, 0.6);
+  --glow-text: 0 0 18px rgba(255, 42, 51, 0.45);
+  --focus-ring: 2px solid rgba(255, 255, 255, 0.75);
+
+  --ease-out: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --ease-expo: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-count: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-inout: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-std: ease;
+  --d-press: 80ms;
+  --d-tick: 120ms;
+  --d-pop: 140ms;
+  --d-hover: 150ms;
+  --d-step: 220ms;
+  --d-enter: 320ms;
+  --d-reason: 360ms;
+  --d-card: 420ms;
+  --d-lock: 600ms;
+  --d-line: 640ms;
+  --d-count: 1400ms;
+  --d-rise: 1600ms;
+  --d-scan: 1100ms;
+  --d-pulse: 900ms;
+
+  --header-h: 48px;
+  --trail-h: 32px;
+  --foot-h: 64px;
+  --field-h: 56px;
+  --row-h: 52px;
+  --ctl-h: 48px;
+  --chip-h: 32px;
+  --gutter: 16px;
+  --side-w: 360px;
+  --frame-w: 600px;
+  --frame-h: 456px;
+  --content-w: 720px;
+  --safe-t: env(safe-area-inset-top, 0px);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --kb: 0px;
+
+  --z-base: 1;
+  --z-foot: 10;
+  --z-header: 20;
+  --z-pop: 40;
+}
+
+@media (min-width: 640px) {
+  :root {
+    --fs-prompt: 32px;
+    --lh-prompt: 36px;
+    --fs-hint: 14px;
+    --lh-hint: 20px;
+    --fs-score: 152px;
+    --gutter: 24px;
+  }
+}
+
+@media (min-width: 1024px) {
+  :root {
+    --header-h: 56px;
+    --field-h: 60px;
+    --row-h: 48px;
+    --ctl-h: 44px;
+    --fs-row: 14px;
+    --fs-input: 20px;
+    --fs-btn: 14px;
+    --fs-lead: 17px;
+    --lh-lead: 26px;
+    --fs-title: 20px;
+    --fs-display: 32px;
+    --lh-display: 36px;
+    --fs-prompt: 40px;
+    --lh-prompt: 44px;
+    --fs-figure: 36px;
+    --fs-price: 36px;
+    --fs-score: 176px;
+    --gutter: 32px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --d-line: 320ms;
+  }
+}

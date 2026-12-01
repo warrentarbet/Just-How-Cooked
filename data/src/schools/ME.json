@@ -1,0 +1,292 @@
+{
+  "state": "ME",
+  "edits": [
+    { "id": 161253, "aliases": ["UMaine", "UMO", "Maine", "UMaine Orono", "University of Maine Orono"] },
+    { "id": 161554, "aliases": ["USM", "Southern Maine", "Muskie School"] },
+    { "id": 161457, "aliases": ["UNE"] },
+    { "id": 487524, "aliases": ["Husson", "Husson College", "New England School of Communications", "NESCom"] },
+    { "id": 161545, "aliases": ["SMCC", "Southern Maine CC", "Southern Maine Technical College"] },
+    { "id": 161572, "aliases": ["Unity College", "Unity"] },
+    { "id": 161341, "aliases": ["UMPI", "UMaine Presque Isle"] },
+    { "id": 161217, "aliases": ["UMA", "UMaine Augusta", "UMA Bangor"] },
+    { "id": 161086, "aliases": ["Colby"] },
+    { "id": 161004, "aliases": ["Bowdoin"] },
+    { "id": 161077, "aliases": ["CMCC", "Central Maine CC", "Central Maine Technical College"] },
+    { "id": 161518, "aliases": ["Saint Joseph's College", "St. Joseph's College of Maine", "SJC"] },
+    { "id": 161226, "aliases": ["UMF", "UMaine Farmington", "Farmington"] },
+    { "id": 161138, "aliases": ["EMCC", "Eastern Maine CC"] },
+    { "id": 161192, "aliases": ["KVCC", "Kennebec Valley CC"] },
+    { "id": 161563, "aliases": ["Thomas"] },
+    { "id": 161299, "aliases": ["MMA", "Maine Maritime"] },
+    { "id": 161235, "aliases": ["UMFK", "UMaine Fort Kent"] },
+    { "id": 420440, "aliases": ["YCCC", "York County CC"] },
+    { "id": 160995, "aliases": ["Beal College"] },
+    { "id": 161509, "aliases": ["MECA&D", "MECAD", "MECA", "Maine College of Art", "Portland School of Art"] },
+    { "id": 161484, "aliases": ["NMCC", "Northern Maine CC"] },
+    { "id": 160959, "aliases": ["COA"] },
+    { "id": 161022, "aliases": ["MCHP", "Central Maine Medical Center College of Nursing"] },
+    { "id": 161581, "aliases": ["WCCC", "Washington County CC"] },
+    { "id": 490753, "aliases": ["Maine Media Workshops"] }
+  ],
+  "add": [
+    {
+      "id": 992729,
+      "name": "University of Maine School of Law",
+      "city": "Portland",
+      "aliases": ["Maine Law", "UMaine Law", "Maine School of Law"],
+      "weight": 35,
+      "programs": [
+        ["Law", "D"],
+        ["Advanced Legal Studies", "M"],
+        ["Advanced Legal Studies", "D"]
+      ]
+    },
+    {
+      "id": 992728,
+      "name": "University of Maine at Machias",
+      "city": "Machias",
+      "aliases": ["UMM", "UMaine Machias", "Machias"],
+      "weight": 40,
+      "programs": [
+        ["Marine Biology", "B"],
+        ["Biology", "B"],
+        ["Environmental Studies", "B"],
+        ["Psychology and Community Studies", "B"],
+        ["Business and Entrepreneurial Studies", "B"],
+        ["Elementary Education", "B"],
+        ["Secondary Education", "B"],
+        ["English", "B"],
+        ["Social Work", "B"],
+        ["College Studies", "B"],
+        ["Interdisciplinary Studies", "B"],
+        ["Creative Arts", "B"],
+        ["Integrative Biology", "B"],
+        ["Outdoor Recreation and Leadership", "B"],
+        ["Rural Education", "B"]
+      ]
+    }
+  ],
+  "programEdits": [
+    {
+      "id": 161253,
+      "add": [
+        ["Business Administration", "M"],
+        ["Computer Science and Business", "B"],
+        ["Data Science and Engineering", "M"],
+        ["Botany", "B"],
+        ["Criminal Justice", "B"],
+        ["Human Dimensions of Climate Change", "B"],
+        ["Human-Centered Technology Design", "B"],
+        ["Interdisciplinary Studies in Multimodal Interaction", "B"],
+        ["Sustainable Food Systems", "B"],
+        ["Sustainable Materials and Technology", "B"]
+      ],
+      "remove": [["27.0501", "B"], ["51.1005", "B"]],
+      "rename": [
+        ["13.1314", "Kinesiology and Physical Education"],
+        ["03.0104", "Ecology and Environmental Sciences"],
+        ["03.0601", "Wildlife Ecology"],
+        ["03.0502", "Forest Resources"],
+        ["01.0901", "Animal and Veterinary Sciences"],
+        ["01.0601", "Environmental Horticulture"],
+        ["01.1001", "Food Science and Human Nutrition"],
+        ["30.1901", "Food Science and Human Nutrition"],
+        ["09.0102", "Media Studies"],
+        ["09.0702", "New Media"],
+        ["30.3201", "Marine Science"],
+        ["40.0601", "Earth and Climate Sciences"],
+        ["40.0607", "Oceanography"],
+        ["45.0901", "International Affairs"],
+        ["05.0207", "Women's, Gender, and Sexuality Studies"],
+        ["26.0204", "Molecular and Cellular Biology"],
+        ["15.0303", "Electrical Engineering Technology"],
+        ["15.0805", "Mechanical Engineering Technology"],
+        ["15.1102", "Surveying Engineering Technology"],
+        ["31.0301", "Parks, Recreation, and Tourism"],
+        ["50.0702", "Studio Art"],
+        ["19.0701", "Human Development Sciences"]
+      ]
+    },
+    {
+      "id": 161004,
+      "add": [["Dance", "B"]],
+      "rename": [
+        ["05.0101", "Africana Studies"],
+        ["05.0124", "Francophone Studies"],
+        ["05.0130", "Hispanic Studies"],
+        ["05.0299", "Gender, Sexuality, and Women's Studies"],
+        ["05.0107", "Latin American, Caribbean, and Latinx Studies"],
+        ["30.3101", "Digital and Computational Studies"],
+        ["30.0801", "Computer Science and Mathematics"],
+        ["40.0601", "Earth and Oceanographic Science"],
+        ["42.2799", "Psychology"],
+        ["45.0603", "Economics"],
+        ["45.1001", "Government and Legal Studies"],
+        ["50.0505", "Theater"],
+        ["50.0702", "Visual Arts"],
+        ["50.0703", "Art History"],
+        ["38.0201", "Religion"],
+        ["16.0402", "Russian"],
+        ["16.0501", "German"],
+        ["16.0900", "Romance Languages and Literatures"]
+      ]
+    },
+    {
+      "id": 161086,
+      "add": [["Cinema Studies", "B"]],
+      "rename": [
+        ["05.0201", "African American Studies"],
+        ["05.0207", "Women's, Gender, and Sexuality Studies"],
+        ["05.0110", "Russian Language and Culture"],
+        ["16.0501", "German Studies"],
+        ["16.0901", "French Studies"],
+        ["16.0905", "Spanish"],
+        ["30.2001", "Global Studies"],
+        ["30.2201", "Classical Civilization"],
+        ["30.1501", "Science, Technology, and Society"],
+        ["38.0201", "Religious Studies"],
+        ["38.0206", "Jewish Studies"],
+        ["40.0601", "Geology"],
+        ["45.0603", "Economics"],
+        ["45.1001", "Government"],
+        ["50.0501", "Theater and Dance"],
+        ["50.0702", "Studio Art"],
+        ["50.0703", "Art History"],
+        ["27.0503", "Mathematical Sciences"]
+      ]
+    },
+    {
+      "id": 160977,
+      "add": [["Digital and Computational Studies", "B"]],
+      "rename": [
+        ["05.0201", "African American Studies"],
+        ["05.0207", "Gender and Sexuality Studies"],
+        ["05.0107", "Latin American and Latinx Studies"],
+        ["16.0301", "Chinese"],
+        ["16.0302", "Japanese"],
+        ["16.0501", "German Studies"],
+        ["16.0901", "French and Francophone Studies"],
+        ["16.0905", "Hispanic Studies"],
+        ["23.1304", "Rhetoric, Film, and Screen Studies"],
+        ["30.2201", "Classical and Medieval Studies"],
+        ["40.0601", "Earth and Climate Sciences"],
+        ["42.2799", "Psychology"],
+        ["45.0603", "Economics"],
+        ["45.1001", "Politics"],
+        ["38.0201", "Religious Studies"],
+        ["50.0501", "Theater"],
+        ["50.0701", "Art and Visual Culture"]
+      ]
+    },
+    {
+      "id": 161554,
+      "rename": [
+        ["09.0101", "Communication and Media Studies"],
+        ["09.0102", "Communication and Media Studies"],
+        ["05.0207", "Women and Gender Studies"],
+        ["45.9999", "Social and Behavioral Sciences"],
+        ["52.0213", "Leadership and Organizational Studies"],
+        ["51.0999", "Health Sciences"],
+        ["51.2309", "Recreation and Leisure Studies"],
+        ["52.0903", "Tourism and Hospitality"],
+        ["15.0612", "Technology Management"],
+        ["11.1003", "Cybersecurity"],
+        ["43.0403", "Cybersecurity"],
+        ["03.0103", "Environmental Planning and Policy"],
+        ["04.0301", "Community Planning and Development"]
+      ]
+    },
+    {
+      "id": 160959,
+      "rename": [["24.0101", "Human Ecology"]]
+    },
+    {
+      "id": 161457,
+      "add": [
+        ["Accounting", "B"],
+        ["Applied Social and Cultural Studies", "B"],
+        ["Communications and Media Arts", "B"],
+        ["Community Education", "B"],
+        ["Criminology", "B"],
+        ["Data Science", "B"],
+        ["Economics", "B"],
+        ["Finance and Trading Analytics", "B"],
+        ["Marine Entrepreneurship", "B"],
+        ["Marine Sciences", "B"],
+        ["Marketing", "B"],
+        ["Occupational Studies", "B"],
+        ["Outdoor Business and Innovation", "B"],
+        ["Statistics", "B"],
+        ["Supply Chain Management", "B"],
+        ["Biomedical Sciences", "M"],
+        ["Clinical Anatomy", "M"],
+        ["Reading Specialist", "M"],
+        ["Special Education", "M"],
+        ["Business Administration", "M"],
+        ["Climate Change Leadership", "M"],
+        ["Clinical Nutrition", "D"],
+        ["Nurse Anesthesia", "D"]
+      ],
+      "remove": [["30.3001", "B"], ["52.0701", "B"], ["03.0301", "M"], ["51.3804", "M"]],
+      "rename": [
+        ["50.0702", "Art and Design Media"],
+        ["30.2001", "Global Studies"],
+        ["30.2901", "Marine Affairs"],
+        ["26.0102", "Medical Biology"]
+      ]
+    },
+    {
+      "id": 161545,
+      "add": [["Communications and New Media Studies", "A"]],
+      "remove": [["10.0304", "A"], ["51.0801", "A"], ["46.0503", "A"], ["46.9999", "A"]],
+      "rename": [
+        ["15.1301", "Architectural and Engineering Design"],
+        ["46.0415", "Construction Technology"],
+        ["01.0308", "Horticulture"],
+        ["11.1001", "Information Technology"],
+        ["24.0101", "Liberal Studies"],
+        ["24.0199", "Liberal Studies"],
+        ["26.1302", "Marine Science"],
+        ["51.3103", "Nutrition and Dietetics"],
+        ["48.0501", "Precision Machining and Manufacturing"],
+        ["14.0101", "Pre-Engineering"]
+      ]
+    },
+    {
+      "id": 487524,
+      "add": [
+        ["Animal Assisted Therapy", "B"],
+        ["Animal Care and Behavior", "B"],
+        ["Business and Professional Studies", "B"],
+        ["Extended Reality", "B"],
+        ["Marine Biology and Conservation", "B"],
+        ["Nutrition and Health", "B"],
+        ["Wildlife Biology and Conservation", "B"],
+        ["Wildlife Care and Rehabilitation", "B"],
+        ["Applied Animal Behavior and Welfare", "M"],
+        ["Wildlife Conservation and Management", "M"],
+        ["Occupational Therapy", "D"]
+      ],
+      "remove": [
+        ["50.0507", "B"],
+        ["50.0502", "B"],
+        ["09.0401", "B"],
+        ["09.0701", "B"],
+        ["09.0906", "B"],
+        ["43.0301", "B"],
+        ["52.0901", "B"],
+        ["52.0999", "B"],
+        ["52.1101", "B"],
+        ["11.0801", "B"],
+        ["52.0901", "M"],
+        ["52.1701", "M"]
+      ],
+      "rename": [
+        ["11.0101", "Computer Information Systems"],
+        ["11.0201", "Software Development"],
+        ["42.2803", "Clinical Mental Health Counseling"],
+        ["51.3821", "Adult-Gerontology Acute Care Nurse Practitioner"]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,704 @@
+{
+ "title": "## Titles, companies, market and place sources (entities stage)",
+ "groups": [
+  {
+   "name": "Positions: titles to occupations",
+   "sources": [
+    {
+     "id": "dol_lca",
+     "name": "DOL OFLC LCA disclosure data (H-1B, H-1B1, E-3)",
+     "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance",
+     "gives": "Every labor condition application: employer name and federal employer number, NAICS, job title as the employer wrote it, SOC code, worksite city and county, offered wage, prevailing wage and its level (I to IV), positions, decision.",
+     "license": "Public domain (US government work)",
+     "status": "live; www.dol.gov answers 403 to python-requests and to browser-like agents, 200 to plain curl",
+     "vintage": "24 quarterly files, FY2021 Q1 to FY2026 Q4 (decisions through 2026-09-30); latest file dated 2026-11-12",
+     "cadence": "quarterly, about six weeks after the quarter ends",
+     "dir": "dol_oflc",
+     "oflc": "LCA",
+     "tables": [
+      "titles/resolver_exact",
+      "titles/resolver_grams",
+      "titles/seniority_evidence",
+      "companies/lca_entities",
+      "companies/lca_pay",
+      "companies/lca_trend",
+      "market/lca_soc_area",
+      "market/lca_soc_trend"
+     ],
+     "note": "3.31 million unique cases after removing repeats across cumulative files. Filings received before 2022-07-01 carry SOC 2010 codes and are moved to SOC 2018 through the O*NET crosswalks, by job title where a code split. The xlsx archives are parsed once into gzip extracts and deleted."
+    },
+    {
+     "id": "dol_perm",
+     "name": "DOL OFLC PERM disclosure data",
+     "url": "https://www.dol.gov/agencies/eta/foreign-labor/performance",
+     "gives": "Permanent labor certifications: employer, job title, SOC code, offered wage, required education and months of experience.",
+     "license": "Public domain (US government work)",
+     "status": "live",
+     "vintage": "FY2021 to FY2026 Q4, seven files",
+     "cadence": "quarterly",
+     "dir": "dol_oflc",
+     "oflc": "PERM",
+     "tables": [
+      "titles/resolver_exact",
+      "titles/resolver_grams",
+      "titles/seniority_evidence",
+      "companies/lca_entities"
+     ],
+     "note": "0.76 million unique cases. The FY2024 file on the new form (PERM_Disclosure_Data_New_Form_FY2024_Q4) has no SOC column, so its 22,136 cases add employer evidence only."
+    },
+    {
+     "id": "onet_titles",
+     "name": "O*NET 31.0 job titles, reported titles and crosswalks",
+     "url": "https://www.onetcenter.org/database.html",
+     "gives": "Job Titles (alternate titles per occupation), Sample of Reported Titles, Occupation Data, and the crosswalks O*NET-SOC 2010 to 2019 and 2019 to SOC 2018.",
+     "license": "CC BY 4.0 (USDOL/ETA); attribution required",
+     "status": "live",
+     "vintage": "O*NET 31.0, August 2026",
+     "cadence": "quarterly; the main update lands each August",
+     "dir": "onet_titles",
+     "tables": [
+      "titles/resolver_exact",
+      "titles/resolver_grams"
+     ],
+     "note": "O*NET 31.0 renamed Alternate Titles.txt to Job Titles.txt; the fetcher accepts both."
+    },
+    {
+     "id": "bls_soc",
+     "name": "BLS SOC 2018 structure, direct match title file and 2010 to 2018 crosswalk",
+     "url": "https://www.bls.gov/soc/2018/",
+     "gives": "The 867 detailed occupations with their broad, minor and major groups; the job titles BLS assigns to exactly one occupation; the SOC 2010 to 2018 crosswalk.",
+     "license": "Public domain (US government work)",
+     "status": "live, fetched through web.archive.org",
+     "vintage": "SOC 2018",
+     "cadence": "on SOC revision (next: 2028)",
+     "dir": "bls_soc",
+     "shared": true,
+     "tables": [
+      "titles/soc_groups",
+      "titles/resolver_exact"
+     ],
+     "note": "The occupation stage downloaded the same files into data/sources/bls_soc; they are read from there and not counted in this section's total."
+    },
+    {
+     "id": "census_occ_index",
+     "name": "Census 2022 Alphabetical Index of Occupations",
+     "url": "https://www2.census.gov/programs-surveys/demo/guidance/industry-occupation/",
+     "gives": "The job titles Census coders assign to each Census occupation code, joined to SOC through the occupation stage's 2018 Census code crosswalk.",
+     "license": "Public domain (US government work)",
+     "status": "live",
+     "vintage": "2022 index, final",
+     "cadence": "on Census occupation list revision",
+     "dir": "census_occ",
+     "files": [
+      "Census-2022-Occupation-Index_Final.xlsx"
+     ],
+     "tables": [
+      "titles/resolver_exact",
+      "titles/resolver_grams"
+     ],
+     "note": "Lowest authority weight of the title lists: its titles are short and industry-dependent (press assistant means a printing press). The files sit in data/sources/census_occ beside the occupation stage's crosswalk."
+    },
+    {
+     "id": "census_writeins",
+     "name": "Census ACS 2024 public sample of occupation write-ins",
+     "url": "https://www2.census.gov/programs-surveys/demo/guidance/industry-occupation/pub-io-write-ins-acs2024.xlsx",
+     "gives": "10,360 job titles as survey respondents wrote them, each with the occupation code Census staff assigned. Not used for training: it is the independent benchmark and the second calibration of the resolver.",
+     "license": "Public domain (US government work)",
+     "status": "live",
+     "vintage": "ACS 2024",
+     "cadence": "annual",
+     "dir": "census_occ",
+     "files": [
+      "pub-io-write-ins-acs2024.xlsx"
+     ],
+     "tables": [
+      "titles/resolver_eval",
+      "titles/resolver_spec"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Degrees and schools",
+   "sources": [
+    {
+     "id": "site_index",
+     "name": "The site's school and program index",
+     "url": "data/work/ipeds, data/src/schools, data/src/cip (project files built from NCES IPEDS 2024)",
+     "gives": "UNITID, program name and level with CIP 2020 codes, through the same merge that writes data/dist.",
+     "license": "Project files; IPEDS is public domain",
+     "status": "local, no request",
+     "vintage": "IPEDS completions 2023-24",
+     "cadence": "whenever data/src changes; IPEDS is annual",
+     "tables": [
+      "degrees/school_programs",
+      "degrees/program_names",
+      "degrees/cip_codes"
+     ]
+    },
+    {
+     "id": "occ_stage",
+     "name": "Occupation-stage tables (ACS PUMS majors by occupation, NCES CIP to SOC crosswalk, New York Fed majors)",
+     "url": "data/engine/stage/occ (see the occupation section)",
+     "gives": "Share of degree holders by occupation, recent graduates and all, and the official CIP to SOC links; joined here into one fit table.",
+     "license": "Public domain sources",
+     "status": "local, no request",
+     "vintage": "ACS 2024 1-year; CIP 2020 x SOC 2018",
+     "cadence": "annual",
+     "tables": [
+      "degrees/cip_soc_fit"
+     ],
+     "note": "The 603 MB PUMS file was downloaded once by this stage as well and deleted when the occupation stage staged the same counts."
+    }
+   ]
+  },
+  {
+   "name": "Companies",
+   "sources": [
+    {
+     "id": "sec_edgar",
+     "name": "SEC EDGAR: company tickers, submissions, XBRL company facts, full-text search",
+     "url": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+     "gives": "Registrant identity (CIK, tickers, exchange, SIC, EIN, state, former names), filings since 2022 with 8-K item 2.05, tagged facts (employees, revenue, R&D, restructuring and severance charges, positions eliminated), and counts of filings that mention workforce reductions with and without artificial intelligence.",
+     "license": "Public domain (US government work)",
+     "status": "gated on a declared contact: no request is made unless .sec-user-agent exists. The file was present on 2026-11-30, so the ingester ran, under 7 requests a second",
+     "vintage": "live at fetch",
+     "cadence": "weekly for submissions and search; monthly for company facts",
+     "dir": "sec_edgar",
+     "tables": [
+      "companies/identity",
+      "companies/edgar_identity",
+      "companies/edgar_facts",
+      "companies/edgar_events",
+      "companies/edgar_fulltext"
+     ],
+     "note": "Responses are cut down to the fields used right after parsing (company facts are 3 to 8 MB each), so 2.8 GB downloaded keeps under 100 MB on disk. The contact string is passed to curl through a private config file and is never written to a log, a cache sidecar or a staged table; check.py scans for it."
+    },
+    {
+     "id": "wikidata",
+     "name": "Wikidata",
+     "url": "https://www.wikidata.org/w/api.php",
+     "gives": "For companies with no SEC record: official name, aliases, headquarters, industry, employees, ticker, CIK, parent and subsidiaries, through wbsearchentities and wbgetentities; headquarters state through the query service.",
+     "license": "CC0",
+     "status": "live but throttled: a client that carries no contact in its User-Agent gets HTTP 429 after a few requests. The lookup honors Retry-After and manages about ten companies a minute, so the first run (two hours) covered the 1,150 heaviest companies of 4,996; each refresh spends up to 20 minutes (JHC_WIKIDATA_MINUTES) and continues from the cache",
+     "vintage": "live at fetch",
+     "cadence": "with every refresh until the index is covered, then quarterly",
+     "dir": "wikidata",
+     "tables": [
+      "companies/identity",
+      "companies/aliases"
+     ]
+    },
+    {
+     "id": "warn_open",
+     "name": "WARN notices: APVentureEngine/warn-act-notices",
+     "url": "https://github.com/APVentureEngine/warn-act-notices",
+     "gives": "WARN layoff notices compiled from state labor department pages: employer, city, county, dates, workers affected, type.",
+     "license": "CC BY 4.0",
+     "status": "live; last pushed 2026-09-25",
+     "vintage": "notices 1987 to 2026-09-24",
+     "cadence": "monthly check; the repository updates irregularly",
+     "dir": "warn_open",
+     "tables": [
+      "market/warn_notices",
+      "place/warn_state_monthly",
+      "companies/warn",
+      "companies/warn_summary"
+     ]
+    },
+    {
+     "id": "warn_monitor",
+     "name": "WARN notices: bilalahamad0/warn",
+     "url": "https://github.com/bilalahamad0/warn",
+     "gives": "A daily-updated national WARN file (warn_national.json) from state pages.",
+     "license": "MIT by its README (the repository has no LICENSE file); the notices are public state records",
+     "status": "live; updated 2026-11-30",
+     "vintage": "notices to 2026-11-23",
+     "cadence": "weekly",
+     "dir": "warn_monitor",
+     "tables": [
+      "market/warn_notices",
+      "place/warn_state_monthly",
+      "companies/warn",
+      "companies/warn_summary"
+     ]
+    },
+    {
+     "id": "warn_ca",
+     "name": "California EDD WARN report",
+     "url": "https://edd.ca.gov/en/jobs_and_training/layoff_services_warn",
+     "gives": "California notices for the current program year, first-party.",
+     "license": "Public record (State of California)",
+     "status": "live",
+     "vintage": "program year from 2026-07-01",
+     "cadence": "weekly",
+     "dir": "warn_ca",
+     "tables": [
+      "market/warn_notices"
+     ],
+     "note": "Used to check the two compilations for California and to settle processed date against notice date when they disagree."
+    },
+    {
+     "id": "ats",
+     "name": "Public job boards: Greenhouse, Lever, Ashby, SmartRecruiters, Workable, Recruitee",
+     "url": "https://boards-api.greenhouse.io ; https://api.lever.co/v0/postings ; https://api.ashbyhq.com/posting-api ; https://api.smartrecruiters.com ; https://apply.workable.com ; https://<company>.recruitee.com/api/offers",
+     "gives": "Every open posting on a company's public board: title, location, department, posted date and the description text. Each posting is resolved to an occupation and a seniority level; the description is reduced to a flag for AI mentions and not kept.",
+     "license": "Public job board APIs meant for embedding a company's careers page; postings belong to the employers. Only derived counts are staged, with titles and locations.",
+     "status": "live, all six keyless",
+     "vintage": "snapshot of 2026-11-30, the first",
+     "cadence": "weekly; trends need at least two snapshots",
+     "dir": "ats",
+     "tables": [
+      "companies/ats_boards",
+      "companies/ats_postings",
+      "companies/ats_positions",
+      "companies/ats_summary"
+     ],
+     "note": "Raw responses are not kept: each board is reduced on arrival to titles, locations, dates and an AI-mention flag, so the size shown is what is on disk. A fetched board is kept for two days, so a re-run the same day asks nothing; one connection per host, at most two requests a second. A board is tied to a company only when the board's own display name equals a known name of the company.",
+     "files": [
+      "boards"
+     ]
+    },
+    {
+     "id": "commoncrawl",
+     "name": "Common Crawl URL index",
+     "url": "https://index.commoncrawl.org",
+     "gives": "URLs under the job board hosts in the CC-MAIN-2026-47 crawl, read for board tokens only (no page content).",
+     "license": "Common Crawl terms of use; the index is open",
+     "status": "live but flaky: frequent 503 and timeouts, retried with backoff. It holds no Lever boards",
+     "vintage": "CC-MAIN-2026-47",
+     "cadence": "quarterly",
+     "dir": "ats",
+     "files": [
+      "cc",
+      "collinfo.json",
+      "tokens.json"
+     ],
+     "tables": [
+      "companies/ats_boards"
+     ]
+    },
+    {
+     "id": "entry_listings",
+     "name": "Community lists of new-graduate roles and internships",
+     "url": "https://github.com/vanshb03/New-Grad-2027 ; https://github.com/vanshb03/Summer2027-Internships",
+     "gives": "Entry-level openings by company with title, location, date added and whether still open.",
+     "license": "MIT",
+     "status": "live; both pushed 2026-11-30",
+     "vintage": "2027 hiring cycle, listings from 2025-03",
+     "cadence": "weekly",
+     "dir": "entry_listings",
+     "tables": [
+      "companies/entry_listings",
+      "companies/entry_listings_summary"
+     ],
+     "note": "Found during this build. Volunteer-curated and tilted to software, data, quantitative finance and product roles."
+    }
+   ]
+  },
+  {
+   "name": "Market",
+   "sources": [
+    {
+     "id": "census_btos",
+     "name": "Census Business Trends and Outlook Survey: AI questions",
+     "url": "https://www.census.gov/hfp/btos/data_downloads",
+     "gives": "Share of firms using AI now and expecting to in six months, every two weeks since September 2023, by sector, state, the 25 largest metros and firm size; from 2026, effects of AI on headcount and hiring. Read from the xlsx downloads and the BTOS API.",
+     "license": "Public domain (US government work)",
+     "status": "live",
+     "vintage": "through the period ending 2026-11-01",
+     "cadence": "every two weeks",
+     "dir": "census_btos",
+     "tables": [
+      "market/btos_ai",
+      "market/btos_ai_latest",
+      "market/industry_signals",
+      "market/sector_signals",
+      "place/states",
+      "place/metros"
+     ],
+     "note": "The question changed in late 2025 from use in producing goods or services to use in any business function, which lifts the level; the two wordings are kept apart.",
+     "files": [
+      "Subsector.xlsx",
+      "Sector_v1.xlsx",
+      "AI Question Wording Updates.pdf",
+      "State_v1.xlsx",
+      "National_v1.xlsx",
+      "Top 25 MSA.xlsx",
+      "National.xlsx",
+      "Employment Size Class_v1.xlsx",
+      "api_questions.json",
+      "api_periods.json",
+      "api_strata.json",
+      "AI_sector.json",
+      "AI_empsize.json",
+      "AI Core Questions.xlsx",
+      "State.xlsx",
+      "Sector.xlsx",
+      "Employment Size Class.xlsx",
+      "Top 25 MSA_v1.xlsx",
+      "AI_state.json",
+      "ai_national.json"
+     ]
+    },
+    {
+     "id": "census_btos_supplement",
+     "name": "Census BTOS AI supplement",
+     "url": "https://www.census.gov/hfp/btos/downloads/AI_Supplement_Table.xlsx",
+     "gives": "One-time supplement: AI use by business function, tasks AI performs, effects on employment, by sector, state and size.",
+     "license": "Public domain (US government work)",
+     "status": "live; file dated 2026-11-18",
+     "vintage": "2026 supplement",
+     "cadence": "one-time; check quarterly for a new one",
+     "dir": "census_btos",
+     "files": [
+      "AI_Supplement_Table.xlsx",
+      "AI_Supplement_Table_2026.xlsx"
+     ],
+     "tables": [
+      "market/btos_ai_supplement"
+     ]
+    },
+    {
+     "id": "indeed",
+     "name": "Indeed Hiring Lab: job postings tracker, AI tracker, wage tracker",
+     "url": "https://github.com/hiring-lab/job_postings_tracker ; https://github.com/hiring-lab/ai-tracker ; https://github.com/hiring-lab/indeed-wage-tracker",
+     "gives": "Daily index of job postings on Indeed (1 February 2020 = 100) for the US, 47 occupation sectors, states and metros; share of US postings that mention AI; posted wage growth by sector.",
+     "license": "CC BY 4.0",
+     "status": "live",
+     "vintage": "through 2026-11-13",
+     "cadence": "weekly",
+     "dir": "indeed_hiring_lab",
+     "tables": [
+      "market/indeed_sector_monthly",
+      "market/indeed_sector_latest",
+      "market/indeed_sector_soc",
+      "market/indeed_us_monthly",
+      "place/indeed_place_monthly",
+      "place/indeed_place_latest"
+     ],
+     "note": "Indeed sectors are occupation groups with no published SOC crosswalk; market/indeed_sector_soc is built by hand from the sector names and Indeed's example titles."
+    },
+    {
+     "id": "challenger",
+     "name": "Challenger, Gray & Christmas job cut reports",
+     "url": "https://www.challengergray.com/blog/category/job-cuts-report/",
+     "gives": "Announced job cuts by month, industry, state and stated reason, with the count employers attributed to artificial intelligence.",
+     "license": "Published reports, copyright Challenger, Gray & Christmas; figures are quoted with attribution and a link to each report",
+     "status": "live",
+     "vintage": "July 2021 to October 2026; AI counts from April 2025",
+     "cadence": "monthly, first week",
+     "dir": "challenger",
+     "tables": [
+      "market/challenger_monthly",
+      "market/challenger_industry_monthly",
+      "market/challenger_reason_monthly",
+      "place/challenger_state_monthly"
+     ],
+     "note": "Read from the tables of each report PDF with pdftotext; every month is checked against the totals the report prints."
+    },
+    {
+     "id": "bls_jolts",
+     "name": "BLS Job Openings and Labor Turnover Survey",
+     "url": "https://download.bls.gov/pub/time.series/jt/",
+     "gives": "Job openings, hires, quits, layoffs and discharges: levels and rates by industry (national) and by state (total nonfarm), monthly.",
+     "license": "Public domain (US government work)",
+     "status": "live, fetched through web.archive.org (capture of 2026-11-15)",
+     "vintage": "industries through 2026-09, states through 2025-12",
+     "cadence": "monthly",
+     "dir": "bls_jolts",
+     "tables": [
+      "market/jolts_industry_monthly",
+      "market/jolts_industry_latest",
+      "place/jolts_state_monthly",
+      "market/industry_signals",
+      "market/sector_signals",
+      "place/states"
+     ]
+    },
+    {
+     "id": "bls_laus",
+     "name": "BLS Local Area Unemployment Statistics",
+     "url": "https://download.bls.gov/pub/time.series/la/ ; https://api.bls.gov/publicAPI/v1/timeseries/data/",
+     "gives": "Unemployment rate and labor force: metropolitan areas from the flat file, states from the keyless API.",
+     "license": "Public domain (US government work)",
+     "status": "metro file through web.archive.org (capture of 2026-10-12); states through the BLS API v1, live",
+     "vintage": "metros through 2026-08, states through 2026-10",
+     "cadence": "monthly",
+     "dir": "bls_laus",
+     "more_dirs": [
+      "bls_api"
+     ],
+     "tables": [
+      "place/laus_metro_monthly",
+      "place/laus_state_monthly",
+      "place/states",
+      "place/metros"
+     ],
+     "note": "The API allows 25 queries a day without a key; a refresh uses three. The capture of the all-states file was cut off at 5 MB, which is why states come from the API."
+    },
+    {
+     "id": "bls_qcew",
+     "name": "BLS Quarterly Census of Employment and Wages, open data",
+     "url": "https://data.bls.gov/cew/data/api/",
+     "gives": "Employment, wages and establishments by industry and ownership for the US and every state, and totals for metropolitan areas: the latest quarter and six annual averages.",
+     "license": "Public domain (US government work)",
+     "status": "live, direct (data.bls.gov is not gated)",
+     "vintage": "2026 Q1; annual 2020 to 2025",
+     "cadence": "quarterly",
+     "dir": "bls_qcew",
+     "tables": [
+      "market/qcew_industry_area",
+      "market/qcew_industry_annual",
+      "market/industry_signals",
+      "market/sector_signals",
+      "place/states",
+      "place/metros"
+     ],
+     "note": "Chosen over CES: it is a complete count, is published by state at four-digit industries, and its files are open, while the CES flat files sit on the gated download host. Industry slices carry no metropolitan rows below all industries."
+    },
+    {
+     "id": "dol_ui",
+     "name": "DOL ETA weekly unemployment insurance claims (ETA 539)",
+     "url": "https://oui.doleta.gov/unemploy/csv/ar539.csv",
+     "gives": "Initial and continued claims and the insured unemployment rate by state and week.",
+     "license": "Public domain (US government work)",
+     "status": "live",
+     "vintage": "through the week ending 2026-11-21",
+     "cadence": "weekly, Thursday",
+     "dir": "dol_ui",
+     "tables": [
+      "place/ui_claims_state_weekly",
+      "place/states"
+     ]
+    },
+    {
+     "id": "census_naics",
+     "name": "Census NAICS 2022 codes and 2017 to 2022 concordance",
+     "url": "https://www.census.gov/naics/",
+     "gives": "Every NAICS code and title, and the successors of 2017 codes that older filings still use.",
+     "license": "Public domain (US government work)",
+     "status": "live",
+     "vintage": "NAICS 2022",
+     "cadence": "every five years (next: 2027)",
+     "dir": "census_naics",
+     "tables": [
+      "market/naics_map",
+      "market/sector_map"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Place",
+   "sources": [
+    {
+     "id": "census_geo",
+     "name": "Census geography: state, county and place codes, CBSA delineation, population estimates",
+     "url": "https://www2.census.gov/geo/docs/reference/ ; https://www2.census.gov/programs-surveys/metro-micro/geographies/reference-files/2023/delineation-files/ ; https://www2.census.gov/programs-surveys/popest/datasets/",
+     "gives": "State and county FIPS codes, places by county, the July 2023 metropolitan and micropolitan delineation with principal cities, and 2025 population estimates for cities and counties.",
+     "license": "Public domain (US government work)",
+     "status": "live",
+     "vintage": "delineation July 2023; population vintage 2025",
+     "cadence": "annual (population); on OMB bulletin (delineation)",
+     "dir": "census_geo",
+     "tables": [
+      "place/states",
+      "place/metros",
+      "place/place_names"
+     ]
+    },
+    {
+     "id": "wayback",
+     "name": "Internet Archive Wayback Machine",
+     "url": "https://web.archive.org",
+     "gives": "The route to BLS flat files: the closest capture of each file, with the capture time recorded beside the download.",
+     "license": "The captured files are US government works",
+     "status": "live",
+     "vintage": "captures of 2026-10-12 to 2026-11-15",
+     "cadence": "with each BLS refresh",
+     "tables": []
+    }
+   ]
+  },
+  {
+   "name": "Employers outside the company index",
+   "sources": [
+    {
+     "id": "employers_ipeds",
+     "name": "NCES IPEDS institutional characteristics (HD2024), read for employer names",
+     "url": "https://nces.ed.gov/ipeds/datacenter/data/HD2024.zip",
+     "gives": "Every postsecondary institution with its name, aliases, state and level, so a typed college or university is recognised as an employer.",
+     "license": "Public domain (US government work)",
+     "status": "local, already downloaded for the school index",
+     "vintage": "2024-25 directory",
+     "cadence": "annual",
+     "tables": [
+      "companies/employers",
+      "companies/employer_aliases"
+     ],
+     "note": "Read from data/vendor/ipeds; no request is made."
+    },
+    {
+     "id": "cms_hospitals",
+     "name": "CMS Hospital General Information",
+     "url": "https://data.cms.gov/provider-data/dataset/xubh-q36u",
+     "gives": "Every Medicare-registered hospital with its name and state.",
+     "license": "Public domain (US government work)",
+     "status": "live",
+     "vintage": "current CMS release",
+     "cadence": "quarterly",
+     "dir": "employers",
+     "files": [
+      "cms_hospitals.csv",
+      "cms_hospitals_dataset.json"
+     ],
+     "tables": [
+      "companies/employers"
+     ],
+     "note": "Names are upper case in the source and title-cased when staged."
+    },
+    {
+     "id": "federal_register_agencies",
+     "name": "Federal Register agency list",
+     "url": "https://www.federalregister.gov/api/v1/agencies",
+     "gives": "Federal departments and agencies with short names and parents.",
+     "license": "Public domain (US government work)",
+     "status": "live",
+     "vintage": "live at fetch",
+     "cadence": "quarterly",
+     "dir": "employers",
+     "files": [
+      "federal_agencies.json"
+     ],
+     "tables": [
+      "companies/employers",
+      "companies/employer_aliases"
+     ]
+    },
+    {
+     "id": "census_unsd",
+     "name": "Census Gazetteer 2024, unified school districts",
+     "url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2024_Gazetteer/",
+     "gives": "Every unified school district with its state.",
+     "license": "Public domain (US government work)",
+     "status": "live",
+     "vintage": "2024",
+     "cadence": "annual",
+     "dir": "employers",
+     "files": [
+      "gaz_unsd.zip"
+     ],
+     "tables": [
+      "companies/employers",
+      "companies/employer_aliases"
+     ]
+    },
+    {
+     "id": "census_zcta",
+     "name": "Census 2020 ZCTA to county relationship file",
+     "url": "https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/tab20_zcta520_county20_natl.txt",
+     "gives": "ZIP code tabulation areas with the counties they cross and the land in each, so a typed ZIP code finds a county, state and metro.",
+     "license": "Public domain (US government work)",
+     "status": "live",
+     "vintage": "2020",
+     "cadence": "on the next decennial release",
+     "dir": "census_geo",
+     "files": [
+      "tab20_zcta520_county20_natl.txt"
+     ],
+     "tables": [
+      "place/zip_codes"
+     ]
+    }
+   ]
+  }
+ ],
+ "not_used": [
+  [
+   "www.bls.gov and download.bls.gov, direct",
+   "gated",
+   "Every request from this host answers 403 with a generic client. BLS asks automated clients to carry a contact address, which this project does not send. Flat files come from Wayback captures, state unemployment from the keyless API v1, QCEW from data.bls.gov. Setting JHC_BLS_USER_AGENT switches the fetchers to direct."
+  ],
+  [
+   "BLS Current Employment Statistics by industry and state",
+   "not fetched",
+   "The task allowed QCEW or CES. The CES flat files (ce, sm) are on the gated download host; QCEW is open, a complete count and published at four-digit industries by state, so it is staged instead."
+  ],
+  [
+   "BLS la.data.3.AllStatesS (state unemployment flat file)",
+   "truncated capture",
+   "The Wayback capture ends at 5 MB. Replaced by three API v1 calls."
+  ],
+  [
+   "FRED (St. Louis Fed)",
+   "excluded",
+   "The API needs a key and the terms forbid scraping the site; every series wanted is at its first-party source."
+  ],
+  [
+   "Census Data API (api.census.gov)",
+   "gated",
+   "Returns the Missing Key page for keyless calls on 2026-11-30. Populations come from the static population estimate files."
+  ],
+  [
+   "Texas Workforce Commission WARN page",
+   "blocked",
+   "Refuses automated clients. Texas notices come from the APVentureEngine compilation, last refreshed 2026-09-24."
+  ],
+  [
+   "bchaps1999/warn-notice-register (research notes)",
+   "not found",
+   "The repository answers 404."
+  ],
+  [
+   "Indeed Hiring Lab generative AI postings file",
+   "dead link",
+   "Named in the ai-tracker README; not in the repository (404). The AI share staged is the national series of AI_posting.csv."
+  ],
+  [
+   "Lever boards in Common Crawl",
+   "absent",
+   "The index returns no captures under jobs.lever.co. Lever boards are found by trying a company's name forms against the Lever API, which answers 404 for a board that does not exist."
+  ],
+  [
+   "SimplifyJobs New-Grad-Positions and Summer internship lists",
+   "live, not used",
+   "The largest lists of their kind (17,616 listings in the internship file alone), but the repositories carry no license. The MIT-licensed vanshb03 lists are staged instead."
+  ],
+  [
+   "USCIS H-1B Employer Data Hub",
+   "blocked",
+   "403 from this host for the page and for an export file. The LCA disclosure data covers the same employers in more detail."
+  ],
+  [
+   "OPM Federal Workforce Data (data.opm.gov)",
+   "live, not ingested",
+   "Monthly record-level files of federal employment, accessions and separations. The page source holds no file URL: downloads are started inside a web application. Worth a manual pull for the government sector."
+  ],
+  [
+   "OPM FedScope",
+   "blocked",
+   "403 from this host."
+  ],
+  [
+   "Hacker News Who is hiring threads (Algolia API)",
+   "live, not ingested",
+   "Keyless and current, but free text: tying a comment to a company and a position is not reliable enough for a named fact."
+  ],
+  [
+   "NASDAQ Trader symbol directory",
+   "timed out",
+   "The request timed out. SEC company_tickers_exchange.json carries the same listing data."
+  ],
+  [
+   "GLEIF LEI API",
+   "live, not used",
+   "Reachable and keyless. Legal entity identifiers add nothing once a company is matched to SEC or Wikidata."
+  ],
+  [
+   "LinkedIn, Glassdoor, X, Reddit",
+   "out",
+   "Their terms forbid automated access."
+  ]
+ ]
+}

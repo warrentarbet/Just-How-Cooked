@@ -1,0 +1,16 @@
+node_modules
+dist
+.env
+data/vendor
+data/work
+data/dist
+.shots
+data/sources
+data/engine
+.venv
+.sec-user-agent
+deck/tools
+deck/unpacked
+deck/render-orig
+deck/render-new
+.bench

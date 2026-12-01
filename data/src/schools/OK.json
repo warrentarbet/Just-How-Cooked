@@ -1,0 +1,95 @@
+{
+  "state": "OK",
+  "edits": [
+    { "id": 207500, "name": "University of Oklahoma", "aliases": ["OU", "Oklahoma", "Oklahoma University", "U of Oklahoma", "Univ of Oklahoma", "University of Oklahoma Norman", "OU Norman", "OU-Tulsa", "OU Tulsa", "University of Oklahoma-Tulsa", "Price College of Business", "Michael F. Price College of Business", "Gallogly College of Engineering", "OU Law", "OU College of Law", "Gaylord College", "Gaylord College of Journalism", "Mewbourne College of Earth and Energy", "Weitzenhoffer Family College of Fine Arts", "OU Polytechnic Institute", "Sooners"] },
+    { "id": 207388, "aliases": ["OSU", "Oklahoma State", "OK State", "OKState", "Okla State", "OSU Stillwater", "Oklahoma State Stillwater", "OSU-Tulsa", "OSU Tulsa", "Oklahoma State University-Tulsa", "Oklahoma State University Tulsa", "Spears School of Business", "Spears Business", "CEAT", "OSU College of Veterinary Medicine", "Ferguson College of Agriculture", "Oklahoma A&M", "Oklahoma A&M College", "Oklahoma Agricultural and Mechanical College", "OSU CVM"] },
+    { "id": 206941, "aliases": ["UCO", "Central Oklahoma", "U of Central Oklahoma", "UCO Edmond", "Central State University Oklahoma", "Central State College"] },
+    { "id": 207935, "aliases": ["TCC", "Tulsa CC", "Tulsa Community", "Tulsa Junior College", "TJC"] },
+    { "id": 207847, "aliases": ["SE", "SOSU", "Southeastern", "Southeastern Oklahoma State", "Southeastern Oklahoma", "SE Oklahoma State", "Southeastern Oklahoma State College"] },
+    { "id": 207263, "aliases": ["NSU", "Northeastern State", "NSUOK", "NSU Oklahoma", "NSU Tahlequah", "NSU Broken Arrow", "NSU Muskogee", "Northeastern State College", "Oklahoma College of Optometry", "NSU Oklahoma College of Optometry"] },
+    { "id": 207449, "aliases": ["OCCC", "OKCCC", "Oklahoma City CC", "OKC Community College", "OKC CC", "O Triple C", "South Oklahoma City Junior College"] },
+    { "id": 207865, "aliases": ["SWOSU", "Southwestern Oklahoma State", "Southwestern Oklahoma", "Southwestern", "SWOSU Weatherford", "SWOSU Sayre", "Southwestern Oklahoma State University Sayre", "Southwestern State College"] },
+    { "id": 207342, "name": "University of Oklahoma Health Sciences Center", "aliases": ["OUHSC", "OU HSC", "OU Health Sciences Center", "OU Health Sciences", "OU", "OU College of Medicine", "University of Oklahoma College of Medicine", "OU Medicine", "OU College of Dentistry", "OU College of Pharmacy", "OU College of Nursing", "Fran and Earl Ziegler College of Nursing", "Hudson College of Public Health", "OU-Tulsa", "OU Tulsa", "OU-Tulsa School of Community Medicine", "University of Oklahoma-Health Sciences Center"] },
+    { "id": 207971, "aliases": ["TU", "Tulsa", "UTulsa", "Tulsa University", "U of Tulsa", "Univ of Tulsa", "Collins College of Business", "TU Law", "University of Tulsa College of Law", "Kendall College of Arts and Sciences", "Oxley College of Health Sciences", "Henry Kendall College"] },
+    { "id": 207582, "aliases": ["ORU", "Oral Roberts", "Oral Roberts U"] },
+    { "id": 207564, "aliases": ["OSUIT", "OSU-IT", "OSU IT", "OSU Okmulgee", "OSU Institute of Technology", "OSU Tech", "Oklahoma State Tech", "Oklahoma State University-Okmulgee", "Oklahoma State Tech Okmulgee"] },
+    { "id": 207324, "aliases": ["OC", "Oklahoma Christian", "Oklahoma Christian College", "Oklahoma Christian University of Science and Arts", "OCUSA"] },
+    { "id": 207458, "aliases": ["OCU", "OKCU", "Oklahoma City U", "OCU Law", "OCU School of Law", "Oklahoma City University School of Law", "Meinders School of Business", "Kramer School of Nursing", "Wimberly School of Religion"] },
+    { "id": 207041, "aliases": ["ECU", "East Central", "East Central Oklahoma", "East Central Oklahoma State University", "East Central State College", "ECU Ada"] },
+    { "id": 207397, "aliases": ["OSU-OKC", "OSU OKC", "OSUOKC", "OSU Oklahoma City", "OSU-Oklahoma City", "Oklahoma State OKC", "Oklahoma State University Oklahoma City", "Oklahoma State University Technical Branch"] },
+    { "id": 207670, "aliases": ["RSC", "Rose State", "Rose", "Oscar Rose Junior College", "Oscar Rose", "ORJC", "Rose State Midwest City"] },
+    { "id": 206914, "aliases": ["Cameron", "Cameron U", "CU", "Cameron Lawton", "Cameron College"] },
+    { "id": 206862, "aliases": ["SNU", "Southern Nazarene", "Bethany Nazarene College", "BNC"] },
+    { "id": 207661, "aliases": ["RSU", "Rogers State", "Rogers State College", "Rogers University", "Claremore Junior College", "CJC", "Oklahoma Military Academy", "OMA", "RSU Claremore", "RSU Bartlesville", "RSU Pryor"] },
+    { "id": 207281, "aliases": ["NOC", "Northern Oklahoma", "NOC Tonkawa", "NOC Enid", "NOC Stillwater", "Northern Oklahoma College Enid", "Northern Oklahoma College Stillwater", "Northern Oklahoma Junior College"] },
+    { "id": 207315, "aliases": ["OSU-CHS", "OSU CHS", "OSUCHS", "OSU Center for Health Sciences", "OSU Medicine", "OSU College of Osteopathic Medicine", "OSU-COM", "OSUCOM", "OSU College of Osteopathic Medicine at the Cherokee Nation", "OSU-COM Cherokee Nation", "Oklahoma College of Osteopathic Medicine and Surgery", "OCOMS"] },
+    { "id": 245953, "aliases": ["MACU", "Mid-America Christian", "Mid-America Bible College", "Gulf Coast Bible College"] },
+    { "id": 206996, "aliases": ["CSC", "Connors State", "Connors", "Connors State Muskogee", "Connors State Warner"] },
+    { "id": 207236, "aliases": ["MSC", "Murray State", "Murray State Oklahoma", "Murray State College Tishomingo"] },
+    { "id": 206923, "aliases": ["CASC", "Carl Albert", "Carl Albert State", "Carl Albert Poteau", "Carl Albert Sallisaw"] },
+    { "id": 207306, "aliases": ["NWOSU", "Northwestern Oklahoma State", "Northwestern Oklahoma", "Northwestern Okla State", "Northwestern", "NWOSU Alva", "NWOSU Enid", "NWOSU Woodward"] },
+    { "id": 207209, "aliases": ["LU", "Langston", "Langston U", "Langston Tulsa", "Langston University Tulsa", "Langston OKC"] },
+    { "id": 207351, "aliases": ["OPSU", "Panhandle State", "Oklahoma Panhandle State", "Panhandle", "Panhandle A&M", "Panhandle A&M College"] },
+    { "id": 207403, "aliases": ["OBU", "Oklahoma Baptist", "Oklahoma Baptist U"] },
+    { "id": 207290, "aliases": ["NEO", "NEO A&M", "NEO A&M College", "Northeastern Oklahoma A&M", "Northeastern A&M", "NEOAMC"] },
+    { "id": 207740, "aliases": ["SSC", "Seminole State", "Seminole State Oklahoma", "Seminole Junior College"] },
+    { "id": 207254, "aliases": ["Spartan", "Spartan College", "Spartan Aeronautics", "Spartan School of Aeronautics", "Spartan College-Tulsa", "Spartan Tulsa"] },
+    { "id": 208035, "aliases": ["WOSC", "Western Oklahoma State", "Western Oklahoma", "Western", "Altus Junior College"] },
+    { "id": 207069, "aliases": ["RCC", "Redlands", "Redlands CC", "El Reno Junior College", "El Reno College"] },
+    { "id": 207050, "aliases": ["EOSC", "Eastern Oklahoma State", "Eastern Oklahoma", "Eastern", "EOSC McAlester"] },
+    { "id": 206835, "aliases": ["OKWU", "Oklahoma Wesleyan", "Bartlesville Wesleyan College"] },
+    { "id": 207722, "aliases": ["USAO", "Science and Arts", "Science and Arts of Oklahoma", "Oklahoma College for Women", "OCW", "Oklahoma College of Liberal Arts"] },
+    { "id": 245962, "aliases": ["Miller-Motte", "Miller Motte College", "Miller-Motte Tulsa", "Platt College Tulsa", "Platt College-Tulsa", "Platt Tulsa"] },
+    { "id": 207856, "aliases": ["SCU", "Southwestern Christian", "Southwestern College of Christian Ministries"] },
+    { "id": 449728, "aliases": ["ATA", "ATA Tulsa"] },
+    { "id": 207157, "aliases": ["Randall", "Hillsdale Free Will Baptist College", "Hillsdale FWB College"] },
+    { "id": 480967, "aliases": ["CMN", "College of the Muscogee Creek Nation", "Muscogee Nation College"] },
+    { "id": 414966, "aliases": ["PTS", "Phillips Seminary", "Phillips Graduate Seminary"] }
+  ],
+  "add": [],
+  "programEdits": [
+    {
+      "id": 207500,
+      "add": [["Public Relations", "B"], ["Energy Management", "B"], ["Entrepreneurship and Venture Management", "B"], ["Supply Chain Management", "B"], ["Management", "B"], ["Sports Business", "B"], ["Cybersecurity", "B"], ["Applied Artificial Intelligence", "B"], ["Professional Writing", "B"], ["Professional Pilot", "B"], ["Air Traffic Management", "B"], ["Public and Nonprofit Administration", "B"], ["Data Science and Analytics", "M"], ["International Business", "B"], ["Asian Studies", "B"], ["Latin American Studies", "B"], ["Middle Eastern Studies", "B"], ["European Studies", "B"], ["International Security Studies", "B"], ["Software Development and Integration", "B"], ["Paleontology", "B"]],
+      "remove": [["44.0401", "B"]],
+      "rename": [["26.0701", "Biology"], ["45.0603", "Economics"], ["09.0101", "Communication"], ["09.0402", "Creative Media Production"], ["50.0601", "Film and Media Studies"], ["05.0207", "Women's and Gender Studies"], ["05.0201", "African and African American Studies"], ["05.0202", "Native American Studies"], ["14.0201", "Aerospace Engineering"], ["14.0501", "Biomedical Engineering"], ["14.0901", "Computer Engineering"], ["14.1001", "Electrical Engineering"], ["14.1201", "Engineering Physics"], ["14.1401", "Environmental Engineering"], ["14.3501", "Industrial and Systems Engineering"], ["31.0505", "Health and Exercise Science"], ["49.0101", "Aviation Management"], ["50.0401", "Visual Communication"], ["52.2001", "Construction Science"], ["52.1003", "Human Relations"]]
+    },
+    {
+      "id": 207388,
+      "add": [["Management Information Systems", "B"], ["Management Information Systems", "M"], ["Business Analytics and Data Science", "M"], ["Natural Resource Ecology and Management", "B"]],
+      "rename": [["11.0101", "Computer Science"], ["14.0201", "Aerospace Engineering"], ["14.0301", "Biosystems and Agricultural Engineering"], ["14.0901", "Computer Engineering"], ["14.1001", "Electrical Engineering"], ["14.3501", "Industrial Engineering and Management"], ["01.0101", "Agribusiness"], ["01.0899", "Agricultural Leadership"], ["01.1201", "Plant and Soil Sciences"], ["52.0901", "Hospitality and Tourism Management"], ["09.0499", "Multimedia Journalism"], ["09.0906", "Sports Media"], ["09.0999", "Strategic Communication"]]
+    },
+    {
+      "id": 206941,
+      "rename": [["11.0101", "Computer Science"], ["45.0603", "Economics"], ["10.0203", "Music Production"], ["50.1003", "Music Business"], ["14.1001", "Electrical Engineering"], ["14.0501", "Biomedical Engineering"], ["14.0903", "Software Engineering"]]
+    },
+    {
+      "id": 207971,
+      "add": [["Psychology", "B"], ["Business Administration", "M"], ["Finance", "M"], ["Accounting", "M"], ["Energy Business", "M"]],
+      "remove": [["15.1701", "M"]],
+      "rename": [["11.1003", "Cyber Security"], ["11.0804", "Computer Simulation and Gaming"], ["15.1701", "Energy Management"], ["14.1001", "Electrical Engineering"], ["14.0901", "Computer Engineering"], ["50.0601", "Film Studies"]]
+    },
+    {
+      "id": 207582,
+      "add": [["Medical Molecular Biology", "B"], ["Criminal Justice", "B"], ["Commercial Music", "B"], ["Worship Leadership", "B"], ["Communication Design", "B"], ["Nutrition Sciences", "B"], ["Data Analytics", "M"], ["Strategic Communication", "M"], ["Communication", "M"], ["Business Administration", "D"], ["Strategic Leadership", "D"]],
+      "rename": [["31.0505", "Health and Exercise Science"], ["50.0602", "Cinema and Media Arts"], ["45.0901", "International Affairs"], ["52.0703", "Entrepreneurship"], ["16.0103", "Translation and Interpreting"], ["51.0701", "Healthcare Administration"], ["23.1302", "Writing"], ["26.0210", "Biochemistry"], ["11.0103", "Computer Information Technology"]]
+    },
+    {
+      "id": 207458,
+      "add": [["Nursing", "B"], ["Musical Theatre", "B"], ["Musical Theatre", "M"], ["Arts Administration", "M"], ["Nonprofit Management", "M"], ["Management Information Systems", "M"], ["Artificial Intelligence", "M"], ["Strategic Communication", "B"], ["Educational Technology", "M"], ["Philosophy, Politics, and Economics", "B"], ["Esports Management", "B"], ["Mental Health Counseling", "M"]],
+      "remove": [["51.3803", "B"], ["42.2803", "M"]],
+      "rename": [["11.0101", "Computer Science"]]
+    },
+    {
+      "id": 207935,
+      "add": [["Biology", "A"], ["Psychology", "A"], ["History", "A"], ["Political Science", "A"], ["Criminal Justice", "A"], ["Data Analytics", "A"], ["Healthcare Administration", "A"]],
+      "rename": [["11.0101", "Computer Information Systems"]]
+    },
+    {
+      "id": 207263,
+      "add": [["Cybersecurity", "B"], ["Vision Science", "B"]],
+      "remove": [["43.0403", "B"]],
+      "rename": [["42.2799", "Psychology"], ["05.0199", "Cherokee Cultural Studies"], ["13.1011", "Special Education"]]
+    }
+  ]
+}

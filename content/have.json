@@ -1,0 +1,113 @@
+{
+  "verdicts": [
+    {
+      "label": "Raw",
+      "lines": [
+        "Nobody is coming for this job. The model checked the budget and found no interest.",
+        "{role} work still needs a person in the room. You are the person, and the room is not optional.",
+        "Not cooked. The software looked at your week and went back to the spreadsheets.",
+        "Your job is safe from the software. The model makes no statement about your manager.",
+        "Raw. The work is physical, licensed or both, and the software is neither.",
+        "The cost test came back in your favor. It is rerun every time the price list changes.",
+        "Safe. The model suggests not bringing it up around friends who work at desks."
+      ]
+    },
+    {
+      "label": "Rare",
+      "lines": [
+        "Mostly safe. The paperwork half of {role} is already gone, and you were not going to miss it.",
+        "You keep the job. The job keeps collecting work that used to belong to someone else.",
+        "Low risk. The model notes that low describes today.",
+        "Your seat is safe. The seats that used to report to it are under review.",
+        "You are harder to replace than to underpay. Expect the second.",
+        "Safer than most. Most is not a high bar this year.",
+        "The software can do the parts of {role} you describe at parties. It cannot do the parts that take all day."
+      ]
+    },
+    {
+      "label": "Medium Rare",
+      "lines": [
+        "You are safe for now. The model was asked to define now and declined.",
+        "The job stays. The team around it gets smaller, and the work does not.",
+        "A third of your week is already a feature. It was the third you used to hide in.",
+        "You will keep the title. The headcount under it is the part being priced.",
+        "Nobody is replacing {role}. They are replacing the next hire and handing you the workload.",
+        "Your manager still needs you. Your manager has also been sent the pricing page.",
+        "Not yet. The model would like that read in the tone it was written in."
+      ]
+    },
+    {
+      "label": "Medium",
+      "lines": [
+        "Half of what you do has a price list now. The other half is meetings.",
+        "A fair fight. You have tenure, and the software has a roadmap.",
+        "You are not being replaced. Your next raise is being benchmarked against something that does not ask for one.",
+        "The work survives. Whether it needs a full-time {role} is a separate line of the review.",
+        "You are the incumbent. Incumbents have institutional memory, a salary and a notice period.",
+        "Your position is under review, in the sense that every cost is.",
+        "{role} at {company} is still a person. The spreadsheet has a column for the alternative."
+      ]
+    },
+    {
+      "label": "Medium Well",
+      "lines": [
+        "You still have the job. The job has started taking meetings without you.",
+        "An agent can do your work most weeks. You are kept for the other weeks.",
+        "The cost of your seat is known. So is the cost of the alternative, and only one of them fell this year.",
+        "Update the resume. The model means that as a scheduling note, not a judgment.",
+        "You are employed at the pleasure of a comparison that gets rerun every quarter.",
+        "Most of {role} can be described in writing. That is the only property the software needs.",
+        "Your manager can defend your headcount. The model does not know how many more times."
+      ]
+    },
+    {
+      "label": "Well Done",
+      "lines": [
+        "You are doing a job the software can do, at a price the software cannot charge.",
+        "Your job is now a comparison between a salary and a subscription. You are the salary.",
+        "The work will keep getting done. Attendance is becoming optional, starting with yours.",
+        "What protects you now is how long procurement takes.",
+        "You are the most expensive way left to do {role} work.",
+        "Your institutional knowledge is valuable. It is being written down.",
+        "The role survives as long as nobody at {company} runs this calculation. It is not a hard calculation."
+      ]
+    },
+    {
+      "label": "Charred",
+      "lines": [
+        "Your job exists because nobody has had the meeting yet.",
+        "You are employed out of habit. Habits get audited.",
+        "Charred. The position is open in the sense that someone is still sitting in it.",
+        "Every task in your week has a price per token. The total has been forwarded.",
+        "{role} is still on the org chart. The org chart is a lagging indicator.",
+        "You have this job the way a building has a tenant after the sale.",
+        "There is nothing wrong with your work. That was never the variable.",
+        "The model has no advice at this tier. It notes that severance is negotiable."
+      ]
+    }
+  ],
+  "locked": [
+    "The quarter your headcount gets reviewed",
+    "Tasks in your week that go first, ranked",
+    "What {role} pays in {n:2028-2030}",
+    "Titles one move away that are less cooked",
+    "Severance for {role} seats, by tenure",
+    "The skill on your resume that is aging fastest",
+    "Who gets kept when a team like yours is halved",
+    "Your number if you move into management",
+    "How long the search takes after {role}",
+    "What your manager's dashboard says about your seat",
+    "Who is still hiring {role}, by sector",
+    "The next model release and what it does to your week"
+  ],
+  "uncooked": {
+    "pitch": "Your employer will tell you last. Uncooked texts you first: the instant your job gets more cooked or less cooked, with the numbers behind the move.",
+    "features": [
+      "A text the instant the score for your own seat moves, either way, with the reason. Ahead of the all-hands, not after it.",
+      "Every release, price cut and benchmark, priced against your job the day it lands. Your employer runs the same numbers a quarter later.",
+      "Opt in to a daily text naming the single most cooked position anywhere. On a good day it belongs to a stranger.",
+      "Each mass layoff at every corporation, with the jobs cut and the headcount. Eventually you will recognize the letterhead."
+    ],
+    "done": "You will hear from us the moment your number moves. Your manager gets the same number later, in a slide."
+  }
+}

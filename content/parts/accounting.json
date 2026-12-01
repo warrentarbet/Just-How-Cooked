@@ -1,0 +1,110 @@
+{
+  "base": 81,
+  "stats": [
+    {
+      "value": "{n:68-84}%",
+      "label": "Est. junior {role} hours now automatable",
+      "detail": "Tick, tie, vouch, roll forward: the staff years of {role} work, in order. The software does them in the same order, without the Saturdays."
+    },
+    {
+      "value": "{n:71-88}%",
+      "label": "Est. recurring journal entries posted by software",
+      "detail": "Accruals and reclasses now post overnight, unreviewed by any first-year {role}. The auditors find fewer errors, which reads as a staffing recommendation."
+    },
+    {
+      "value": "−{n:33-48}%",
+      "label": "Modeled entry-level audit associate hiring vs 2022",
+      "detail": "Meet the Firms night still hands out the same branded tote bags. The tote bags now outnumber the offers."
+    },
+    {
+      "value": "−{n:5-12}%",
+      "label": "Modeled real starting {role} pay vs 2023 peak",
+      "detail": "Firms raised starting pay to end the accountant shortage. Software ended it for less."
+    },
+    {
+      "value": "${n:24-58}k",
+      "label": "Est. cost of the fifth year for CPA credit hours",
+      "detail": "The fifth year buys the credit hours the license requires. The software doing {role} work skipped the license and the year."
+    },
+    {
+      "value": "{n:41-54}%",
+      "label": "Est. first-attempt pass rate, CPA exam section",
+      "detail": "The exam takes a year of weekends to pass. A model clears it in an afternoon and leaves the signing to the partner."
+    },
+    {
+      "value": "{n:61-79}%",
+      "label": "Est. audit tests now run on the full population",
+      "detail": "Full-population testing removed the need to choose which items to tick. Choosing was the most judgment a first-year {role} was allowed."
+    },
+    {
+      "value": "{n:61-78}%",
+      "label": "Est. individual returns prepared with no staff input",
+      "detail": "First-year tax staff used to prepare the simple returns one at a time, through April. The software finished them in February and never filed an extension."
+    },
+    {
+      "value": "{n:3-6}×",
+      "label": "Modeled cost, onshore staff vs offshore plus tools",
+      "detail": "Tie-outs went offshore first and to software second. Neither move came with a return ticket."
+    },
+    {
+      "value": "{n:41-58}%",
+      "label": "Est. first-year {role} hours spent reviewing",
+      "detail": "Staff prepared workpapers and seniors reviewed them. The software prepares now, so the first-year job is a senior job at a staff salary."
+    },
+    {
+      "value": "{n:64-82}%",
+      "label": "Est. audits where software chases the PBC list",
+      "detail": "Chasing the client for the PBC list was the staff job nobody wanted. Software wanted it."
+    },
+    {
+      "value": "{n:7-13}%",
+      "label": "Est. audit hours that still need a body on site",
+      "detail": "The year-end count still needs a person, a clipboard and a coat. It is the safest task in {role} work, and it falls on New Year's Eve."
+    },
+    {
+      "value": "{n:74-91}%",
+      "label": "Est. invoices matched and coded with no person",
+      "detail": "The three-way match used to need an accounts payable clerk. The invoice, the purchase order and the receipt now meet without an introduction."
+    },
+    {
+      "value": "{n:44-63}%",
+      "label": "Est. small-business books kept by subscription",
+      "detail": "Small-business bookkeeping used to be a person who came in on Thursdays. It is now a line on the card statement, which it reconciles."
+    },
+    {
+      "value": "{n:52-71}%",
+      "label": "Est. {role} postings that list automation",
+      "detail": "The posting asks for experience automating reconciliations. Reconciliations were the experience."
+    },
+    {
+      "value": "{n:14-26} mo",
+      "label": "Est. half-life of hand-built accounting skills",
+      "detail": "Intermediate accounting spent a month building lease schedules by hand. The software builds them from the contract, and the month is now trivia."
+    }
+  ],
+  "locked": [
+    "Audit procedures automated next, by quarter",
+    "Busy season staffing at firms like {company}",
+    "CPA or no CPA: the pay gap through {n:2028-2031}",
+    "The fifth year, priced against a model license",
+    "Staff accounting seats left in {n:2028-2030}",
+    "Tax, audit or advisory: which keeps a staff level",
+    "{role} tasks that still need a signature",
+    "Industry seats open to {degree} majors",
+    "The route from staff to senior that skips year one",
+    "The partner track, recalculated without staff years",
+    "Offer odds after Meet the Firms, by firm size",
+    "Audit offers to grads of {school}, by firm"
+  ],
+  "processing": [
+    "Tying out {n:600-1800} workpaper references by lunch",
+    "Vouching {n:200-600} invoices to source: complete",
+    "Testing every transaction instead of a few dozen",
+    "Clearing {n:30-90} review notes before the senior logs in",
+    "Pricing a fifth year of credit hours",
+    "Counting inventory: person still required",
+    "Chasing the PBC list: delegated to software",
+    "Reconciling {n:12-40} bank accounts to the penny",
+    "Closing the month with the staff column deleted"
+  ]
+}

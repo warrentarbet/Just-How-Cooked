@@ -1,0 +1,127 @@
+{
+  "base": 55,
+  "stats": [
+    {
+      "value": "{n:46-63}%",
+      "label": "Est. junior {role} drafting a model now does",
+      "detail": "Decision memos, talking points and one-pagers now start as model drafts. The drafts already follow the template, which nobody in the {role} office could find."
+    },
+    {
+      "value": "{n:16-34} mo",
+      "label": "Projected time for AI tools to clear agency procurement",
+      "detail": "Procurement is the slowest process in government and the only one working in your favor. It is not doing this on purpose."
+    },
+    {
+      "value": "{n:5-13} mo",
+      "label": "Est. wait for an entry-level security clearance",
+      "detail": "{role} offers wait on the clearance. The model is in a security review queue too, and it got in line before you applied."
+    },
+    {
+      "value": "−{n:21-36}%",
+      "label": "Modeled junior policy and program openings vs 2022",
+      "detail": "The memos are still due Monday morning. Fewer {role} budgets include the person who used to write them on Sunday."
+    },
+    {
+      "value": "{n:67-84}%",
+      "label": "Est. constituent replies now drafted by a model",
+      "detail": "Constituent mail used to be answered by the newest staffer in the office. A model now drafts the replies, and it has no career to start."
+    },
+    {
+      "value": "{n:2-3}.{n:1-9}×",
+      "label": "Modeled grant proposals per funder vs 2022",
+      "detail": "Nonprofit proposals got cheap to write, so funders receive far more of them. Prose that once won the grant is now the minimum."
+    },
+    {
+      "value": "{n:4-9} mo",
+      "label": "Est. time from public-sector application to start date",
+      "detail": "The {role} posting closes in two weeks. The offer arrives after the office has studied whether the work needs a person."
+    },
+    {
+      "value": "{n:72-89}%",
+      "label": "Est. public-sector applications scored by questionnaire",
+      "detail": "The {role} questionnaire asks you to rate yourself expert at every listed task. Applicants who rated themselves accurately were screened out first."
+    },
+    {
+      "value": "+{n:24-41}%",
+      "label": "Modeled caseload per worker vs 2022",
+      "detail": "Software took the forms off each {role} desk. The office filled the space with more cases, not more hires."
+    },
+    {
+      "value": "{n:58-77}%",
+      "label": "Est. public comment dockets summarized by a model first",
+      "detail": "Every public comment on a rule used to be read by junior policy staff. The model reads them overnight and forms no opinions, a trait the office has started to prefer."
+    },
+    {
+      "value": "−{n:21-34}%",
+      "label": "Modeled nonprofit starting pay vs same-degree peers",
+      "detail": "The gap was always explained by the mission. The mission now has a software budget, and it grew first."
+    },
+    {
+      "value": "{n:54-71}%",
+      "label": "Est. entry-grade postings that require prior experience",
+      "detail": "Each grade asks for a year at the grade below it. The grade below it is where the hiring stopped."
+    },
+    {
+      "value": "{n:19-36}%",
+      "label": "Est. new public-sector applicants from office jobs",
+      "detail": "Government adopts software slowly, which displaced office workers have noticed. They apply for {role} openings with resumes longer than the posting."
+    },
+    {
+      "value": "{n:28-44}%",
+      "label": "Est. public-sector analysis moved to contractors",
+      "detail": "The work still happens, at a contractor billing by the hour. The contractor staffs it with one senior and a model."
+    },
+    {
+      "value": "{n:5-10} yrs",
+      "label": "Est. years to vest in a public pension",
+      "detail": "Stability was the pitch for {role} work. The pension vests in about the time it takes the tools to learn the job."
+    },
+    {
+      "value": "{n:44-61}%",
+      "label": "Est. entry-level policy postings preferring a master's",
+      "detail": "A bachelor's in {degree} still gets read. It gets read for the unpaid fellowship."
+    },
+    {
+      "value": "{n:14-29}%",
+      "label": "Est. public openings cancelled at fiscal year end",
+      "detail": "Public-sector openings close when the budget does. This year the budget funded a pilot instead, and the pilot does not need a desk."
+    },
+    {
+      "value": "{n:2-4}:1",
+      "label": "Est. development associates replaced per director",
+      "detail": "Associates wrote the appeal letters, donor thank-yous and grant reports. The director now has a model for those and one associate for the gala."
+    },
+    {
+      "value": "{n:41-58}%",
+      "label": "Est. public service calls answered by a model first",
+      "detail": "Call center work was a common way into public service. The hold music kept its job, and the person who answered after it did not."
+    }
+  ],
+  "locked": [
+    "Offices still hiring at the entry grade, ranked",
+    "The keyword list the screener scores you on",
+    "Fellowships that still convert to permanent offers",
+    "Clearance timelines for {role}, by level",
+    "Which offices pilot software before they hire",
+    "{role} pay by grade in {n:2028-2030}",
+    "Nonprofits still budgeting for junior staff, ranked",
+    "The month in the fiscal year to apply, and why",
+    "Where {degree} majors serve now, by sector",
+    "Odds against internal hires at {company}",
+    "The {n:3-5} {role} tasks a model drafts next",
+    "Grant writer rates through {n:2028-2030}",
+    "{school} alumni in a position to refer you"
+  ],
+  "processing": [
+    "Routing your application through {n:3-7} levels of approval",
+    "Rating yourself expert on {n:40-90} questionnaire items",
+    "Waiting on the security review: model queued first",
+    "Summarizing {n:8000-9900} public comments, forming no opinions",
+    "Drafting {n:300-900} constituent replies in the same voice",
+    "Checking {role} headcount: pilot program found",
+    "Converting the job announcement to a keyword list",
+    "Filing the analysis in triplicate",
+    "Estimating your start date by fiscal year",
+    "Cutting the memo to one page: {n:4-9} pages discarded"
+  ]
+}

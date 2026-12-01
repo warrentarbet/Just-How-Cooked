@@ -1,0 +1,35 @@
+{
+  "state": "ID",
+  "edits": [
+    {"id": 142522, "aliases": ["BYU-I", "BYUI", "BYU Idaho", "BYU-Pathway Worldwide", "BYU Pathway", "Ricks College", "Ricks"]},
+    {"id": 142115, "aliases": ["BSU", "Boise State College", "Boise Junior College"]},
+    {"id": 142285, "aliases": ["UI", "U of I", "UIdaho", "U Idaho", "Idaho", "University of Idaho College of Law", "Idaho Law", "University of Idaho Coeur d'Alene", "University of Idaho Boise", "UofI"]},
+    {"id": 142276, "aliases": ["ISU", "Idaho State College", "ISU College of Technology", "ISU Meridian", "Idaho State University Meridian", "ISU College of Pharmacy", "Idaho State University College of Pharmacy"]},
+    {"id": 455114, "aliases": ["CWI", "Western Idaho"]},
+    {"id": 142559, "aliases": ["CSI", "Southern Idaho"]},
+    {"id": 142328, "aliases": ["LC State", "LCSC", "Lewis-Clark Normal School"]},
+    {"id": 142443, "aliases": ["NIC"]},
+    {"id": 142461, "aliases": ["NNU", "NNC", "Northwest Nazarene College"]},
+    {"id": 142179, "aliases": ["CEI", "Eastern Idaho Technical College", "EITC"]},
+    {"id": 142294, "aliases": ["C of I", "CofI", "College of Idaho", "Albertson College of Idaho", "Albertson College"]},
+    {"id": 142054, "aliases": ["Apollo College-Boise"]},
+    {"id": 493947, "aliases": ["ICOM", "Idaho College of Osteopathic Medicine Meridian"]},
+    {"id": 496326, "name": "Eagle Gate College-Boise", "aliases": ["Eagle Gate College"]},
+    {"id": 496283, "name": "Eagle Gate College-Idaho Falls", "aliases": ["Eagle Gate College", "Provo College-Idaho Falls", "Provo College"]},
+    {"id": 440396, "aliases": ["NSA", "New St. Andrews"]},
+    {"id": 142090, "aliases": ["BBC"]}
+  ],
+  "add": [
+
+  ],
+  "programEdits": [
+    {"id": 142115, "add": [["Biomedical Engineering", "B"], ["Information Technology Management", "B"], ["Entrepreneurship Management", "B"]], "rename": [["51.9999", "Health Studies"], ["30.0000", "Multidisciplinary Studies"], ["26.0908", "Kinesiology"], ["43.0404", "Cyber Operations and Resilience"], ["11.1003", "Cybersecurity"], ["51.0908", "Respiratory Care"], ["51.0911", "Radiologic Sciences"], ["51.3801", "Nursing"], ["50.0411", "Games, Interactive Media and Mobile"], ["50.0601", "Film and Television Arts"], ["50.0402", "Illustration"], ["52.1005", "Organizational Performance and Workplace Learning"], ["14.1801", "Materials Science and Engineering"], ["52.0203", "Supply Chain Management"], ["52.0301", "Accountancy"], ["09.0101", "Communication"], ["45.1001", "Political Science"]]},
+    {"id": 142285, "add": [["Artificial Intelligence", "B"], ["Artificial Intelligence", "M"], ["Climate Change Solutions", "B"], ["Industrial and Systems Engineering", "B"], ["Global Disease Ecology", "B"], ["Organizational Sciences", "B"], ["Medical Sciences", "B"], ["Child Development", "B"], ["PGA Golf Management", "B"], ["Sustainable Food Systems", "B"], ["Fire Ecology and Management", "B"], ["Geographic Information Systems", "B"], ["Bioinformatics", "B"], ["Industrial and Systems Engineering", "M"], ["Gerontology", "M"], ["Construction Management", "M"], ["Leadership and Organizational Development", "M"], ["Nursing", "M"], ["Climate Science and Solutions", "M"], ["Clinical Psychology", "D"], ["Anatomical Sciences", "D"], ["Cybersecurity", "D"]], "rename": [["04.0902", "Architecture"], ["51.1099", "Medical Laboratory Science"], ["10.0304", "Virtual Technology and Design"], ["14.4501", "Biological Engineering"], ["14.1001", "Electrical Engineering"], ["26.0908", "Exercise Science and Health"], ["45.1001", "Political Science"], ["23.0101", "English"], ["03.0601", "Wildlife Resources"], ["03.0301", "Fisheries Resources"], ["01.0102", "Agribusiness"], ["01.1106", "Rangeland Ecology and Management"], ["31.0301", "Recreation, Sport and Tourism Management"], ["19.0901", "Apparel, Textiles and Design"]]},
+    {"id": 142276, "add": [["Exercise Science", "B"]], "rename": [["51.0204", "Communication Sciences and Disorders"], ["51.3801", "Nursing"], ["51.0912", "Physician Assistant Studies"], ["40.0899", "Health Physics"], ["51.1005", "Medical Laboratory Science"], ["51.0904", "Paramedic Science"], ["52.1005", "Human Resource Training and Development"], ["51.0000", "Health Science"], ["43.0302", "Emergency Management"], ["45.1001", "Political Science"], ["23.0101", "English"]]},
+    {"id": 142522, "add": [["Accounting", "B"], ["Finance", "B"], ["Financial Economics", "B"], ["Applied Management", "B"]], "rename": [["19.0701", "Marriage and Family Studies"], ["52.0201", "Business Management"], ["51.2207", "Public Health"], ["11.0201", "Software Engineering"], ["54.0105", "Family History Research"], ["30.0000", "Interdisciplinary Studies"], ["31.0301", "Recreation Management"], ["45.0603", "Economics"], ["51.3801", "Nursing"], ["51.0000", "Health Science"], ["51.0701", "Healthcare Administration"], ["26.0908", "Exercise Physiology"]]},
+    {"id": 455114, "add": [["Business Administration", "B"]], "rename": [["51.3801", "Nursing"], ["51.0000", "Health Science"], ["31.0505", "Kinesiology"], ["52.0101", "Business"], ["24.0101", "Liberal Arts"]]},
+    {"id": 142461, "add": [["Artificial Intelligence", "B"], ["Business Analytics", "B"], ["Cybersecurity", "B"], ["Data Science", "B"], ["Economics", "B"], ["Entrepreneurship", "B"], ["Exercise Science", "B"], ["Organizational Leadership", "B"], ["Politics, Philosophy and Economics", "B"], ["Public Relations", "B"], ["Artificial Intelligence", "M"], ["Clinical Mental Health Counseling", "M"], ["Kinesiology", "A"]], "rename": [["51.2308", "Pre-Physical Therapy"]]},
+    {"id": 142559, "add": [["Computer Science", "A"], ["Digital Media", "A"]], "rename": [["51.9999", "Health Science"], ["03.0201", "Natural Resources Management"]]},
+    {"id": 142328, "add": [["Physical Therapist Assistant", "A"]], "rename": [["30.1601", "Accounting"]]}
+  ]
+}

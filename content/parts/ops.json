@@ -1,0 +1,119 @@
+{
+  "base": 72,
+  "stats": [
+    {
+      "value": "{n:59-76}%",
+      "label": "Est. share of ops coordination now automated",
+      "detail": "Purchase orders, carrier quotes and shipment tracking replies now move without a coordinator. The only manual step left in the {role} workflow is the salary."
+    },
+    {
+      "value": "−{n:27-44}%",
+      "label": "Modeled admin and coordinator postings vs 2022",
+      "detail": "The coordinator seat learned the ERP by typing into it. The ERP has since learned the coordinator."
+    },
+    {
+      "value": "{n:190-480}",
+      "label": "Est. applicants per remote {role} opening",
+      "detail": "Remote {role} openings draw applicants from every time zone. Every one of them is detail-oriented, and so is the software."
+    },
+    {
+      "value": "{n:61-78}%",
+      "label": "Est. freight quotes issued with no broker involved",
+      "detail": "Junior freight brokers used to spend the day on the phone for rates. The rate now comes from a model that has never been put on hold."
+    },
+    {
+      "value": "−{n:7-16}%",
+      "label": "Modeled real coordinator pay vs 2021",
+      "detail": "{role} pay was priced when the job was the glue between systems. The systems now connect directly, and glue is priced by the gallon."
+    },
+    {
+      "value": "{n:3-6}×",
+      "label": "Modeled cost, in-house admin vs remote desk plus AI",
+      "detail": "The comparison runs per invoice processed and per meeting scheduled. The {role} budget was the only line still measured in people."
+    },
+    {
+      "value": "{n:34-52}%",
+      "label": "Est. junior ops postings asking for a process cert",
+      "detail": "Lean certificates used to be earned on the plant floor after years of improvement projects. {role} postings now want the certificate before the years."
+    },
+    {
+      "value": "{n:2-4} yrs",
+      "label": "Est. ERP experience wanted, entry-level {role}",
+      "detail": "Each ERP is configured differently, so each posting wants years on that exact system. The years you have are on a different one, from an internship."
+    },
+    {
+      "value": "{n:3-5}:1",
+      "label": "Est. coordinator seats one ops manager now covers",
+      "detail": "The manager approves what the software flags. Everything unflagged used to be somebody's full-time {role} job."
+    },
+    {
+      "value": "{n:3-5}.{n:1-9}×",
+      "label": "Est. purchase orders per buyer vs 2022",
+      "detail": "Order volume grew and the procurement team did not. Every extra purchase order was approved, except the one for headcount."
+    },
+    {
+      "value": "{n:16-28} mo",
+      "label": "Est. half-life of supply chain coursework",
+      "detail": "The safety stock formulas taught in class now recalculate every hour, unattended. The final exam on them has outlived the planning job."
+    },
+    {
+      "value": "{n:71-88}%",
+      "label": "Est. executive calendars run by scheduling software",
+      "detail": "Calendar management was the core of executive assistant work. Calendars now negotiate with other calendars, and nobody has to be polite."
+    },
+    {
+      "value": "{n:24-41}%",
+      "label": "Est. admin work moved to virtual assistant services",
+      "detail": "Virtual assistant services bill by the hour and route most of the hours through software. The invoice still says hours."
+    },
+    {
+      "value": "{n:82-95}%",
+      "label": "Est. {role} resumes first sorted by software",
+      "detail": "The software sorts {role} resumes the way it sorts invoices, by matching fields. Yours was routed to exceptions."
+    },
+    {
+      "value": "{n:21-38}%",
+      "label": "Est. coordinator posts retitled automation analyst",
+      "detail": "The automation analyst maintains the workflows that replaced the coordinators. The posting asks for coordinator experience."
+    },
+    {
+      "value": "−{n:24-39}%",
+      "label": "Modeled warehouse automation cost since 2023",
+      "detail": "The warehouse floor was the safe half of operations. Cycle counts and picking are now quoted per unit, and the quote drops every year."
+    },
+    {
+      "value": "{n:17-33}%",
+      "label": "Est. new ops applicants displaced from other desks",
+      "detail": "Operations hires generalists, which is what everyone becomes after their specialty is automated. The {role} applicant pool is now mostly former specialists."
+    },
+    {
+      "value": "{n:19-34}%",
+      "label": "Est. {role} reqs cancelled after a pilot",
+      "detail": "The {role} requisition was paused pending a one-quarter software pilot. The pilot was a success, for the pilot."
+    }
+  ],
+  "locked": [
+    "Coordinator demand at {company}, by site",
+    "On-site ops roles within reach of {role}",
+    "The ERP modules that still need a human, ranked",
+    "The quarter {role} work runs unstaffed",
+    "Supply chain jobs still paying for judgment",
+    "Admin or supply chain: which lasts longer",
+    "What {role} pays once the ERP runs itself",
+    "Certifications that still move an ops resume",
+    "Ops tasks still too physical to automate, listed",
+    "Executive assistant demand through {n:2028-2030}",
+    "Where {degree} grads in ops landed",
+    "Your odds at {n:4-9} operators like {company}"
+  ],
+  "processing": [
+    "Releasing {n:300-900} purchase orders from the queue",
+    "Three-way matching your resume against the posting",
+    "Checking the ERP for a field named {role}",
+    "Turning the {role} job into a workflow",
+    "Forecasting coordinator demand through {n:2027-2030}",
+    "Expediting your file to a human: request denied",
+    "Cycle counting a warehouse from the ceiling",
+    "Reconciling {role} headcount to software seats"
+  ]
+}

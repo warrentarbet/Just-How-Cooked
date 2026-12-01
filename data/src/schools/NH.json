@@ -1,0 +1,225 @@
+{
+  "state": "NH",
+  "edits": [
+    { "id": 183026, "aliases": ["SNHU", "Southern New Hampshire", "Southern NH", "Southern NH University", "SNHU Online", "New Hampshire College"] },
+    { "id": 183044, "aliases": ["UNH", "UNH Durham", "New Hampshire", "Paul College of Business and Economics"] },
+    { "id": 182670, "aliases": ["Dartmouth", "Tuck", "Tuck School of Business", "Geisel", "Geisel School of Medicine", "Thayer", "Thayer School of Engineering", "Dartmouth Engineering"] },
+    { "id": 182980, "aliases": ["NEC", "New Hampshire Institute of Art", "NHIA"] },
+    { "id": 183211, "aliases": ["Rivier", "Rivier College"] },
+    { "id": 183080, "aliases": ["Plymouth State", "PSU", "Plymouth", "Plymouth State College"] },
+    { "id": 183062, "aliases": ["KSC", "Keene State", "Keene"] },
+    { "id": 183239, "aliases": ["St. Anselm College", "St. Anselm", "Saint Anselm", "Saint A's", "Anselm"] },
+    { "id": 182795, "aliases": ["Franklin Pierce", "FPU", "Franklin Pierce College"] },
+    { "id": 183099, "name": "NHTI - Concord's Community College", "aliases": ["NHTI", "New Hampshire Technical Institute", "Concord's Community College", "NHTI Concord"] },
+    { "id": 183257, "name": "University of New Hampshire College of Professional Studies", "aliases": ["UNH CPS", "UNH Online", "UNH College of Professional Studies", "Granite State College", "Granite State"] },
+    { "id": 183132, "aliases": ["MCC", "Manchester CC", "MCCNH"] },
+    { "id": 245865, "name": "Antioch University New England", "aliases": ["Antioch New England", "AUNE", "Antioch New England Graduate School"] },
+    { "id": 182634, "aliases": ["Colby-Sawyer"] },
+    { "id": 183150, "aliases": ["GBCC", "Great Bay"] },
+    { "id": 183071, "aliases": ["UNH Manchester", "UNHM"] },
+    { "id": 182829, "name": "University of New Hampshire Franklin Pierce School of Law", "aliases": ["UNH Law", "UNH Franklin Pierce", "Franklin Pierce School of Law", "Franklin Pierce Law Center", "Pierce Law"] },
+    { "id": 183141, "aliases": ["NCC", "Nashua CC"] },
+    { "id": 183114, "aliases": ["RVCC", "River Valley CC"] },
+    { "id": 183123, "aliases": ["LRCC", "Lakes Region CC"] },
+    { "id": 183105, "aliases": ["WMCC", "White Mountains CC"] },
+    { "id": 183248, "name": "St. Joseph School of Nursing", "aliases": ["Saint Joseph School of Nursing", "SJSON"] },
+    { "id": 183275, "aliases": ["Thomas More College"] },
+    { "id": 440004, "keep": true, "aliases": ["UVEI"] }
+  ],
+  "programEdits": [
+    {
+      "id": 182670,
+      "add": [["Quantitative Social Science", "B"], ["Engineering Management", "M"]],
+      "rename": [
+        ["45.0603", "Economics"],
+        ["45.1001", "Government"],
+        ["42.2704", "Psychology"],
+        ["05.0201", "African and African American Studies"],
+        ["05.0202", "Native American and Indigenous Studies"],
+        ["05.0207", "Women's, Gender, and Sexuality Studies"],
+        ["05.0103", "Asian Societies, Cultures, and Languages"],
+        ["05.0108", "Middle Eastern Studies"],
+        ["05.0134", "Latin American, Latino, and Caribbean Studies"],
+        ["16.0908", "Spanish"],
+        ["16.0905", "Spanish"],
+        ["30.2202", "Classical Archaeology"],
+        ["40.0601", "Earth Sciences"],
+        ["40.0699", "Earth Sciences"],
+        ["50.0601", "Film and Media Studies"],
+        ["50.0501", "Theater"],
+        ["50.0702", "Studio Art"],
+        ["14.1301", "Engineering Sciences"],
+        ["52.0201", "Business Administration"],
+        ["52.1301", "Business Administration"],
+        ["51.0701", "Health Care Delivery Science"],
+        ["24.0199", "Liberal Studies"]
+      ]
+    },
+    {
+      "id": 183044,
+      "add": [
+        ["Marine, Estuarine and Freshwater Biology", "B"],
+        ["Microbiology", "B"],
+        ["Diagnostic Science", "B"],
+        ["Statistics", "B"],
+        ["Data Science", "B"],
+        ["Journalism and Media Studies", "B"],
+        ["Music Education", "B"],
+        ["English Education", "B"]
+      ],
+      "rename": [
+        ["09.0101", "Communication"],
+        ["11.0101", "Computer Science"],
+        ["01.0307", "Equine Studies"],
+        ["03.0601", "Wildlife and Conservation Biology"],
+        ["31.0301", "Recreation Management and Policy"],
+        ["51.0299", "Communication Sciences and Disorders"],
+        ["52.0101", "Business Administration"],
+        ["05.0207", "Women's and Gender Studies"],
+        ["50.0501", "Theatre"],
+        ["27.0599", "Analytics"],
+        ["14.0501", "Bioengineering"],
+        ["40.0601", "Earth Sciences"],
+        ["04.0301", "Community and Environmental Planning"],
+        ["01.0308", "Agriculture and Food Systems"],
+        ["26.0210", "Biochemistry, Molecular and Cellular Biology"],
+        ["45.0901", "International Affairs"]
+      ]
+    },
+    {
+      "id": 183026,
+      "add": [["Data Science", "B"]],
+      "rename": [
+        ["09.0901", "Communication"],
+        ["11.0101", "Information Technology"],
+        ["11.1003", "Cybersecurity"],
+        ["43.0199", "Criminal Justice"],
+        ["44.0000", "Human Services"],
+        ["52.1302", "Data Analytics"],
+        ["31.0504", "Sport Management"],
+        ["50.0409", "Graphic Design and Media"],
+        ["50.0411", "Game Art and Development"],
+        ["51.1508", "Clinical Mental Health Counseling"],
+        ["51.0000", "Health Science"]
+      ]
+    },
+    {
+      "id": 183080,
+      "add": [
+        ["Game Design", "B"],
+        ["Cybersecurity", "B"],
+        ["Digital Music Production and Entrepreneurship", "B"],
+        ["Mathematical Data Science", "B"],
+        ["Conservation Law Enforcement", "B"],
+        ["Criminology", "B"],
+        ["Police Studies", "B"],
+        ["Small Business Administration", "B"],
+        ["Physical Education", "B"],
+        ["Physical Education", "M"],
+        ["Experiential Learning and Development", "M"]
+      ],
+      "remove": [
+        ["54.0101", "B"],
+        ["40.0501", "B"],
+        ["38.0101", "B"],
+        ["16.0905", "B"],
+        ["50.0703", "B"],
+        ["45.0701", "B"],
+        ["26.0202", "B"],
+        ["26.0204", "B"],
+        ["26.1305", "B"],
+        ["44.0401", "B"],
+        ["04.0301", "B"],
+        ["31.0501", "B"],
+        ["51.2207", "B"],
+        ["50.0901", "B"],
+        ["50.0701", "B"],
+        ["13.1210", "B"],
+        ["13.1311", "B"],
+        ["13.1316", "B"],
+        ["13.1317", "B"],
+        ["51.2201", "B"],
+        ["52.0301", "M"],
+        ["26.0101", "M"],
+        ["03.0103", "M"],
+        ["16.0105", "M"],
+        ["30.1299", "M"],
+        ["13.1315", "M"],
+        ["43.0103", "M"],
+        ["51.0701", "M"]
+      ],
+      "rename": [
+        ["09.0101", "Communication and Media Studies"],
+        ["40.0401", "Meteorology"],
+        ["43.0104", "Criminal Justice"],
+        ["31.9999", "Adventure Education"],
+        ["50.0702", "Art and Design"],
+        ["13.1318", "History and Social Studies Education"],
+        ["13.0301", "Teaching and Curriculum Development"]
+      ]
+    },
+    {
+      "id": 183062,
+      "rename": [
+        ["15.0701", "Safety and Occupational Health Applied Sciences"],
+        ["30.2101", "Holocaust and Genocide Studies"],
+        ["50.0402", "Graphic Design"],
+        ["50.0602", "Film Production"],
+        ["09.0101", "Communication"],
+        ["43.0199", "Criminal Justice Studies"]
+      ]
+    },
+    {
+      "id": 440004,
+      "add": [["Teaching", "M"], ["School Leadership", "M"], ["Teacher Leadership", "M"], ["Literacy", "M"]]
+    },
+    {
+      "id": 183239,
+      "add": [
+        ["Environmental Science", "B"],
+        ["Business Analytics", "B"],
+        ["Computer Information Systems", "B"],
+        ["Sports Analytics", "B"],
+        ["Dance", "B"],
+        ["Nursing Leadership and Innovation", "M"],
+        ["Public Policy", "M"]
+      ],
+      "remove": [["05.0125", "B"], ["52.1101", "B"], ["26.1307", "B"], ["52.0101", "B"]],
+      "rename": [
+        ["30.0101", "Natural Science"],
+        ["40.0510", "Forensic Science"],
+        ["43.0403", "Cyber Criminology"],
+        ["45.0401", "Criminal Justice"],
+        ["50.0702", "Studio Art"],
+        ["30.2202", "Classical Archaeology"],
+        ["30.0501", "Peace and Justice Studies"],
+        ["24.0103", "Great Books"],
+        ["45.1001", "Politics"],
+        ["13.1206", "Secondary Education"],
+        ["22.0217", "Criminology and Criminal Justice"]
+      ]
+    },
+    {
+      "id": 183099,
+      "add": [
+        ["Healthcare Management", "A"],
+        ["Recreation and Leisure Studies", "A"],
+        ["Child and Family Studies", "A"],
+        ["Early Childhood Special Education", "A"],
+        ["Animation and Graphic Game Programming", "A"],
+        ["Software Development", "A"]
+      ],
+      "remove": [["04.0401", "A"], ["11.0103", "A"]],
+      "rename": [
+        ["51.2307", "Orthopaedic Technology"],
+        ["51.1599", "Human Services"],
+        ["15.0303", "Electronic Engineering Technology"],
+        ["01.0301", "Sustainable Agriculture"],
+        ["50.0101", "Visual Arts"],
+        ["11.1003", "Networking and Cybersecurity Operations"],
+        ["43.0103", "Criminal Justice"],
+        ["14.4201", "Robotics and Automation Engineering Technology"]
+      ]
+    }
+  ]
+}

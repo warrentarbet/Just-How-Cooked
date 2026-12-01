@@ -1,0 +1,2313 @@
+{
+ "about": "Hand-checked occupations for titles of the role index where the filing evidence is thin, split, or leans the wrong way for a general job seeker. Keys are role titles as written in data/src/roles (matched after the site normalize). soc is a SOC 2018 detailed code. confidence is 0.97 when the title is the occupation's own name, 0.85 for a clear best fit, 0.75 for a judgement call between defensible codes, 0.6 or 0.5 where no occupation fits well, 0.2 where the title names a group of occupations and no single one (the engine then scores the minor group). seniority is set only where the level cannot be read from the title by the rules. An entry applies to every title of the same family with the same core title (Senior Product Manager follows Product Manager); with heads true it also applies, at a confidence of at most 0.7, to titles of the family that end with it (Platform Product Manager) when their own evidence gives a confidence under 0.7. family_rules apply in order to titles that no entry covers.",
+ "roles": {
+  "Product Manager": {
+   "soc": "15-1299",
+   "confidence": 0.75,
+   "note": "no SOC occupation is product management; employers file most product managers under computer occupations, all other (O*NET 15-1299.09, IT project managers), fewer under marketing managers",
+   "heads": true
+  },
+  "Associate Product Manager": {
+   "soc": "15-1299",
+   "confidence": 0.75,
+   "note": "as Product Manager"
+  },
+  "Product Manager Intern": {
+   "soc": "15-1299",
+   "confidence": 0.75,
+   "note": "as Product Manager"
+  },
+  "Technical Product Manager": {
+   "soc": "15-1299",
+   "confidence": 0.75,
+   "note": "as Product Manager"
+  },
+  "Senior Product Manager": {
+   "soc": "15-1299",
+   "confidence": 0.75,
+   "note": "as Product Manager"
+  },
+  "Product Owner": {
+   "soc": "15-1299",
+   "confidence": 0.75,
+   "note": "as Product Manager",
+   "heads": true
+  },
+  "Program Manager": {
+   "soc": "13-1082",
+   "confidence": 0.85,
+   "note": "project management specialists"
+  },
+  "Technical Program Manager": {
+   "soc": "15-1299",
+   "confidence": 0.75,
+   "note": "O*NET 15-1299.09, IT project managers",
+   "heads": true
+  },
+  "Project Manager": {
+   "soc": "13-1082",
+   "confidence": 0.97,
+   "note": "project management specialists is the occupation of this title"
+  },
+  "Sales Development Representative": {
+   "soc": "41-3091",
+   "confidence": 0.85,
+   "note": "sales representatives of services; visa filings code sales roles as market research analysts or sales engineers",
+   "heads": true
+  },
+  "Business Development Representative": {
+   "soc": "41-3091",
+   "confidence": 0.85,
+   "note": "as Sales Development Representative",
+   "heads": true
+  },
+  "Account Executive": {
+   "soc": "41-3091",
+   "confidence": 0.85,
+   "note": "sales representatives of services",
+   "heads": true
+  },
+  "Account Manager": {
+   "soc": "41-3091",
+   "confidence": 0.75,
+   "note": "client-facing sales role; sales representatives of services",
+   "heads": true
+  },
+  "Customer Success Manager": {
+   "soc": "41-3091",
+   "confidence": 0.75,
+   "note": "renewal and expansion sales for a service; sales representatives of services",
+   "heads": true
+  },
+  "Sales Representative": {
+   "soc": "41-4012",
+   "confidence": 0.85,
+   "note": "sales representatives, wholesale and manufacturing, except technical: the largest sales representative occupation"
+  },
+  "Sales Intern": {
+   "soc": "41-3091",
+   "confidence": 0.75,
+   "note": "sales representatives of services"
+  },
+  "Sales Engineer": {
+   "soc": "41-9031",
+   "confidence": 0.97,
+   "note": "sales engineers is the occupation of this title"
+  },
+  "Teacher": {
+   "soc": "25-2021",
+   "confidence": 0.75,
+   "note": "no grade given; elementary school teachers are the largest teaching occupation"
+  },
+  "Research Assistant": {
+   "soc": "19-4021",
+   "confidence": 0.75,
+   "note": "laboratory research support; biological technicians is where BLS places research assistants in the life sciences, the largest group"
+  },
+  "Undergraduate Research Assistant": {
+   "soc": "19-4021",
+   "seniority": "intern",
+   "confidence": 0.75,
+   "note": "as Research Assistant, a student role"
+  },
+  "Research Associate": {
+   "soc": "19-4021",
+   "confidence": 0.75,
+   "note": "bench research below scientist level; biological technicians"
+  },
+  "Laboratory Technician": {
+   "soc": "19-4021",
+   "confidence": 0.75,
+   "note": "biological technicians; chemical technicians (19-4031) is the close second"
+  },
+  "Research Scientist": {
+   "soc": "19-1042",
+   "confidence": 0.75,
+   "note": "in the science family: medical scientists, the largest research scientist occupation; AI research scientists are listed separately"
+  },
+  "Research Intern": {
+   "soc": "19-4021",
+   "confidence": 0.75,
+   "note": "student research support in the science family"
+  },
+  "Engineering Intern": {
+   "soc": "17-2141",
+   "confidence": 0.75,
+   "note": "non-software engineering family; mechanical engineers stand in for an unspecified discipline"
+  },
+  "Engineering Co-op": {
+   "soc": "17-2141",
+   "confidence": 0.75,
+   "note": "as Engineering Intern"
+  },
+  "IT Intern": {
+   "soc": "15-1232",
+   "confidence": 0.75,
+   "note": "computer user support specialists: the work IT interns do"
+  },
+  "IT Support Intern": {
+   "soc": "15-1232",
+   "confidence": 0.85,
+   "note": "computer user support specialists"
+  },
+  "IT Support Specialist": {
+   "soc": "15-1232",
+   "confidence": 0.97,
+   "note": "computer user support specialists is the occupation of this title"
+  },
+  "Help Desk Technician": {
+   "soc": "15-1232",
+   "confidence": 0.97,
+   "note": "computer user support specialists"
+  },
+  "Data Engineer": {
+   "soc": "15-1243",
+   "confidence": 0.75,
+   "note": "database architects (O*NET 15-1243.01, data warehousing specialists) describes building data pipelines and warehouses; filings split between software developers and data scientists",
+   "heads": true
+  },
+  "Data Engineering Intern": {
+   "soc": "15-1243",
+   "confidence": 0.75,
+   "note": "as Data Engineer"
+  },
+  "Machine Learning Engineer": {
+   "soc": "15-1252",
+   "confidence": 0.75,
+   "note": "software developers; data scientists (15-2051) is the close second in filings",
+   "heads": true
+  },
+  "Data Analyst": {
+   "soc": "15-2051",
+   "confidence": 0.85,
+   "note": "data scientists is where SOC 2018 places data analysts (O*NET 15-2051.01 for business intelligence analysts)"
+  },
+  "Business Analyst": {
+   "soc": "13-1111",
+   "confidence": 0.75,
+   "note": "management analysts; visa filings lean to computer systems analysts because those are IT business analysts"
+  },
+  "UX Designer": {
+   "soc": "15-1255",
+   "confidence": 0.97,
+   "note": "web and digital interface designers is the SOC 2018 occupation for UX and UI design",
+   "heads": true
+  },
+  "UI/UX Designer": {
+   "soc": "15-1255",
+   "confidence": 0.97,
+   "note": "web and digital interface designers"
+  },
+  "UI Designer": {
+   "soc": "15-1255",
+   "confidence": 0.97,
+   "note": "web and digital interface designers"
+  },
+  "Product Designer": {
+   "soc": "15-1255",
+   "confidence": 0.85,
+   "note": "digital product design; web and digital interface designers",
+   "heads": true
+  },
+  "Interaction Designer": {
+   "soc": "15-1255",
+   "confidence": 0.85,
+   "note": "web and digital interface designers"
+  },
+  "UX Researcher": {
+   "soc": "15-1255",
+   "confidence": 0.75,
+   "note": "user research sits with web and digital interface designers in O*NET",
+   "heads": true
+  },
+  "Physician": {
+   "soc": "29-1215",
+   "confidence": 0.75,
+   "note": "no specialty given; family medicine physicians stand in for the generalist"
+  },
+  "Resident Physician": {
+   "soc": "29-1215",
+   "seniority": "entry",
+   "confidence": 0.75,
+   "note": "as Physician, in training"
+  },
+  "Production Assistant": {
+   "soc": "27-2012",
+   "confidence": 0.75,
+   "note": "film and television set work; O*NET lists production assistants with producers and directors"
+  },
+  "Social Media Manager": {
+   "soc": "13-1161",
+   "confidence": 0.85,
+   "note": "market research analysts and marketing specialists; public relations specialists is the close second"
+  },
+  "Policy Analyst": {
+   "soc": "19-3094",
+   "confidence": 0.85,
+   "note": "political scientists is where O*NET places policy analysts",
+   "heads": true
+  },
+  "Special Education Teacher": {
+   "soc": "25-2056",
+   "confidence": 0.75,
+   "note": "no grade given; elementary special education is the largest group"
+  },
+  "Associate Attorney": {
+   "soc": "23-1011",
+   "seniority": "entry",
+   "confidence": 0.97,
+   "note": "lawyers; an associate is the entry rank at a law firm"
+  },
+  "Recruiter": {
+   "soc": "13-1071",
+   "confidence": 0.97,
+   "note": "human resources specialists"
+  },
+  "Software Engineer": {
+   "soc": "15-1252",
+   "confidence": 0.97,
+   "note": "software developers"
+  },
+  "Data Scientist": {
+   "soc": "15-2051",
+   "confidence": 0.97,
+   "note": "data scientists"
+  },
+  "Cybersecurity Analyst": {
+   "soc": "15-1212",
+   "confidence": 0.97,
+   "note": "information security analysts"
+  },
+  "Electrician": {
+   "soc": "47-2111",
+   "confidence": 0.97,
+   "note": "electricians"
+  },
+  "Plumber": {
+   "soc": "47-2152",
+   "confidence": 0.97,
+   "note": "plumbers, pipefitters, and steamfitters"
+  },
+  "Marketing Manager": {
+   "soc": "11-2021",
+   "confidence": 0.97,
+   "note": "marketing managers"
+  },
+  "Financial Analyst": {
+   "soc": "13-2051",
+   "confidence": 0.97,
+   "note": "financial and investment analysts"
+  },
+  "Paralegal": {
+   "soc": "23-2011",
+   "confidence": 0.97,
+   "note": "paralegals and legal assistants"
+  },
+  "Web Developer": {
+   "soc": "15-1254",
+   "confidence": 0.97,
+   "note": "web developers"
+  },
+  "DevOps Engineer": {
+   "soc": "15-1252",
+   "confidence": 0.85,
+   "note": "software developers",
+   "heads": true
+  },
+  "Cloud Engineer": {
+   "soc": "15-1252",
+   "confidence": 0.75,
+   "note": "software developers; network and systems administrators is the alternative"
+  },
+  "People Operations Coordinator": {
+   "soc": "13-1071",
+   "confidence": 0.85,
+   "note": "human resources specialists"
+  },
+  "Customer Service Representative": {
+   "soc": "43-4051",
+   "confidence": 0.97,
+   "note": "customer service representatives"
+  },
+  "Administrative Assistant": {
+   "soc": "43-6014",
+   "confidence": 0.97,
+   "note": "secretaries and administrative assistants"
+  },
+  "Executive Assistant": {
+   "soc": "43-6011",
+   "confidence": 0.97,
+   "note": "executive secretaries and executive administrative assistants"
+  },
+  "Copywriter": {
+   "soc": "27-3043",
+   "confidence": 0.97,
+   "note": "writers and authors"
+  },
+  "Truck Driver": {
+   "soc": "53-3032",
+   "confidence": 0.97,
+   "note": "heavy and tractor-trailer truck drivers"
+  },
+  "Accounting Rotational Program Associate": {
+   "soc": "13-2011",
+   "confidence": 0.85,
+   "note": "accountants and auditors; a rotational program is an entry route into the occupation"
+  },
+  "Cash Applications Specialist": {
+   "soc": "43-3031",
+   "confidence": 0.85,
+   "note": "applies customer payments to invoices: bookkeeping, accounting, and auditing clerks"
+  },
+  "IT Audit Senior": {
+   "soc": "13-2011",
+   "confidence": 0.75,
+   "note": "auditors; information security analysts is the alternative"
+  },
+  "R&D Tax Credit Analyst": {
+   "soc": "13-2011",
+   "confidence": 0.75,
+   "note": "tax accounting work; the words credit analyst are a false match"
+  },
+  "Collections Manager": {
+   "soc": "43-1011",
+   "confidence": 0.75,
+   "note": "in accounting, supervises collectors: first-line supervisors of office and administrative support workers; the museum sense is curators"
+  },
+  "Staff Consultant": {
+   "soc": "13-1111",
+   "confidence": 0.75,
+   "note": "management analysts in the consulting family"
+  },
+  "Economic Consultant": {
+   "soc": "19-3011",
+   "confidence": 0.85,
+   "note": "economists"
+  },
+  "Journalism Intern": {
+   "soc": "27-3023",
+   "confidence": 0.85,
+   "note": "news analysts, reporters, and journalists"
+  },
+  "Editorial Assistant": {
+   "soc": "27-3041",
+   "confidence": 0.75,
+   "note": "O*NET lists editorial assistants with editors; an entry rank",
+   "seniority": "entry"
+  },
+  "Music Industry Intern": {
+   "soc": "13-1011",
+   "confidence": 0.6,
+   "note": "label and artist-management work: agents and business managers of artists, performers, and athletes"
+  },
+  "Social Media Influencer": {
+   "soc": "27-3099",
+   "confidence": 0.6,
+   "note": "no SOC occupation for creators; media and communication workers, all other"
+  },
+  "YouTuber": {
+   "soc": "27-3099",
+   "confidence": 0.6,
+   "note": "as Social Media Influencer"
+  },
+  "Streamer": {
+   "soc": "27-3099",
+   "confidence": 0.6,
+   "note": "as Social Media Influencer"
+  },
+  "Photography Intern": {
+   "soc": "27-4021",
+   "confidence": 0.85,
+   "note": "photographers"
+  },
+  "Reporting Fellow": {
+   "soc": "27-3023",
+   "confidence": 0.85,
+   "note": "an early-career reporting post",
+   "seniority": "entry"
+  },
+  "Art Intern": {
+   "soc": "27-1013",
+   "confidence": 0.6,
+   "note": "fine artists, including painters, sculptors, and illustrators"
+  },
+  "First Assistant Director": {
+   "soc": "27-2012",
+   "confidence": 0.85,
+   "note": "film and television: producers and directors"
+  },
+  "Second Assistant Director": {
+   "soc": "27-2012",
+   "confidence": 0.85,
+   "note": "film and television: producers and directors"
+  },
+  "Fact Checker": {
+   "soc": "27-3041",
+   "confidence": 0.75,
+   "note": "editorial verification; editors"
+  },
+  "Talent Agency Assistant": {
+   "soc": "13-1011",
+   "confidence": 0.75,
+   "note": "agents and business managers of artists, performers, and athletes; the assistant desk is the entry rank",
+   "seniority": "entry"
+  },
+  "Casting Assistant": {
+   "soc": "27-2012",
+   "confidence": 0.75,
+   "note": "O*NET places casting with producers and directors (talent directors)",
+   "seniority": "entry"
+  },
+  "Photography Assistant": {
+   "soc": "27-4021",
+   "confidence": 0.75,
+   "note": "photographers",
+   "seniority": "entry"
+  },
+  "NBCUniversal Page": {
+   "soc": "27-3099",
+   "confidence": 0.6,
+   "note": "an entry rotational program in media; media and communication workers, all other",
+   "seniority": "entry"
+  },
+  "Systems Designer": {
+   "soc": "15-1255",
+   "confidence": 0.75,
+   "note": "game systems design; O*NET places video game designers in 15-1255"
+  },
+  "Level Designer": {
+   "soc": "15-1255",
+   "confidence": 0.75,
+   "note": "video game designers, 15-1255.01"
+  },
+  "Tour Manager": {
+   "soc": "13-1011",
+   "confidence": 0.6,
+   "note": "manages a touring act: agents and business managers of artists, performers, and athletes"
+  },
+  "Unit Production Manager": {
+   "soc": "27-2012",
+   "confidence": 0.85,
+   "note": "film and television production management: producers and directors"
+  },
+  "Game Director": {
+   "soc": "27-2012",
+   "confidence": 0.6,
+   "note": "directs a game's production; producers and directors"
+  },
+  "Book Cover Designer": {
+   "soc": "27-1024",
+   "confidence": 0.85,
+   "note": "graphic designers"
+  },
+  "Location Manager": {
+   "soc": "27-2012",
+   "confidence": 0.75,
+   "note": "film and television location management: producers and directors"
+  },
+  "Publisher": {
+   "soc": "27-3041",
+   "confidence": 0.6,
+   "note": "heads a publication's editorial business; editors"
+  },
+  "Animation Supervisor": {
+   "soc": "27-1014",
+   "confidence": 0.85,
+   "note": "special effects artists and animators"
+  },
+  "Arts Administrator": {
+   "soc": "13-1199",
+   "confidence": 0.5,
+   "note": "business operations specialists, all other; no closer occupation"
+  },
+  "Design Studio Manager": {
+   "soc": "27-1011",
+   "confidence": 0.6,
+   "note": "art directors"
+  },
+  "Documentation Manager": {
+   "soc": "27-3042",
+   "confidence": 0.75,
+   "note": "leads technical writers"
+  },
+  "Grip": {
+   "soc": "27-4099",
+   "confidence": 0.85,
+   "note": "film set rigging: media and communication equipment workers, all other"
+  },
+  "Report for America Corps Member": {
+   "soc": "27-3023",
+   "confidence": 0.85,
+   "note": "a reporting post at a local newsroom",
+   "seniority": "entry"
+  },
+  "Roto Artist": {
+   "soc": "27-1014",
+   "confidence": 0.85,
+   "note": "rotoscoping: special effects artists and animators"
+  },
+  "Script Supervisor": {
+   "soc": "27-2012",
+   "confidence": 0.6,
+   "note": "film set continuity; producers and directors"
+  },
+  "Boom Operator": {
+   "soc": "27-4014",
+   "confidence": 0.85,
+   "note": "sound engineering technicians; the oil-field sense does not apply in this family"
+  },
+  "Prop Master": {
+   "soc": "27-1027",
+   "confidence": 0.75,
+   "note": "set and exhibit designers"
+  },
+  "Film Programmer": {
+   "soc": "25-4012",
+   "confidence": 0.6,
+   "note": "selects films for festivals and cinemas: curators"
+  },
+  "Digital Imaging Technician": {
+   "soc": "27-4099",
+   "confidence": 0.6,
+   "note": "on-set image handling: media and communication equipment workers, all other"
+  },
+  "Teleprompter Operator": {
+   "soc": "27-4099",
+   "confidence": 0.75,
+   "note": "media and communication equipment workers, all other"
+  },
+  "Showrunner": {
+   "soc": "27-2012",
+   "confidence": 0.97,
+   "note": "producers and directors",
+   "seniority": "executive"
+  },
+  "Subtitler": {
+   "soc": "27-3091",
+   "confidence": 0.75,
+   "note": "interpreters and translators"
+  },
+  "Data Annotator": {
+   "soc": "43-9021",
+   "confidence": 0.6,
+   "note": "labels data by hand; data entry keyers is the closest occupation"
+  },
+  "Resident Assistant": {
+   "soc": "39-9041",
+   "confidence": 0.97,
+   "note": "residential advisors"
+  },
+  "Teach For America Corps Member": {
+   "soc": "25-2021",
+   "confidence": 0.75,
+   "note": "a classroom teacher; grade not given",
+   "seniority": "entry"
+  },
+  "Admissions Ambassador": {
+   "soc": "39-7011",
+   "confidence": 0.6,
+   "note": "student tour guide: tour guides and escorts"
+  },
+  "Principal": {
+   "soc": "11-9032",
+   "confidence": 0.97,
+   "note": "in the education family: education administrators, kindergarten through secondary",
+   "seniority": "lead"
+  },
+  "Orientation Leader": {
+   "soc": "39-7011",
+   "confidence": 0.5,
+   "note": "student guide for new students; tour guides and escorts is the closest occupation"
+  },
+  "Supplemental Instruction Leader": {
+   "soc": "25-3041",
+   "confidence": 0.85,
+   "note": "peer tutoring: tutors"
+  },
+  "Teaching Resident": {
+   "soc": "25-2021",
+   "confidence": 0.75,
+   "note": "a teacher in a residency year; grade not given",
+   "seniority": "entry"
+  },
+  "City Year AmeriCorps Member": {
+   "soc": "25-9042",
+   "confidence": 0.75,
+   "note": "in-school tutoring and classroom support: teaching assistants, except postsecondary",
+   "seniority": "entry"
+  },
+  "Test Prep Instructor": {
+   "soc": "25-3041",
+   "confidence": 0.85,
+   "note": "tutors"
+  },
+  "Grader": {
+   "soc": "25-9044",
+   "confidence": 0.75,
+   "note": "grades coursework: teaching assistants, postsecondary"
+  },
+  "College Access Advisor": {
+   "soc": "21-1012",
+   "confidence": 0.85,
+   "note": "educational, guidance, and career counselors and advisors"
+  },
+  "Learning Support Specialist": {
+   "soc": "25-3041",
+   "confidence": 0.5,
+   "note": "academic support; tutors is the closest occupation"
+  },
+  "Education Researcher": {
+   "soc": "19-3099",
+   "confidence": 0.6,
+   "note": "social scientists and related workers, all other"
+  },
+  "TRIO Advisor": {
+   "soc": "21-1012",
+   "confidence": 0.85,
+   "note": "educational, guidance, and career counselors and advisors"
+  },
+  "Math Coach": {
+   "soc": "25-9031",
+   "confidence": 0.85,
+   "note": "an instructional coach: instructional coordinators"
+  },
+  "Assistant Superintendent for Instruction": {
+   "soc": "11-9032",
+   "confidence": 0.97,
+   "note": "education administrators, kindergarten through secondary"
+  },
+  "Director of Special Education": {
+   "soc": "11-9032",
+   "confidence": 0.85,
+   "note": "education administrators, kindergarten through secondary"
+  },
+  "Aerospace Engineering Intern": {
+   "soc": "17-2011",
+   "confidence": 0.97,
+   "note": "aerospace engineers"
+  },
+  "Systems Engineer": {
+   "soc": "17-2199",
+   "confidence": 0.6,
+   "note": "in the engineering family (hardware, aerospace, defense): engineers, all other; software systems engineers are listed under IT"
+  },
+  "Test Engineer": {
+   "soc": "17-2112",
+   "confidence": 0.5,
+   "note": "hardware and manufacturing test: O*NET places validation engineers with industrial engineers"
+  },
+  "Coastal Engineer": {
+   "soc": "17-2051",
+   "confidence": 0.75,
+   "note": "civil engineers"
+  },
+  "Spring Insight Program": {
+   "soc": "13-2051",
+   "confidence": 0.75,
+   "note": "a first-year insight week at a bank; financial and investment analysts",
+   "seniority": "intern"
+  },
+  "Stress Testing Analyst": {
+   "soc": "13-2054",
+   "confidence": 0.85,
+   "note": "bank stress testing: financial risk specialists"
+  },
+  "Investment Banking Analyst": {
+   "soc": "13-2051",
+   "confidence": 0.97,
+   "note": "financial and investment analysts; analyst is the entry rank in investment banking",
+   "seniority": "entry"
+  },
+  "Stockbroker": {
+   "soc": "41-3031",
+   "confidence": 0.97,
+   "note": "securities, commodities, and financial services sales agents"
+  },
+  "Public Policy Intern": {
+   "soc": "19-3094",
+   "confidence": 0.75,
+   "note": "policy analysis; political scientists"
+  },
+  "Government Intern": {
+   "soc": "13-1111",
+   "confidence": 0.5,
+   "note": "agency not given; management analysts is the general federal analyst occupation"
+  },
+  "Pathways Intern": {
+   "soc": "13-1111",
+   "confidence": 0.5,
+   "note": "the federal internship program; management analysts is the general federal analyst occupation"
+  },
+  "Pathways Recent Graduate": {
+   "soc": "13-1111",
+   "confidence": 0.5,
+   "note": "as Pathways Intern",
+   "seniority": "entry"
+  },
+  "AmeriCorps Member": {
+   "soc": "21-1093",
+   "confidence": 0.6,
+   "note": "community service placement: social and human service assistants",
+   "seniority": "entry"
+  },
+  "AmeriCorps VISTA": {
+   "soc": "21-1093",
+   "confidence": 0.6,
+   "note": "as AmeriCorps Member",
+   "seniority": "entry"
+  },
+  "Peace Corps Volunteer": {
+   "soc": "21-1093",
+   "confidence": 0.5,
+   "note": "community development service; social and human service assistants",
+   "seniority": "entry"
+  },
+  "Nonprofit Program Manager": {
+   "soc": "11-9151",
+   "confidence": 0.85,
+   "note": "social and community service managers"
+  },
+  "Nonprofit Program Director": {
+   "soc": "11-9151",
+   "confidence": 0.85,
+   "note": "social and community service managers"
+  },
+  "Government Relations Manager": {
+   "soc": "11-2032",
+   "confidence": 0.85,
+   "note": "public relations managers"
+  },
+  "State Department Intern": {
+   "soc": "19-3094",
+   "confidence": 0.5,
+   "note": "foreign affairs; political scientists"
+  },
+  "Policy Research Associate": {
+   "soc": "19-3094",
+   "confidence": 0.75,
+   "note": "political scientists"
+  },
+  "White House Intern": {
+   "soc": "19-3094",
+   "confidence": 0.5,
+   "note": "political scientists"
+  },
+  "Development Intern": {
+   "soc": "13-1131",
+   "confidence": 0.85,
+   "note": "in nonprofits, development means fundraising: fundraisers"
+  },
+  "Development Director": {
+   "soc": "11-2033",
+   "confidence": 0.85,
+   "note": "fundraising managers"
+  },
+  "Policy Director": {
+   "soc": "19-3094",
+   "confidence": 0.6,
+   "note": "leads policy analysis; political scientists"
+  },
+  "National Security Analyst": {
+   "soc": "33-3021",
+   "confidence": 0.75,
+   "note": "O*NET 33-3021.06, intelligence analysts"
+  },
+  "Counterterrorism Analyst": {
+   "soc": "33-3021",
+   "confidence": 0.75,
+   "note": "O*NET 33-3021.06, intelligence analysts"
+  },
+  "Intelligence Officer": {
+   "soc": "33-3021",
+   "confidence": 0.75,
+   "note": "civilian intelligence service; O*NET 33-3021.06, intelligence analysts"
+  },
+  "CIA Operations Officer": {
+   "soc": "33-3021",
+   "confidence": 0.75,
+   "note": "civilian intelligence service; O*NET 33-3021.06"
+  },
+  "Signals Intelligence Analyst": {
+   "soc": "33-3021",
+   "confidence": 0.6,
+   "note": "O*NET 33-3021.06, intelligence analysts"
+  },
+  "Government Analyst": {
+   "soc": "13-1111",
+   "confidence": 0.75,
+   "note": "management analysts"
+  },
+  "Press Assistant": {
+   "soc": "27-3031",
+   "confidence": 0.85,
+   "note": "public relations specialists; the printing-press sense does not apply in this family",
+   "seniority": "entry"
+  },
+  "Advocacy Manager": {
+   "soc": "11-2032",
+   "confidence": 0.6,
+   "note": "public relations managers"
+  },
+  "Advocacy Director": {
+   "soc": "11-2032",
+   "confidence": 0.6,
+   "note": "public relations managers"
+  },
+  "Air Force Officer": {
+   "soc": "55-1019",
+   "confidence": 0.85,
+   "note": "military officer; military occupations have no civilian wage data"
+  },
+  "Marine Corps Officer": {
+   "soc": "55-1019",
+   "confidence": 0.85,
+   "note": "military officer; military occupations have no civilian wage data"
+  },
+  "Space Force Officer": {
+   "soc": "55-1019",
+   "confidence": 0.85,
+   "note": "military officer; military occupations have no civilian wage data"
+  },
+  "Military Pilot": {
+   "soc": "55-1011",
+   "confidence": 0.85,
+   "note": "air crew officers"
+  },
+  "Foreign Policy Analyst": {
+   "soc": "19-3094",
+   "confidence": 0.85,
+   "note": "political scientists"
+  },
+  "Energy Policy Analyst": {
+   "soc": "19-3094",
+   "confidence": 0.75,
+   "note": "political scientists"
+  },
+  "United Nations Intern": {
+   "soc": "19-3094",
+   "confidence": 0.5,
+   "note": "international affairs; political scientists"
+  },
+  "Public Administrator": {
+   "soc": "11-1021",
+   "confidence": 0.5,
+   "note": "general and operations managers"
+  },
+  "Civil Servant": {
+   "soc": "13-1111",
+   "confidence": 0.5,
+   "note": "agency and job not given; management analysts is the general federal analyst occupation"
+  },
+  "Humanitarian Aid Worker": {
+   "soc": "21-1093",
+   "confidence": 0.5,
+   "note": "social and human service assistants"
+  },
+  "Monitoring and Evaluation Specialist": {
+   "soc": "13-1111",
+   "confidence": 0.6,
+   "note": "program evaluation; management analysts"
+  },
+  "White House Fellow": {
+   "soc": "13-1111",
+   "confidence": 0.5,
+   "note": "a year as a special assistant in an agency; management analysts"
+  },
+  "Assistant City Manager": {
+   "soc": "11-1021",
+   "confidence": 0.75,
+   "note": "general and operations managers"
+  },
+  "Campaign Finance Director": {
+   "soc": "11-2033",
+   "confidence": 0.75,
+   "note": "raises money for a campaign: fundraising managers"
+  },
+  "Pickering Fellow": {
+   "soc": "19-3094",
+   "confidence": 0.5,
+   "note": "a foreign service fellowship; political scientists",
+   "seniority": "entry"
+  },
+  "Rangel Fellow": {
+   "soc": "19-3094",
+   "confidence": 0.5,
+   "note": "a foreign service fellowship; political scientists",
+   "seniority": "entry"
+  },
+  "Coro Fellow": {
+   "soc": "13-1111",
+   "confidence": 0.5,
+   "note": "a public affairs fellowship; management analysts",
+   "seniority": "entry"
+  },
+  "Annual Fund Manager": {
+   "soc": "11-2033",
+   "confidence": 0.85,
+   "note": "fundraising managers"
+  },
+  "Political Director": {
+   "soc": "19-3094",
+   "confidence": 0.6,
+   "note": "political scientists"
+  },
+  "Senior Fellow": {
+   "soc": "19-3094",
+   "confidence": 0.5,
+   "note": "a think-tank researcher; political scientists"
+  },
+  "UN Young Professional": {
+   "soc": "19-3094",
+   "confidence": 0.5,
+   "note": "international affairs; political scientists",
+   "seniority": "entry"
+  },
+  "District Director": {
+   "soc": "11-1021",
+   "confidence": 0.6,
+   "note": "runs a legislator's district office: general and operations managers"
+  },
+  "Foundation Relations Manager": {
+   "soc": "11-2033",
+   "confidence": 0.85,
+   "note": "fundraising managers"
+  },
+  "Opposition Researcher": {
+   "soc": "19-4061",
+   "confidence": 0.6,
+   "note": "social science research assistants"
+  },
+  "Elections Administrator": {
+   "soc": "11-9199",
+   "confidence": 0.5,
+   "note": "managers, all other"
+  },
+  "World Bank Young Professional": {
+   "soc": "19-3011",
+   "confidence": 0.6,
+   "note": "economists",
+   "seniority": "entry"
+  },
+  "Cryptologic Language Analyst": {
+   "soc": "27-3091",
+   "confidence": 0.75,
+   "note": "interpreters and translators"
+  },
+  "Presidential Innovation Fellow": {
+   "soc": "13-1111",
+   "confidence": 0.5,
+   "note": "a technologist's year inside an agency; management analysts"
+  },
+  "Clinical Research Assistant": {
+   "soc": "11-9121",
+   "confidence": 0.6,
+   "note": "O*NET 11-9121.01, clinical research coordinators, at the assistant rank",
+   "seniority": "entry"
+  },
+  "Administrative Fellow": {
+   "soc": "11-9111",
+   "confidence": 0.75,
+   "note": "a hospital administration fellowship: medical and health services managers",
+   "seniority": "entry"
+  },
+  "Child Life Specialist": {
+   "soc": "21-1021",
+   "confidence": 0.75,
+   "note": "child, family, and school social workers"
+  },
+  "Unit Secretary": {
+   "soc": "43-6013",
+   "confidence": 0.85,
+   "note": "medical secretaries and administrative assistants"
+  },
+  "Plasma Center Technician": {
+   "soc": "31-9097",
+   "confidence": 0.85,
+   "note": "phlebotomists"
+  },
+  "Prior Authorization Specialist": {
+   "soc": "43-9041",
+   "confidence": 0.6,
+   "note": "insurance claims and policy processing clerks"
+  },
+  "Doctoral Psychology Intern": {
+   "soc": "19-3033",
+   "confidence": 0.85,
+   "note": "clinical and counseling psychologists"
+  },
+  "Clinical Documentation Specialist": {
+   "soc": "29-2072",
+   "confidence": 0.85,
+   "note": "medical records specialists"
+  },
+  "HR Rotational Program Associate": {
+   "soc": "13-1071",
+   "confidence": 0.85,
+   "note": "human resources specialists"
+  },
+  "Executive Search Associate": {
+   "soc": "13-1071",
+   "confidence": 0.85,
+   "note": "recruiting: human resources specialists"
+  },
+  "Executive Search Consultant": {
+   "soc": "13-1071",
+   "confidence": 0.85,
+   "note": "recruiting: human resources specialists"
+  },
+  "Interview Coordinator": {
+   "soc": "43-4161",
+   "confidence": 0.75,
+   "note": "human resources assistants, except payroll and timekeeping"
+  },
+  "Early Careers Program Manager": {
+   "soc": "13-1071",
+   "confidence": 0.75,
+   "note": "campus recruiting: human resources specialists"
+  },
+  "Organizational Development Specialist": {
+   "soc": "13-1151",
+   "confidence": 0.75,
+   "note": "training and development specialists"
+  },
+  "Employee Experience Manager": {
+   "soc": "11-3121",
+   "confidence": 0.75,
+   "note": "human resources managers"
+  },
+  "Learning Program Manager": {
+   "soc": "11-3131",
+   "confidence": 0.75,
+   "note": "training and development managers"
+  },
+  "DEI Program Manager": {
+   "soc": "13-1071",
+   "confidence": 0.6,
+   "note": "human resources specialists"
+  },
+  "Leave of Absence Specialist": {
+   "soc": "13-1141",
+   "confidence": 0.85,
+   "note": "compensation, benefits, and job analysis specialists"
+  },
+  "Leadership Development Manager": {
+   "soc": "11-3131",
+   "confidence": 0.85,
+   "note": "training and development managers"
+  },
+  "Background Screening Specialist": {
+   "soc": "13-1071",
+   "confidence": 0.6,
+   "note": "human resources specialists"
+  },
+  "VP of Talent Acquisition": {
+   "soc": "11-3121",
+   "confidence": 0.85,
+   "note": "human resources managers"
+  },
+  "IT Leadership Development Program Associate": {
+   "soc": "15-1211",
+   "confidence": 0.6,
+   "note": "computer systems analysts"
+  },
+  "Data Loss Prevention Analyst": {
+   "soc": "15-1212",
+   "confidence": 0.85,
+   "note": "information security analysts"
+  },
+  "IAM Engineer": {
+   "soc": "15-1212",
+   "confidence": 0.75,
+   "note": "identity and access management: information security analysts"
+  },
+  "SIEM Engineer": {
+   "soc": "15-1212",
+   "confidence": 0.75,
+   "note": "security monitoring: information security analysts"
+  },
+  "1L Summer Associate": {
+   "soc": "23-1011",
+   "confidence": 0.85,
+   "note": "a law student's summer at a firm: lawyers"
+  },
+  "1L Diversity Fellow": {
+   "soc": "23-1011",
+   "confidence": 0.85,
+   "note": "a law student's summer at a firm: lawyers",
+   "seniority": "intern"
+  },
+  "Privacy Analyst": {
+   "soc": "13-1041",
+   "confidence": 0.75,
+   "note": "in the legal family: compliance officers"
+  },
+  "Transaction Monitoring Analyst": {
+   "soc": "13-2099",
+   "confidence": 0.85,
+   "note": "anti-money-laundering review; O*NET 13-2099.04, fraud examiners, investigators and analysts"
+  },
+  "Legal Operations Analyst": {
+   "soc": "13-1111",
+   "confidence": 0.6,
+   "note": "management analysts"
+  },
+  "eDiscovery Specialist": {
+   "soc": "23-2099",
+   "confidence": 0.85,
+   "note": "legal support workers, all other"
+  },
+  "Contracts Analyst": {
+   "soc": "23-2011",
+   "confidence": 0.6,
+   "note": "paralegals and legal assistants"
+  },
+  "Patent Technical Specialist": {
+   "soc": "23-2099",
+   "confidence": 0.75,
+   "note": "legal support workers, all other"
+  },
+  "JAG Officer": {
+   "soc": "23-1011",
+   "confidence": 0.85,
+   "note": "a military lawyer: lawyers"
+  },
+  "Legal Intake Specialist": {
+   "soc": "43-6012",
+   "confidence": 0.75,
+   "note": "legal secretaries and administrative assistants"
+  },
+  "Privacy Program Manager": {
+   "soc": "13-1041",
+   "confidence": 0.75,
+   "note": "compliance officers"
+  },
+  "Trade Surveillance Analyst": {
+   "soc": "13-1041",
+   "confidence": 0.75,
+   "note": "compliance officers"
+  },
+  "AML Manager": {
+   "soc": "11-9199",
+   "confidence": 0.85,
+   "note": "O*NET 11-9199.02, compliance managers"
+  },
+  "Compliance Testing Analyst": {
+   "soc": "13-1041",
+   "confidence": 0.85,
+   "note": "compliance officers"
+  },
+  "Compliance Program Manager": {
+   "soc": "13-1041",
+   "confidence": 0.75,
+   "note": "compliance officers"
+  },
+  "Data Protection Officer": {
+   "soc": "13-1041",
+   "confidence": 0.75,
+   "note": "compliance officers"
+  },
+  "Solo Practitioner": {
+   "soc": "23-1011",
+   "confidence": 0.97,
+   "note": "a lawyer in practice alone"
+  },
+  "eDiscovery Project Manager": {
+   "soc": "13-1082",
+   "confidence": 0.6,
+   "note": "project management specialists"
+  },
+  "Entity Management Specialist": {
+   "soc": "23-2011",
+   "confidence": 0.75,
+   "note": "corporate records work: paralegals and legal assistants"
+  },
+  "Trial Consultant": {
+   "soc": "13-1111",
+   "confidence": 0.6,
+   "note": "management analysts"
+  },
+  "Litigation Consultant": {
+   "soc": "13-1111",
+   "confidence": 0.6,
+   "note": "management analysts"
+  },
+  "Marketing Rotational Program Associate": {
+   "soc": "13-1161",
+   "confidence": 0.85,
+   "note": "market research analysts and marketing specialists"
+  },
+  "App Store Optimization Specialist": {
+   "soc": "13-1161",
+   "confidence": 0.85,
+   "note": "market research analysts and marketing specialists"
+  },
+  "Account Planner": {
+   "soc": "13-1161",
+   "confidence": 0.85,
+   "note": "advertising strategy: market research analysts and marketing specialists"
+  },
+  "Customer Advocacy Manager": {
+   "soc": "13-1161",
+   "confidence": 0.6,
+   "note": "customer marketing: market research analysts and marketing specialists"
+  },
+  "Operations Analyst": {
+   "soc": "13-1111",
+   "confidence": 0.75,
+   "note": "general business operations: management analysts; operations research analysts build quantitative models",
+   "heads": true
+  },
+  "Supply Chain Rotational Program Associate": {
+   "soc": "13-1081",
+   "confidence": 0.85,
+   "note": "logisticians"
+  },
+  "Operations Management Leadership Program": {
+   "soc": "11-3051",
+   "confidence": 0.6,
+   "note": "a manufacturing operations program: industrial production managers",
+   "seniority": "entry"
+  },
+  "Trust and Safety Analyst": {
+   "soc": "13-1199",
+   "confidence": 0.6,
+   "note": "business operations specialists, all other"
+  },
+  "Content Moderator": {
+   "soc": "43-9199",
+   "confidence": 0.6,
+   "note": "office and administrative support workers, all other; no closer occupation"
+  },
+  "Replenishment Analyst": {
+   "soc": "13-1081",
+   "confidence": 0.75,
+   "note": "inventory planning: logisticians"
+  },
+  "Virtual Assistant": {
+   "soc": "43-6014",
+   "confidence": 0.85,
+   "note": "secretaries and administrative assistants"
+  },
+  "Administrative Intern": {
+   "soc": "43-6014",
+   "confidence": 0.85,
+   "note": "secretaries and administrative assistants"
+  },
+  "Material Program Manager": {
+   "soc": "13-1081",
+   "confidence": 0.6,
+   "note": "materials supply: logisticians"
+  },
+  "Team Assistant": {
+   "soc": "43-6014",
+   "confidence": 0.85,
+   "note": "secretaries and administrative assistants"
+  },
+  "Workplace Coordinator": {
+   "soc": "43-6014",
+   "confidence": 0.6,
+   "note": "office operations; secretaries and administrative assistants"
+  },
+  "Supplier Diversity Manager": {
+   "soc": "11-3061",
+   "confidence": 0.75,
+   "note": "purchasing managers"
+  },
+  "Travel Manager": {
+   "soc": "11-3012",
+   "confidence": 0.6,
+   "note": "corporate travel: administrative services managers"
+  },
+  "Order Management Specialist": {
+   "soc": "43-4151",
+   "confidence": 0.75,
+   "note": "order clerks"
+  },
+  "Quantitative UX Researcher": {
+   "soc": "15-1255",
+   "confidence": 0.75,
+   "note": "as UX Researcher"
+  },
+  "UX Writing Intern": {
+   "soc": "27-3042",
+   "confidence": 0.75,
+   "note": "as UX Writer: technical writers"
+  },
+  "XR Designer": {
+   "soc": "15-1255",
+   "confidence": 0.75,
+   "note": "web and digital interface designers"
+  },
+  "Mixed Methods Researcher": {
+   "soc": "15-1255",
+   "confidence": 0.6,
+   "note": "user research; as UX Researcher"
+  },
+  "Accessibility Designer": {
+   "soc": "15-1255",
+   "confidence": 0.75,
+   "note": "web and digital interface designers"
+  },
+  "Product Management Fellow": {
+   "soc": "15-1299",
+   "confidence": 0.75,
+   "note": "as Product Manager",
+   "seniority": "entry"
+  },
+  "Usability Specialist": {
+   "soc": "15-1255",
+   "confidence": 0.75,
+   "note": "as UX Researcher; O*NET also lists the title with human factors engineers"
+  },
+  "Research Operations Manager": {
+   "soc": "13-1082",
+   "confidence": 0.5,
+   "note": "runs the logistics of user research; project management specialists"
+  },
+  "UX Prototyper": {
+   "soc": "15-1255",
+   "confidence": 0.85,
+   "note": "web and digital interface designers"
+  },
+  "UX Research Coordinator": {
+   "soc": "15-1255",
+   "confidence": 0.5,
+   "note": "as UX Researcher, at the coordinator rank"
+  },
+  "Business Development Manager": {
+   "soc": "41-3091",
+   "confidence": 0.6,
+   "note": "an individual seller of partnerships and deals: sales representatives of services",
+   "seniority": "mid",
+   "heads": true
+  },
+  "Solutions Engineer": {
+   "soc": "41-9031",
+   "confidence": 0.85,
+   "note": "pre-sales engineering: sales engineers",
+   "heads": true
+  },
+  "Customer Support Specialist": {
+   "soc": "43-4051",
+   "confidence": 0.75,
+   "note": "customer service representatives"
+  },
+  "Sales Leadership Development Program Associate": {
+   "soc": "41-3091",
+   "confidence": 0.75,
+   "note": "sales representatives of services"
+  },
+  "Sales Operations Analyst": {
+   "soc": "13-1111",
+   "confidence": 0.6,
+   "note": "management analysts"
+  },
+  "Customer Engineer": {
+   "soc": "41-9031",
+   "confidence": 0.6,
+   "note": "sales engineers"
+  },
+  "Revenue Operations Analyst": {
+   "soc": "13-1111",
+   "confidence": 0.6,
+   "note": "management analysts"
+  },
+  "Sales Enablement Specialist": {
+   "soc": "13-1151",
+   "confidence": 0.75,
+   "note": "trains the sales force: training and development specialists"
+  },
+  "Sales Support Specialist": {
+   "soc": "43-4051",
+   "confidence": 0.5,
+   "note": "customer service representatives"
+  },
+  "Partnerships Manager": {
+   "soc": "41-3091",
+   "confidence": 0.6,
+   "note": "an individual seller of partnerships: sales representatives of services",
+   "seniority": "mid",
+   "heads": true
+  },
+  "Strategic Partnerships Manager": {
+   "soc": "41-3091",
+   "confidence": 0.6,
+   "note": "as Partnerships Manager",
+   "seniority": "mid"
+  },
+  "Partner Development Manager": {
+   "soc": "41-3091",
+   "confidence": 0.6,
+   "note": "as Partnerships Manager",
+   "seniority": "mid"
+  },
+  "Director of Customer Success": {
+   "soc": "11-2022",
+   "confidence": 0.75,
+   "note": "sales managers"
+  },
+  "Renewals Manager": {
+   "soc": "41-3091",
+   "confidence": 0.75,
+   "note": "sales representatives of services",
+   "seniority": "mid"
+  },
+  "Renewals Specialist": {
+   "soc": "41-3091",
+   "confidence": 0.75,
+   "note": "sales representatives of services"
+  },
+  "Onboarding Manager": {
+   "soc": "41-3091",
+   "confidence": 0.5,
+   "note": "customer onboarding after the sale; sales representatives of services",
+   "seniority": "mid"
+  },
+  "Customer Onboarding Specialist": {
+   "soc": "41-3091",
+   "confidence": 0.5,
+   "note": "customer onboarding after the sale; sales representatives of services"
+  },
+  "Head of Partnerships": {
+   "soc": "11-2022",
+   "confidence": 0.6,
+   "note": "sales managers"
+  },
+  "Customer Retention Specialist": {
+   "soc": "43-4051",
+   "confidence": 0.75,
+   "note": "customer service representatives"
+  },
+  "Sales Operations Specialist": {
+   "soc": "13-1111",
+   "confidence": 0.6,
+   "note": "management analysts"
+  },
+  "Sales Planner": {
+   "soc": "41-3011",
+   "confidence": 0.6,
+   "note": "advertising sales planning: advertising sales agents"
+  },
+  "Value Engineer": {
+   "soc": "41-9031",
+   "confidence": 0.6,
+   "note": "builds the business case in a sale: sales engineers"
+  },
+  "Customer Business Development Manager": {
+   "soc": "41-3091",
+   "confidence": 0.6,
+   "note": "an account seller at a consumer goods company: sales representatives",
+   "seniority": "mid"
+  },
+  "Customer Success Operations Manager": {
+   "soc": "13-1111",
+   "confidence": 0.5,
+   "note": "management analysts"
+  },
+  "Advertising Sales Manager": {
+   "soc": "11-2022",
+   "confidence": 0.85,
+   "note": "sales managers"
+  },
+  "Sales Closer": {
+   "soc": "41-3091",
+   "confidence": 0.75,
+   "note": "sales representatives of services"
+  },
+  "Executive Vice President of Sales": {
+   "soc": "11-2022",
+   "confidence": 0.85,
+   "note": "sales managers"
+  },
+  "Laboratory Intern": {
+   "soc": "19-4021",
+   "confidence": 0.75,
+   "note": "as Laboratory Technician"
+  },
+  "Environmental Science Intern": {
+   "soc": "19-2041",
+   "confidence": 0.85,
+   "note": "environmental scientists and specialists, including health"
+  },
+  "REU Student Researcher": {
+   "soc": "19-4021",
+   "confidence": 0.6,
+   "note": "an undergraduate research program; as Undergraduate Research Assistant",
+   "seniority": "intern"
+  },
+  "ORISE Fellow": {
+   "soc": "19-1042",
+   "confidence": 0.5,
+   "note": "a federal research participation program; medical scientists",
+   "seniority": "entry"
+  },
+  "Amgen Scholar": {
+   "soc": "19-4021",
+   "confidence": 0.6,
+   "note": "an undergraduate summer research program; as Undergraduate Research Assistant",
+   "seniority": "intern"
+  },
+  "NIH Summer Intern": {
+   "soc": "19-4021",
+   "confidence": 0.75,
+   "note": "as Undergraduate Research Assistant",
+   "seniority": "intern"
+  },
+  "SULI Intern": {
+   "soc": "19-4021",
+   "confidence": 0.6,
+   "note": "a national laboratory undergraduate internship; as Undergraduate Research Assistant",
+   "seniority": "intern"
+  },
+  "Immunologist": {
+   "soc": "19-1042",
+   "confidence": 0.75,
+   "note": "in the science family, a research immunologist: medical scientists"
+  },
+  "Marine Science Technician": {
+   "soc": "19-4099",
+   "confidence": 0.6,
+   "note": "life, physical, and social science technicians, all other"
+  },
+  "Visiting Researcher": {
+   "soc": "19-1042",
+   "confidence": 0.5,
+   "note": "field not given; medical scientists is the largest research occupation"
+  },
+  "Hospitality Intern": {
+   "soc": "11-9081",
+   "confidence": 0.6,
+   "note": "hotel management track: lodging managers"
+  },
+  "Retail Management Trainee": {
+   "soc": "41-1011",
+   "confidence": 0.85,
+   "note": "first-line supervisors of retail sales workers"
+  },
+  "Shift Lead": {
+   "soc": "35-1012",
+   "confidence": 0.6,
+   "note": "first-line supervisors of food preparation and serving workers"
+  },
+  "Executive Team Leader": {
+   "soc": "41-1011",
+   "confidence": 0.85,
+   "note": "a store department manager: first-line supervisors of retail sales workers",
+   "seniority": "lead"
+  },
+  "Executive Team Leader Intern": {
+   "soc": "41-1011",
+   "confidence": 0.85,
+   "note": "as Executive Team Leader",
+   "seniority": "intern"
+  },
+  "Disney College Program Participant": {
+   "soc": "39-3091",
+   "confidence": 0.75,
+   "note": "amusement and recreation attendants",
+   "seniority": "intern"
+  },
+  "Retail Intern": {
+   "soc": "41-1011",
+   "confidence": 0.5,
+   "note": "a store leadership internship; first-line supervisors of retail sales workers"
+  },
+  "Culinary Intern": {
+   "soc": "35-2014",
+   "confidence": 0.75,
+   "note": "cooks, restaurant"
+  },
+  "Hotel Management Trainee": {
+   "soc": "11-9081",
+   "confidence": 0.85,
+   "note": "lodging managers"
+  },
+  "Merchandising Intern": {
+   "soc": "13-1022",
+   "confidence": 0.75,
+   "note": "wholesale and retail buyers"
+  },
+  "Hospitality Associate": {
+   "soc": "43-4081",
+   "confidence": 0.5,
+   "note": "hotel, motel, and resort desk clerks"
+  },
+  "Seasonal Associate": {
+   "soc": "41-2031",
+   "confidence": 0.75,
+   "note": "retail salespersons"
+  },
+  "Store Manager in Training": {
+   "soc": "41-1011",
+   "confidence": 0.85,
+   "note": "first-line supervisors of retail sales workers",
+   "seniority": "entry"
+  },
+  "Retail Team Lead": {
+   "soc": "41-1011",
+   "confidence": 0.85,
+   "note": "first-line supervisors of retail sales workers"
+  },
+  "Assistant Buyer": {
+   "soc": "13-1022",
+   "confidence": 0.85,
+   "note": "wholesale and retail buyers",
+   "seniority": "entry"
+  },
+  "Event Staff": {
+   "soc": "39-3031",
+   "confidence": 0.75,
+   "note": "ushers, lobby attendants, and ticket takers"
+  },
+  "Merchandising Analyst": {
+   "soc": "13-1022",
+   "confidence": 0.6,
+   "note": "wholesale and retail buyers"
+  },
+  "Front End Supervisor": {
+   "soc": "41-1011",
+   "confidence": 0.85,
+   "note": "first-line supervisors of retail sales workers"
+  },
+  "Hotel Assistant General Manager": {
+   "soc": "11-9081",
+   "confidence": 0.85,
+   "note": "lodging managers"
+  },
+  "Restaurant Assistant General Manager": {
+   "soc": "11-9051",
+   "confidence": 0.85,
+   "note": "food service managers"
+  },
+  "Restaurant Owner": {
+   "soc": "11-9051",
+   "confidence": 0.85,
+   "note": "food service managers"
+  },
+  "Allocation Analyst": {
+   "soc": "13-1022",
+   "confidence": 0.6,
+   "note": "merchandise allocation; wholesale and retail buyers"
+  },
+  "Concessions Attendant": {
+   "soc": "35-3023",
+   "confidence": 0.85,
+   "note": "fast food and counter workers"
+  },
+  "Drive-Thru Operator": {
+   "soc": "35-3023",
+   "confidence": 0.85,
+   "note": "fast food and counter workers"
+  },
+  "Merchandising Manager": {
+   "soc": "11-3061",
+   "confidence": 0.6,
+   "note": "purchasing managers"
+  },
+  "Director of Merchandising": {
+   "soc": "11-3061",
+   "confidence": 0.6,
+   "note": "purchasing managers"
+  },
+  "Crew Trainer": {
+   "soc": "35-3023",
+   "confidence": 0.75,
+   "note": "a crew member who trains others: fast food and counter workers"
+  },
+  "Executive Development Program Associate": {
+   "soc": "13-1022",
+   "confidence": 0.5,
+   "note": "a retail buying program; wholesale and retail buyers",
+   "seniority": "entry"
+  },
+  "Venue Manager": {
+   "soc": "11-9072",
+   "confidence": 0.75,
+   "note": "entertainment and recreation managers, except gambling"
+  },
+  "Franchise Owner": {
+   "soc": "11-1021",
+   "confidence": 0.75,
+   "note": "general and operations managers"
+  },
+  "Produce Manager": {
+   "soc": "41-1011",
+   "confidence": 0.85,
+   "note": "first-line supervisors of retail sales workers"
+  },
+  "Jewelry Consultant": {
+   "soc": "41-2031",
+   "confidence": 0.85,
+   "note": "retail salespersons"
+  },
+  "Banquet Houseman": {
+   "soc": "35-9011",
+   "confidence": 0.6,
+   "note": "dining room and cafeteria attendants and bartender helpers"
+  },
+  "Vice President of Stores": {
+   "soc": "11-1021",
+   "confidence": 0.85,
+   "note": "general and operations managers"
+  },
+  "Bookseller": {
+   "soc": "41-2031",
+   "confidence": 0.97,
+   "note": "retail salespersons"
+  },
+  "Design Systems Engineer": {
+   "soc": "15-1254",
+   "confidence": 0.75,
+   "note": "front-end component libraries: web developers"
+  },
+  "HVAC Apprentice": {
+   "soc": "49-9021",
+   "confidence": 0.85,
+   "note": "heating, air conditioning, and refrigeration mechanics and installers"
+  },
+  "EV Technician": {
+   "soc": "49-3023",
+   "confidence": 0.75,
+   "note": "automotive service technicians and mechanics"
+  },
+  "Field Service Manager": {
+   "soc": "49-1011",
+   "confidence": 0.75,
+   "note": "first-line supervisors of mechanics, installers, and repairers"
+  },
+  "Electrical Contractor": {
+   "soc": "47-2111",
+   "confidence": 0.75,
+   "note": "electricians"
+  },
+  "Frac Operator": {
+   "soc": "47-5013",
+   "confidence": 0.85,
+   "note": "service unit operators, oil and gas"
+  },
+  "EV Charger Installer": {
+   "soc": "47-2111",
+   "confidence": 0.75,
+   "note": "electricians"
+  },
+  "Plumbing Contractor": {
+   "soc": "47-2152",
+   "confidence": 0.75,
+   "note": "plumbers, pipefitters, and steamfitters"
+  },
+  "Bulldozer Operator": {
+   "soc": "47-2073",
+   "confidence": 0.97,
+   "note": "operating engineers and other construction equipment operators"
+  },
+  "Scaffolder": {
+   "soc": "47-2061",
+   "confidence": 0.5,
+   "note": "construction laborers"
+  },
+  "Toolpusher": {
+   "soc": "47-1011",
+   "confidence": 0.85,
+   "note": "a rig supervisor: first-line supervisors of construction trades and extraction workers"
+  },
+  "UX Writer": {
+   "soc": "27-3042",
+   "confidence": 0.75,
+   "note": "interface copy: technical writers; writers and authors is the alternative",
+   "heads": true
+  },
+  "Marketing Intern": {
+   "soc": "13-1161",
+   "confidence": 0.85,
+   "note": "market research analysts and marketing specialists"
+  },
+  "Marketing Coordinator": {
+   "soc": "13-1161",
+   "confidence": 0.85,
+   "note": "market research analysts and marketing specialists"
+  },
+  "Cybersecurity Intern": {
+   "soc": "15-1212",
+   "confidence": 0.85,
+   "note": "information security analysts"
+  },
+  "SOC Analyst": {
+   "soc": "15-1212",
+   "confidence": 0.85,
+   "note": "security operations center: information security analysts"
+  },
+  "Security Engineer": {
+   "soc": "15-1212",
+   "confidence": 0.85,
+   "note": "information security analysts"
+  },
+  "Clinical Research Coordinator": {
+   "soc": "11-9121",
+   "confidence": 0.85,
+   "note": "O*NET 11-9121.01, clinical research coordinators, which SOC files under natural sciences managers"
+  },
+  "Maintenance Technician": {
+   "soc": "49-9071",
+   "confidence": 0.85,
+   "note": "maintenance and repair workers, general"
+  },
+  "AI Engineer": {
+   "soc": "15-1252",
+   "confidence": 0.75,
+   "note": "software developers; data scientists is the close second"
+  },
+  "Emergency Medical Technician": {
+   "soc": "29-2042",
+   "confidence": 0.97,
+   "note": "emergency medical technicians"
+  },
+  "Finance Intern": {
+   "soc": "13-2051",
+   "confidence": 0.75,
+   "note": "financial and investment analysts"
+  },
+  "Writer": {
+   "soc": "27-3043",
+   "confidence": 0.97,
+   "note": "writers and authors"
+  },
+  "Lineman": {
+   "soc": "49-9051",
+   "confidence": 0.97,
+   "note": "electrical power-line installers and repairers"
+  },
+  "Manufacturing Engineer": {
+   "soc": "17-2112",
+   "confidence": 0.97,
+   "note": "O*NET 17-2112.03, manufacturing engineers, under industrial engineers"
+  },
+  "Math Teacher": {
+   "soc": "25-2031",
+   "confidence": 0.75,
+   "note": "secondary school teachers; grade not given"
+  },
+  "English Teacher": {
+   "soc": "25-2031",
+   "confidence": 0.75,
+   "note": "secondary school teachers; grade not given"
+  },
+  "Motion Graphics Designer": {
+   "soc": "27-1014",
+   "confidence": 0.85,
+   "note": "special effects artists and animators"
+  },
+  "Patient Care Technician": {
+   "soc": "31-1131",
+   "confidence": 0.85,
+   "note": "nursing assistants"
+  },
+  "Postdoctoral Researcher": {
+   "soc": "19-1042",
+   "confidence": 0.6,
+   "note": "field not given; as Research Scientist"
+  },
+  "Scientist": {
+   "soc": "19-1042",
+   "confidence": 0.6,
+   "note": "field not given; as Research Scientist"
+  },
+  "Site Reliability Engineer": {
+   "soc": "15-1252",
+   "confidence": 0.75,
+   "note": "software developers; network and systems administrators is the alternative"
+  },
+  "Student Nurse Extern": {
+   "soc": "29-1141",
+   "confidence": 0.85,
+   "note": "registered nurses, in training"
+  },
+  "Systems Administrator": {
+   "soc": "15-1244",
+   "confidence": 0.97,
+   "note": "network and computer systems administrators"
+  },
+  "Brand Manager": {
+   "soc": "11-2021",
+   "confidence": 0.85,
+   "note": "marketing managers"
+  },
+  "Hardware Engineer": {
+   "soc": "17-2061",
+   "confidence": 0.97,
+   "note": "computer hardware engineers"
+  },
+  "Editor": {
+   "soc": "27-3041",
+   "confidence": 0.97,
+   "note": "editors"
+  },
+  "Film Production Intern": {
+   "soc": "27-2012",
+   "confidence": 0.75,
+   "note": "producers and directors"
+  },
+  "Game Designer": {
+   "soc": "15-1255",
+   "confidence": 0.85,
+   "note": "O*NET 15-1255.01, video game designers"
+  },
+  "Graduate Research Assistant": {
+   "soc": "19-4021",
+   "confidence": 0.75,
+   "note": "as Research Assistant, a student role",
+   "seniority": "intern"
+  },
+  "Healthcare Intern": {
+   "soc": "11-9111",
+   "confidence": 0.6,
+   "note": "health administration track: medical and health services managers"
+  },
+  "Illustrator": {
+   "soc": "27-1013",
+   "confidence": 0.97,
+   "note": "fine artists, including painters, sculptors, and illustrators"
+  },
+  "Strategy Consultant": {
+   "soc": "13-1111",
+   "confidence": 0.85,
+   "note": "management analysts"
+  },
+  "Videographer": {
+   "soc": "27-4031",
+   "confidence": 0.97,
+   "note": "camera operators, television, video, and film"
+  },
+  "Biologist": {
+   "soc": "19-1029",
+   "confidence": 0.85,
+   "note": "biological scientists, all other"
+  },
+  "Content Creator": {
+   "soc": "27-3099",
+   "confidence": 0.6,
+   "note": "as Social Media Influencer"
+  },
+  "Inside Sales Representative": {
+   "soc": "41-3091",
+   "confidence": 0.75,
+   "note": "sales representatives of services"
+  },
+  "Order Picker": {
+   "soc": "53-7065",
+   "confidence": 0.85,
+   "note": "stockers and order fillers; O*NET lists order picker there"
+  },
+  "Private Banker": {
+   "soc": "13-2052",
+   "confidence": 0.75,
+   "note": "relationship advice to wealthy clients: personal financial advisors"
+  },
+  "Personal Banker": {
+   "soc": "41-3031",
+   "confidence": 0.75,
+   "note": "sells bank products to retail customers: financial services sales agents; O*NET splits it across 41-3031, 43-4141 and 13-2052"
+  },
+  "Anesthesia Technician": {
+   "soc": "29-2099",
+   "confidence": 0.75,
+   "note": "O*NET files it under anesthesiologist assistants (29-1071.01), a master's-level occupation; the technician's work is health technologists and technicians, all other"
+  },
+  "Litigation Associate": {
+   "soc": "23-1011",
+   "confidence": 0.97,
+   "seniority": "entry",
+   "note": "a law firm associate is an early-career lawyer, as associate attorney"
+  },
+  "Corporate Associate": {
+   "soc": "23-1011",
+   "confidence": 0.97,
+   "seniority": "entry",
+   "note": "as Litigation Associate"
+  },
+  "Chief Executive Officer": {
+   "soc": "11-1011",
+   "confidence": 0.97,
+   "note": "chief executives"
+  },
+  "Founder": {
+   "soc": "11-1011",
+   "confidence": 0.75,
+   "note": "runs the company: chief executives"
+  },
+  "Farmer": {
+   "soc": "11-9013",
+   "confidence": 0.85,
+   "note": "farmers, ranchers and other agricultural managers; farmworkers are 45-2092"
+  },
+  "Chief Nursing Officer": {
+   "soc": "11-9111",
+   "confidence": 0.85,
+   "seniority": "executive",
+   "note": "medical and health services managers"
+  },
+  "Professor": {
+   "soc": "25-1199",
+   "confidence": 0.2,
+   "note": "no single occupation: a professor without a field is scored at the postsecondary teachers minor group"
+  },
+  "Assistant Professor": {
+   "soc": "25-1199",
+   "confidence": 0.2,
+   "note": "no single occupation: a professor without a field is scored at the postsecondary teachers minor group"
+  },
+  "Associate Professor": {
+   "soc": "25-1199",
+   "confidence": 0.2,
+   "note": "no single occupation: a professor without a field is scored at the postsecondary teachers minor group"
+  },
+  "Adjunct Professor": {
+   "soc": "25-1199",
+   "confidence": 0.2,
+   "note": "no single occupation: a professor without a field is scored at the postsecondary teachers minor group"
+  },
+  "Visiting Assistant Professor": {
+   "soc": "25-1199",
+   "confidence": 0.2,
+   "note": "no single occupation: a professor without a field is scored at the postsecondary teachers minor group"
+  },
+  "Lecturer": {
+   "soc": "25-1199",
+   "confidence": 0.2,
+   "note": "no single occupation: a professor without a field is scored at the postsecondary teachers minor group"
+  },
+  "College Instructor": {
+   "soc": "25-1199",
+   "confidence": 0.2,
+   "note": "no single occupation: a professor without a field is scored at the postsecondary teachers minor group"
+  },
+  "Law Firm Partner": {
+   "soc": "23-1011",
+   "confidence": 0.85,
+   "seniority": "executive",
+   "note": "lawyers"
+  },
+  "Rideshare Driver": {
+   "soc": "53-3054",
+   "confidence": 0.85,
+   "note": "taxi drivers, which SOC 2018 says includes ride-hailing drivers"
+  },
+  "Military Officer": {
+   "soc": "55-1019",
+   "confidence": 0.6,
+   "note": "military officers; SOC has no single code for an officer without a branch or specialty"
+  },
+  "Sales Rotational Program Associate": {
+   "soc": "41-3091",
+   "confidence": 0.6,
+   "note": "entry rotation in sales"
+  },
+  "Finance Rotational Program Associate": {
+   "soc": "13-2051",
+   "confidence": 0.6,
+   "note": "entry rotation in finance"
+  },
+  "Operations Rotational Program Associate": {
+   "soc": "13-1082",
+   "confidence": 0.6,
+   "note": "entry rotation in operations"
+  },
+  "Contract Specialist": {
+   "soc": "13-1023",
+   "confidence": 0.75,
+   "note": "purchasing agents; the federal contract specialist series is procurement"
+  },
+  "Financial Crimes Analyst": {
+   "soc": "13-2061",
+   "confidence": 0.6,
+   "note": "as AML Analyst: financial examiners"
+  },
+  "Sophomore Summer Analyst": {
+   "soc": "13-2051",
+   "confidence": 0.6,
+   "note": "finance family summer analyst"
+  },
+  "Design Director": {
+   "soc": "27-1011",
+   "confidence": 0.75,
+   "note": "art directors"
+  },
+  "Customer Success Associate": {
+   "soc": "41-3091",
+   "confidence": 0.7,
+   "note": "sales family rule"
+  },
+  "Customer Success Specialist": {
+   "soc": "41-3091",
+   "confidence": 0.7,
+   "note": "sales family rule"
+  },
+  "Customer Success Intern": {
+   "soc": "41-3091",
+   "confidence": 0.7,
+   "note": "sales family rule"
+  },
+  "Business Development Intern": {
+   "soc": "41-3091",
+   "confidence": 0.7,
+   "note": "sales family rule"
+  },
+  "Network Engineer": {
+   "soc": "15-1244",
+   "confidence": 0.75,
+   "note": "network and computer systems administrators; architects (15-1241) design networks, engineers mostly run them",
+   "heads": true
+  },
+  "Public Sector Consultant": {
+   "soc": "13-1111",
+   "confidence": 0.7,
+   "note": "consulting family rule"
+  }
+ },
+ "family_rules": [
+  {
+   "family": "sales",
+   "when_soc_in": [
+    "13-1161",
+    "41-9031",
+    "13-1081",
+    "13-1199",
+    "15-1299",
+    "15-1252",
+    "15-2051",
+    "13-2051",
+    "27-3031",
+    "13-1111"
+   ],
+   "unless_title_has": [
+    "engineer",
+    "engineering",
+    "analyst",
+    "analytics",
+    "operations",
+    "enablement",
+    "strategy",
+    "marketing",
+    "research",
+    "solutions",
+    "architect",
+    "manager",
+    "director",
+    "president",
+    "chief",
+    "head",
+    "planner",
+    "support",
+    "trainer",
+    "consultant"
+   ],
+   "soc": "41-3091",
+   "confidence": 0.7,
+   "note": "sales family: visa filings code sales roles under analyst and engineer occupations; sales representatives of services is the working occupation"
+  },
+  {
+   "family": "product",
+   "when_soc_in": [
+    "27-1024",
+    "27-1014",
+    "27-1021"
+   ],
+   "when_title_has": [
+    "designer",
+    "design"
+   ],
+   "unless_title_has": [
+    "industrial",
+    "graphic",
+    "motion",
+    "visual",
+    "brand",
+    "fashion",
+    "interior",
+    "game",
+    "hardware",
+    "cmf",
+    "packaging",
+    "furniture",
+    "automotive"
+   ],
+   "soc": "15-1255",
+   "confidence": 0.7,
+   "note": "product family: digital product design is web and digital interface designers"
+  },
+  {
+   "family": "it",
+   "when_soc_in": [
+    "15-1252",
+    "15-1299",
+    "15-1244",
+    "15-1241",
+    "15-1211",
+    "15-1232"
+   ],
+   "when_title_has": [
+    "security",
+    "cybersecurity",
+    "infosec",
+    "siem",
+    "iam",
+    "pentest",
+    "penetration",
+    "vulnerability",
+    "threat",
+    "forensics",
+    "appsec",
+    "devsecops",
+    "grc",
+    "soc"
+   ],
+   "unless_title_has": [
+    "physical",
+    "guard"
+   ],
+   "soc": "15-1212",
+   "confidence": 0.7,
+   "note": "IT family: security work is information security analysts"
+  },
+  {
+   "family": "consulting",
+   "when_soc_in": [
+    "15-1252",
+    "15-1299",
+    "15-2051",
+    "11-3021",
+    "15-1211",
+    "15-1253"
+   ],
+   "max_confidence": 0.7,
+   "unless_title_has": [
+    "salesforce",
+    "sap",
+    "oracle",
+    "workday",
+    "servicenow",
+    "technology",
+    "tech",
+    "it",
+    "cyber",
+    "cybersecurity",
+    "data",
+    "software",
+    "cloud",
+    "erp",
+    "crm",
+    "systems",
+    "implementation",
+    "engineer",
+    "developer",
+    "architect",
+    "analytics",
+    "ai",
+    "netsuite",
+    "security"
+   ],
+   "soc": "13-1111",
+   "confidence": 0.7,
+   "note": "consulting family: visa filings are dominated by IT consulting; outside technology practices the occupation is management analysts"
+  }
+ ]
+}

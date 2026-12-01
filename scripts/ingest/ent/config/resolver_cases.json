@@ -1,0 +1,23 @@
+{
+ "about": "Hand-written inputs for titles/resolver_vectors.ndjson: seniority forms, abbreviations, qualifiers, bare heads, non-titles and titles from every part of the labor market. Expected outputs are produced by the reference resolver, not written here.",
+ "titles": [
+  "Software Engineer", "software engineer ii", "Sr. Software Engineer", "Senior Software Engineer (Remote)", "Software Engineer, New Grad", "SWE Intern", "Software Engineering Intern - Summer 2027",
+  "Staff Software Engineer", "Principal Engineer", "Engineering Manager", "VP of Engineering", "Vice President, Engineering", "Chief Technology Officer", "CTO", "Head of Product", "Director of Marketing",
+  "Associate Director, Strategy", "Jr. Data Analyst", "Junior Copywriter", "Entry Level Accountant", "Accountant I", "Accountant III", "Registered Nurse", "RN", "Nurse Practitioner", "Paralegal", "Plumber",
+  "Apprentice Electrician", "Journeyman Electrician", "Master Plumber", "Barista", "Cashier", "Truck Driver", "CDL Driver", "Teacher", "High School Math Teacher", "Assistant Professor of Biology",
+  "Postdoctoral Researcher", "Research Scientist, Machine Learning", "ML Engineer", "Prompt Engineer", "AI Researcher", "Product Manager", "Senior PM", "TPM", "UX Designer", "Graphic Designer", "Copywriter",
+  "Social Media Manager", "Customer Success Manager", "Account Executive", "SDR", "Sales Associate", "Investment Banking Analyst", "Quant Researcher", "Trader", "Financial Analyst", "Management Consultant",
+  "Associate Consultant", "Partner", "Managing Director", "Lawyer", "Associate Attorney", "General Counsel", "Physician", "Resident Physician", "Pharmacist", "Dental Hygienist", "Physical Therapist",
+  "Mechanical Engineer", "Civil Engineer II", "Electrical Engineering Co-op", "Warehouse Associate", "Forklift Operator", "Line Cook", "Executive Chef", "Executive Assistant", "Administrative Assistant",
+  "Office Manager", "Recruiter", "HR Generalist", "Data Scientist", "Data Engineer", "DevOps Engineer", "Cybersecurity Analyst", "Help Desk Technician", "QA Tester", "Game Designer", "Journalist", "Editor",
+  "Video Editor", "Translator", "Interpreter", "Bookkeeper", "Tax Preparer", "Claims Adjuster", "Underwriter", "Loan Officer", "Real Estate Agent", "Police Officer", "Firefighter", "Social Worker", "Librarian",
+  "Flight Attendant", "Airline Pilot", "Welder", "HVAC Technician", "Carpenter", "Founder", "CEO", "Freelance Web Developer", "Software Engineer @ Google", "Software Engineer - Backend (Payments)",
+  "Sr. Staff SWE, Infra", "Member of Technical Staff", "MTS", "Intern", "Manager", "Analyst", "Engineer", "Associate", "Assistant", "Consultant", "Specialist", "Senior", "Lead", "student", "unemployed", "N/A",
+  "Chief of Staff", "Chief Resident", "Staff Accountant", "Staff Nurse", "Principal", "Elementary School Principal", "Vice Principal", "Assistant Manager", "Assistant Store Manager", "Shift Supervisor",
+  "Team Lead", "Tech Lead", "Lead Software Engineer", "Software Development Engineer in Test", "SDET II", "SDE 1", "SDE III", "L5 Software Engineer", "Analyst 2", "Associate (Investment Banking)",
+  "AVP, Risk", "SVP Sales", "EVP & CFO", "Ingénieur logiciel", "Señor Software Engineer", "software   ENGINEER", "Software Engineer/Developer", "R&D Engineer", "Sr Mgr, Supply Chain", "Asst. Professor",
+  "Dir. of Ops", "Mgr", "Nurse (RN) - ICU - Nights", "Customer Service Rep", "Retail Sales Associate - Part Time", "Summer Analyst", "Summer Associate", "Graduate Research Assistant", "Teaching Assistant",
+  "Postdoc", "Fellow", "Trainee", "Apprentice", "New Grad Software Engineer", "Early Career Data Scientist", "University Graduate - Product Manager", "Rotational Program Analyst", "Co-Founder & CEO",
+  "President", "Vice President", "Owner", "Self employed", "Freelancer", "Contractor", "Volunteer", "", "   ", "!!!", "asdfghjkl", "12345", "a", "the", "Senior Vice President of Nothing In Particular"
+ ]
+}

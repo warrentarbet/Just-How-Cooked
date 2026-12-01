@@ -1,0 +1,51 @@
+{
+  "base": 39,
+  "stats": [
+    { "value": "{n:28-44}%", "label": "Est. {role} prep and paperwork a model drafts", "detail": "Lesson plans, rubrics, quiz banks and report card comments now start in a model. What it left you is lunch duty." },
+    { "value": "−{n:28-44}%", "label": "Modeled paid tutoring hours vs 2022", "detail": "Tutoring was the side income that carried {degree} majors through school. A model now explains the homework at midnight for less than one of your sessions." },
+    { "value": "{n:12-16} wks", "label": "Est. unpaid weeks of student teaching before licensure", "detail": "The license is why software cannot take {role} work. Earning it takes a semester of full-time teaching for no pay, which software also declined." },
+    { "value": "−{n:17-26}%", "label": "Modeled pay gap, {role} vs same-degree peers", "detail": "Safety from automation works like an insurance policy. {role} work pays the premium every paycheck, before taxes." },
+    { "value": "${n:480-890}", "label": "Est. yearly classroom supplies bought out of pocket", "detail": "Software will not take over the supply closet in {role} work. Neither will the budget, so the glue sticks are a personal expense." },
+    { "value": "{n:58-74}%", "label": "Est. college sections taught on contingent contracts", "detail": "Per-course {role} contracts renew one term at a time. Office hours happen in the car between campuses." },
+    { "value": "{n:180-420}", "label": "Est. applicants per tenure-track faculty line", "detail": "Each one has a dissertation, a job talk and three letters. The committee has one week and the first page." },
+    { "value": "{n:58-76}%", "label": "Est. take-home essays now drafted with a model", "detail": "Grading now starts with deciding which essays a person wrote. {role} training covered rubrics, not forensics." },
+    { "value": "{n:14-27} mo", "label": "Projected time to automate entry-level course design", "detail": "Storyboards, slide scripts and module outlines were the first year of instructional design. They now generate from the learning objectives, which someone senior already wrote." },
+    { "value": "{n:9-24} mo", "label": "Est. time on the substitute list before a full-time offer", "detail": "Districts hire from the substitute list they already trust. Getting on it takes fingerprints, a background check and a phone that is always on." },
+    { "value": "{n:14-27}%", "label": "Est. new teachers arriving from office careers", "detail": "Teaching is hard to automate, so former analysts are retraining into it. They arrive with alternative certification and a decade of slide decks." },
+    { "value": "{n:61-79}%", "label": "Est. new faculty hires who held a postdoc first", "detail": "The PhD used to be the credential for academic work. It is now the credential for the job before the job." },
+    { "value": "{n:7-13} yrs", "label": "Est. years for a master's raise to repay its tuition", "detail": "A master's moves {role} pay one lane over on the salary schedule. The tuition is due in full before the first step." },
+    { "value": "{n:62-81}%", "label": "Est. district applications first scored by software", "detail": "The district {role} application has four essay questions and a certification field. Only the field is scored first." },
+    { "value": "−{n:24-41}%", "label": "Modeled paid TA grading hours vs 2022", "detail": "Teaching assistantships paid for graduate school in stacks of grading. Software clears the stacks now, which also clears the stipend." },
+    { "value": "{n:16-27}%", "label": "Est. teachers holding a second job during the school year", "detail": "Teaching is safe from software. The second job that makes teaching affordable is not." },
+    { "value": "{n:52-69}%", "label": "Est. routine advising questions answered by a model", "detail": "Entry-level advising was deadlines, registration holds and prerequisites. A model answers those now, and it did not need a master's in student affairs." },
+    { "value": "{n:2-5} yrs", "label": "Est. years on the academic job market before a line", "detail": "The academic market runs once a year, with campus visits in winter and offers by spring. Every cycle you wait, a new cohort of {degree} PhDs files in behind you." },
+    { "value": "+{n:14-29}%", "label": "Modeled intro course section size vs 2022", "detail": "Software handles the grading and routine questions, so each intro section holds more students. The extra sections were where new instructors got hired." }
+  ],
+  "locked": [
+    "Districts still hiring first-year teachers, ranked",
+    "Subjects where a license still beats a model",
+    "{role} pay in {n:2028-2030}, by state",
+    "The {n:3-5} teaching tasks a model takes next",
+    "Your odds on the academic market, by cycle",
+    "Certifications that move you up the hiring list",
+    "Shortage subjects with signing bonuses, ranked",
+    "How long the substitute list takes, by district size",
+    "Adjunct-to-tenure odds for {degree} PhDs",
+    "Roles next to teaching that pay more, and how much",
+    "The certification code your application is missing",
+    "Where {degree} majors teach now, if they do",
+    "Districts that hire from {school}, ranked"
+  ],
+  "processing": [
+    "Grading {n:120-180} essays to find the ones a person wrote",
+    "Pricing a semester of student teaching at zero",
+    "Generating a year of lesson plans: {n:9-40} seconds",
+    "Calling the substitute list at 5:42 in the morning",
+    "Counting tenure-track lines: finished early",
+    "Assigning lunch duty to the newest hire",
+    "Simulating fourth period on the Friday before break",
+    "Comparing {role} pay to a summer job",
+    "Matching your teaching statement to {n:180-420} others",
+    "Checking which tasks need a license: fewer each year"
+  ]
+}

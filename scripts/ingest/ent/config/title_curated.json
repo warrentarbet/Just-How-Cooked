@@ -1,0 +1,17 @@
+{
+ "about": "Typed job titles whose filings and O*NET lists point at the wrong occupation for a general job seeker, each with the SOC 2018 code a hand check gives. titles_build.py adds each as authority evidence of weight 25 (source curated), so it is blended with whatever filing evidence the title has. None of these titles is a Census write-in of the held-out benchmark.",
+ "titles": {
+  "warehouse picker": "53-7065",
+  "warehouse order picker": "53-7065",
+  "order selector": "53-7065",
+  "self checkout attendant": "41-2011",
+  "self checkout cashier": "41-2011",
+  "self checkout host": "41-2011",
+  "associate advisor": "13-2052",
+  "associate financial advisor": "13-2052",
+  "associate wealth advisor": "13-2052",
+  "anesthesia technician": "29-2099",
+  "anesthesia technologist": "29-2099",
+  "registered client associate": "43-4011"
+ }
+}

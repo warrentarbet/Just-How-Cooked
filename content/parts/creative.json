@@ -1,0 +1,121 @@
+{
+  "base": 78,
+  "stats": [
+    {
+      "value": "{n:63-79}%",
+      "label": "Est. junior {role} work a model now drafts",
+      "detail": "Rough cuts, first drafts, thumbnails and comps were the first two years of {role} work. They are now the first ten seconds."
+    },
+    {
+      "value": "−{n:36-52}%",
+      "label": "Modeled assistant-level creative jobs vs 2022",
+      "detail": "Assistants logged footage, transcribed interviews and read the slush pile. Software does all three and has no plans to direct."
+    },
+    {
+      "value": "{n:420-1100}",
+      "label": "Est. applicants per creative staff opening",
+      "detail": "Creative openings always drew a crowd. Now everyone in the crowd has a portfolio, because a portfolio takes an afternoon."
+    },
+    {
+      "value": "{n:58-76}%",
+      "label": "Est. briefs that arrive with generated concepts",
+      "detail": "The client arrives with the idea, the layout and the tone already generated. {role} work starts at round two of revisions."
+    },
+    {
+      "value": "{n:71-88}%",
+      "label": "Est. public portfolios already in training data",
+      "detail": "Every {role} portfolio posted publicly to get noticed was studied closely. Not by the people hiring."
+    },
+    {
+      "value": "−{n:38-55}%",
+      "label": "Modeled freelance per-word and per-asset rates vs 2021",
+      "detail": "Clients now send the {role} brief with a generated draft and a smaller fee to polish it. The fee assumes the model did the work, because it did."
+    },
+    {
+      "value": "{n:44-61}%",
+      "label": "Est. narration and voiceover now synthetic",
+      "detail": "Corporate explainers, training modules and audiobooks were where voice work started. They now use a voice someone licensed once, in perpetuity, for a flat fee."
+    },
+    {
+      "value": "{n:14-27} mo",
+      "label": "Projected time to broadcast-grade generated video",
+      "detail": "Stills, voice and copy already cleared the bar. Video is the last format where entry-level {role} work still needs a crew."
+    },
+    {
+      "value": "{n:8-19} hrs",
+      "label": "Est. unpaid hours per creative test assignment",
+      "detail": "The test asks for finished {role} work, unpaid, to prove you can do the job. Some of the tests ship."
+    },
+    {
+      "value": "{n:3-6}:1",
+      "label": "Est. junior creative seats replaced per senior",
+      "detail": "The creative director still has a team. Most of it is a software license."
+    },
+    {
+      "value": "{n:3-5}.{n:1-9}×",
+      "label": "Est. deliverables per creative head vs 2022",
+      "detail": "Resizes, cutdowns, versions and alt copy used to fill a junior week. One {role} with a template clears them before lunch."
+    },
+    {
+      "value": "{n:11-23} mo",
+      "label": "Est. half-life of a studio technique taught in school",
+      "detail": "The technique your {degree} coursework spent a semester on is now a slider. The slider shipped free."
+    },
+    {
+      "value": "{n:1-3}.{n:1-9}%",
+      "label": "Est. reply rate on cold {role} pitches",
+      "detail": "Editors now treat every cold pitch as generated until proven otherwise. Nobody on staff has time to prove otherwise."
+    },
+    {
+      "value": "{n:58-74}%",
+      "label": "Est. {role} work now billed per project",
+      "detail": "Per-project {role} work pays on delivery, net sixty. Rent is due on the first."
+    },
+    {
+      "value": "{n:31-47}%",
+      "label": "Est. {role} postings mainly reviewing output",
+      "detail": "The {role} posting asks you to review, refine and approve. Nowhere does it ask you to make anything."
+    },
+    {
+      "value": "{n:61-78}%",
+      "label": "Est. recaps, briefs and rewrites now generated",
+      "detail": "Game recaps, earnings briefs and wire rewrites now publish without a byline. Readers have not noticed, and the publisher has."
+    },
+    {
+      "value": "−{n:12-26}%",
+      "label": "Modeled {degree} pay premium vs 2020",
+      "detail": "A degree in {degree} certified craft that took years to learn. The client brief now lists it under nice to have."
+    },
+    {
+      "value": "−{n:31-48}%",
+      "label": "Modeled stock image and music licensing income vs 2022",
+      "detail": "Stock work used to cover photographers and composers between real jobs. Between real jobs is now the whole calendar."
+    }
+  ],
+  "locked": [
+    "Staff vs freelance pay at {company}, modeled",
+    "Formats that still need a person, ranked",
+    "Freelance {role} rates in {n:2028-2030}, by format",
+    "The pieces in your portfolio a model already matches",
+    "Where {degree} majors land now, by title",
+    "Clients still paying day rates for a human, ranked",
+    "Your {role} tasks, ranked by time left",
+    "The {n:2-4} portfolio pieces costing you callbacks",
+    "Credits that still open doors, and for how long",
+    "The quarter staff {role} openings run out",
+    "Adjacent creative jobs that still pay a salary",
+    "What your rate card should say in {n:2027-2029}",
+    "Your rank among applicants from {school}"
+  ],
+  "processing": [
+    "Generating {n:40-90} portfolios in your style for comparison",
+    "Logging {n:60-200} hours of footage at {n:8-20}× speed",
+    "Reading the entire slush pile, finally",
+    "Pricing a first draft per word, then per prompt",
+    "Revising to client notes: round {n:7-14}",
+    "Counting {role} credits with a person attached",
+    "Subtracting exposure from compensation",
+    "Matching your portfolio to public training sets",
+    "Testing whether the voiceover needs a voice"
+  ]
+}

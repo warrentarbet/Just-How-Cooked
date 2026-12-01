@@ -1,0 +1,124 @@
+{
+  "base": 45,
+  "stats": [
+    {
+      "value": "{n:34-51}%",
+      "label": "Est. share of {role} calcs a model now runs",
+      "detail": "Hand calcs, drawing cleanup and the first pass at the spec now come from a model. It took everything except the stamp."
+    },
+    {
+      "value": "{n:4-6} yrs",
+      "label": "Est. supervised years between graduation and a stamp",
+      "detail": "The license still requires years of qualifying work under a licensed engineer. That engineer now supervises software, which does not count toward anyone's hours."
+    },
+    {
+      "value": "{n:31-48}%",
+      "label": "Est. {role} postings preferring a master's",
+      "detail": "The requirement still reads bachelor's in {degree}. The shortlist reads master's, plus an EIT certificate."
+    },
+    {
+      "value": "{n:2-4}",
+      "label": "Est. co-op terms expected of new {role} hires",
+      "detail": "Entry-level {role} hiring now asks for co-op terms on the resume. The employers asking are the ones who stopped offering them."
+    },
+    {
+      "value": "{n:120-330}",
+      "label": "Est. applicants per junior {role} requisition",
+      "detail": "Most of them list the same CAD software and a capstone. Several list your capstone; it was a team of five."
+    },
+    {
+      "value": "−{n:7-15}%",
+      "label": "Modeled real starting pay, {role}, vs 2019",
+      "detail": "The {role} offer letter shows the same number it showed in 2019. That is the decline."
+    },
+    {
+      "value": "{n:2028-2031}",
+      "label": "Projected year permit packages assemble themselves",
+      "detail": "Sheet indexes, spec sections and the response-to-comments letter are junior {role} work. Software learned them from a decade of approved sets."
+    },
+    {
+      "value": "{n:3-5}:1",
+      "label": "Est. drafters and EITs replaced per licensed senior",
+      "detail": "One licensed engineer with software now issues what a room of juniors drafted. The markups go straight back into the software, which does not take them personally."
+    },
+    {
+      "value": "{n:34-52}%",
+      "label": "Est. field inspections now flown by drone",
+      "detail": "The steel-toed boots stay in the truck. One licensed {role} signs the drone's report from a desk two counties away."
+    },
+    {
+      "value": "{n:2-4}.{n:1-9}×",
+      "label": "Est. design iterations per engineer-week vs 2020",
+      "detail": "Generative design returns hundreds of options overnight, and someone picks one. {role} work is now mostly picking, which needs fewer people than drawing."
+    },
+    {
+      "value": "−{n:19-34}%",
+      "label": "Modeled junior {role} requisitions vs 2022",
+      "detail": "{role} backlogs grew while junior requisitions fell. The gap is covered by seniors, software and unpaid Saturdays."
+    },
+    {
+      "value": "{n:18-33} mo",
+      "label": "Est. half-life of the CAD version you learned",
+      "detail": "The CAD package taught in {degree} courses shipped two major releases before you graduated. Your resume names the old one."
+    },
+    {
+      "value": "{n:31-48}%",
+      "label": "Est. junior billable hours bid as software",
+      "detail": "Projects are bid by billable hours, and clients compare bids. The firm that bid junior {role} hours lost to the one that bid software."
+    },
+    {
+      "value": "{n:3-8}%",
+      "label": "Est. callback rate, {role} career fair resumes",
+      "detail": "You stood in line at the career fair, handed over a printed resume and were told to apply online. Online is where software reads it first."
+    },
+    {
+      "value": "{n:38-57}%",
+      "label": "Est. {role} postings listing generative design",
+      "detail": "The {role} posting wants experience directing the software that generates the design. Your capstone proves you can design without it, which is not on the list."
+    },
+    {
+      "value": "{n:21-38}%",
+      "label": "Est. peak {role} work staffed by contract",
+      "detail": "Peak {role} work now goes to contract engineers billed by the week. The contractor badge comes with an expiration date."
+    },
+    {
+      "value": "{n:17-32}%",
+      "label": "Est. {role} postings that are really sales",
+      "detail": "The title says Applications Engineer. The job has a quota, a company car and occasional engineering."
+    },
+    {
+      "value": "{n:12-24}%",
+      "label": "Est. {role} applicants from software jobs",
+      "detail": "Software engineers displaced by their own tools are moving toward hardware, which changes slower. Your {role} posting added scripting the same quarter they arrived."
+    },
+    {
+      "value": "{n:57-74}%",
+      "label": "Est. firms with a model checking plans for code",
+      "detail": "Plan checks used to take a junior {role} a week with the code book open. In the review software, the code book is a button."
+    }
+  ],
+  "locked": [
+    "Disciplines where the stamp still needs a junior",
+    "The year {role} drafting needs no person",
+    "Firms still running co-op programs, by region",
+    "Your odds at {company} without a co-op",
+    "The {n:3-5} {role} tasks software reaches last",
+    "What a stamp is worth in {n:2028-2030}",
+    "{role} jobs that still require a hard hat",
+    "Hand-calc skills that still get you hired, ranked",
+    "Sectors where {role} hiring still grows",
+    "Career fair booths that still collect paper",
+    "Applications engineer offers, ranked by quota",
+    "Hours to licensure for {role}, by state"
+  ],
+  "processing": [
+    "Running your capstone through generative design",
+    "Counting junior billable hours in this year's bids",
+    "Checking for a stamp: held by someone else",
+    "Feeding {n:40-120} markups back to the software",
+    "Checking hand calcs against the solver: solver first",
+    "Inspecting {n:12-40} bridges by drone, no boots required",
+    "Estimating years under a licensed engineer",
+    "Generating {n:300-900} brackets overnight, keeping one"
+  ]
+}

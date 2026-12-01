@@ -1,0 +1,325 @@
+{
+ "note": "The New York Fed groups ACS field-of-degree codes (FOD1P) into 73 majors and does not publish the grouping. This grouping was solved for: with it, unemployment of recent graduates tabulated from the ACS 2024 1-year PUMS equals the New York Fed published rate for every one of the 73 majors to three decimals (s12_acs_pums.py verifies this on every run).",
+ "majors": {
+  "Agriculture": [
+   "1100",
+   "1101",
+   "1199"
+  ],
+  "Animal and Plant Sciences": [
+   "1103",
+   "1104",
+   "1105",
+   "1106",
+   "1107"
+  ],
+  "Environmental Studies": [
+   "1301",
+   "1302",
+   "1303"
+  ],
+  "Architecture": [
+   "1401"
+  ],
+  "Ethnic Studies": [
+   "1501"
+  ],
+  "Communications": [
+   "1901"
+  ],
+  "Journalism": [
+   "1902"
+  ],
+  "Mass Media": [
+   "1903"
+  ],
+  "Advertising and Public Relations": [
+   "1904"
+  ],
+  "Miscellaneous Technologies": [
+   "2001",
+   "3801",
+   "5102",
+   "5701",
+   "5901"
+  ],
+  "Information Systems & Management": [
+   "2100",
+   "2106",
+   "2107"
+  ],
+  "Computer Science": [
+   "2101",
+   "2102",
+   "2105"
+  ],
+  "Leisure and Hospitality": [
+   "2201",
+   "4101"
+  ],
+  "General Education": [
+   "2300"
+  ],
+  "Early Childhood Education": [
+   "2307"
+  ],
+  "Elementary Education": [
+   "2304"
+  ],
+  "Secondary Education": [
+   "2305",
+   "2306",
+   "2308",
+   "2309",
+   "2311",
+   "2313",
+   "2314"
+  ],
+  "Special Education": [
+   "2310"
+  ],
+  "Miscellaneous Education": [
+   "2301",
+   "2303",
+   "2312",
+   "2399",
+   "3501"
+  ],
+  "General Engineering": [
+   "2400"
+  ],
+  "Aerospace Engineering": [
+   "2401"
+  ],
+  "Chemical Engineering": [
+   "2405"
+  ],
+  "Civil Engineering": [
+   "2406"
+  ],
+  "Computer Engineering": [
+   "2407"
+  ],
+  "Electrical Engineering": [
+   "2408"
+  ],
+  "Industrial Engineering": [
+   "2412"
+  ],
+  "Mechanical Engineering": [
+   "2414"
+  ],
+  "Miscellaneous Engineering": [
+   "2402",
+   "2403",
+   "2404",
+   "2409",
+   "2410",
+   "2411",
+   "2413",
+   "2415",
+   "2416",
+   "2417",
+   "2418",
+   "2419",
+   "2499"
+  ],
+  "Engineering Technologies": [
+   "2500",
+   "2501",
+   "2502",
+   "2503",
+   "2504",
+   "2599"
+  ],
+  "Foreign Language": [
+   "2601",
+   "2602",
+   "2603"
+  ],
+  "Family and Consumer Sciences": [
+   "2901"
+  ],
+  "Public Policy and Law": [
+   "3202",
+   "5401",
+   "5402"
+  ],
+  "English Language": [
+   "3301",
+   "3302"
+  ],
+  "Liberal Arts": [
+   "3401",
+   "3402"
+  ],
+  "Biology": [
+   "3600",
+   "3603",
+   "3606"
+  ],
+  "Biochemistry": [
+   "3601"
+  ],
+  "Miscellaneous Biological Science": [
+   "3602",
+   "3604",
+   "3605",
+   "3607",
+   "3608",
+   "3609",
+   "3611",
+   "3699"
+  ],
+  "Mathematics": [
+   "3700",
+   "3701",
+   "3702"
+  ],
+  "Interdisciplinary Studies": [
+   "4000",
+   "4001",
+   "4005",
+   "4006",
+   "4007",
+   "5098"
+  ],
+  "International Affairs": [
+   "5505",
+   "6210"
+  ],
+  "Nutrition Sciences": [
+   "4002"
+  ],
+  "Philosophy": [
+   "4801"
+  ],
+  "Theology and Religion": [
+   "4901"
+  ],
+  "Miscellaneous Physical Sciences": [
+   "5000",
+   "5001",
+   "5002",
+   "5005",
+   "5006",
+   "5008"
+  ],
+  "Physics": [
+   "5007"
+  ],
+  "Earth Sciences": [
+   "5004"
+  ],
+  "Chemistry": [
+   "5003"
+  ],
+  "Psychology": [
+   "5200",
+   "5201",
+   "5202",
+   "5203",
+   "5205",
+   "5206",
+   "5299"
+  ],
+  "Criminal Justice": [
+   "5301",
+   "5503"
+  ],
+  "Social Services": [
+   "5403",
+   "5404"
+  ],
+  "General Social Sciences": [
+   "5500",
+   "5599"
+  ],
+  "Economics": [
+   "1102",
+   "5501",
+   "6205"
+  ],
+  "Anthropology": [
+   "5502"
+  ],
+  "Geography": [
+   "5504"
+  ],
+  "Political Science": [
+   "5506"
+  ],
+  "Sociology": [
+   "5507"
+  ],
+  "Construction Services": [
+   "5601"
+  ],
+  "Fine Arts": [
+   "6000",
+   "6003",
+   "6005",
+   "6007",
+   "6099"
+  ],
+  "Performing Arts": [
+   "6001",
+   "6002"
+  ],
+  "Commercial Art & Graphic Design": [
+   "6004"
+  ],
+  "Art History": [
+   "6006"
+  ],
+  "Health Services": [
+   "6100",
+   "6102",
+   "6103",
+   "6104",
+   "6106",
+   "6110",
+   "6199"
+  ],
+  "Treatment Therapy": [
+   "6109"
+  ],
+  "Medical Technicians": [
+   "6105"
+  ],
+  "Nursing": [
+   "6107"
+  ],
+  "Pharmacy": [
+   "6108"
+  ],
+  "General Business": [
+   "6200"
+  ],
+  "Accounting": [
+   "6201"
+  ],
+  "Business Analytics": [
+   "4009",
+   "6202",
+   "6204",
+   "6212"
+  ],
+  "Business Management": [
+   "6203",
+   "6209",
+   "6211",
+   "6299"
+  ],
+  "Marketing": [
+   "6206"
+  ],
+  "Finance": [
+   "6207"
+  ],
+  "History": [
+   "6402",
+   "6403"
+  ]
+ }
+}

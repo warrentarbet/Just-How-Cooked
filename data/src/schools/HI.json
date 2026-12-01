@@ -1,0 +1,83 @@
+{
+  "state": "HI",
+  "edits": [
+    { "id": 141574, "aliases": ["UH Manoa", "UHM", "UH", "Manoa", "University of Hawaii", "Shidler College of Business", "Richardson School of Law", "John A. Burns School of Medicine", "JABSOM", "Hawaii", "William S. Richardson School of Law", "UH Law", "Myron B. Thompson School of Social Work", "SOEST", "School of Ocean and Earth Science and Technology", "CTAHR", "College of Tropical Agriculture and Human Resources", "College of Tropical Agriculture and Human Resilience", "Thompson School of Social Work and Public Health"] },
+    { "id": 141644, "aliases": ["HPU", "Hawaii Pacific", "Hawaii Loa College"] },
+    { "id": 141811, "aliases": ["Leeward CC", "Leeward", "LeeCC", "LCC"] },
+    { "id": 141796, "aliases": ["Kapiolani CC", "KapCC", "KCC", "Kapiolani"] },
+    { "id": 141565, "aliases": ["UH Hilo", "UHH", "Hilo", "Daniel K. Inouye College of Pharmacy", "DKICP", "UH Hilo Pharmacy"] },
+    { "id": 141981, "aliases": ["UH West Oahu", "UHWO", "West Oahu"] },
+    { "id": 230047, "aliases": ["BYUH", "BYU-Hawaii", "BYU Hawaii", "BYU"] },
+    { "id": 141486, "aliases": ["Chaminade", "CUH", "Chaminade University"] },
+    { "id": 141680, "aliases": ["Honolulu CC", "HonCC", "HCC"] },
+    { "id": 141839, "aliases": ["UH Maui College", "UHMC", "Maui College", "Maui Community College"] },
+    { "id": 383190, "aliases": ["Hawaii CC", "HawCC"] },
+    { "id": 141990, "aliases": ["Windward CC", "WinCC", "WCC", "Windward"] },
+    { "id": 141802, "aliases": ["Kauai CC", "KauCC", "KCC"] },
+    { "id": 497657, "aliases": ["HTIC"] },
+    { "id": 457484, "aliases": ["PRCU", "Pacific Rim Christian College"] },
+    { "id": 420042, "keep": false },
+    { "id": 444699, "aliases": ["ICAOM"] }
+  ],
+  "add": [],
+  "programEdits": [
+    {
+      "id": 141574,
+      "add": [["Animation", "B"], ["Cinematic Arts", "B"], ["Hospitality Management", "B"], ["Tourism Management", "B"], ["Transportation Management", "B"], ["Peace Studies", "B"], ["Linguistics", "B"], ["Art History", "B"]],
+      "rename": [["09.0101", "Communicology"], ["10.0304", "Creative Media"], ["52.0903", "Travel Industry Management"], ["05.0202", "Hawaiian Studies"], ["05.0109", "Pacific Islands Studies"], ["05.0299", "Ethnic Studies"], ["05.0207", "Women, Gender, and Sexuality Studies"], ["19.0707", "Human Development and Family Science"], ["19.0901", "Fashion Design and Merchandising"], ["31.0505", "Health and Exercise Science"], ["26.1201", "Molecular Biosciences and Biotechnology"], ["26.0406", "Molecular Cell Biology"], ["14.0301", "Biological Engineering"], ["30.4401", "Geography and Environment"], ["11.0101", "Information and Computer Sciences"], ["13.1401", "Second Language Studies"], ["03.0201", "Natural Resources and Environmental Management"], ["01.1299", "Tropical Plant and Soil Sciences"], ["09.9999", "Communication and Information Sciences"], ["13.1299", "Teaching"]]
+    },
+    {
+      "id": 141644,
+      "add": [["Global Business", "B"], ["Creative Writing and Literary Arts", "B"], ["Artificial Intelligence", "M"], ["Business Analytics", "M"], ["Medical Science", "M"], ["Clinical Psychology", "M"], ["Business", "A"], ["Criminal Justice", "A"], ["Criminal Justice", "B"], ["Educational Leadership", "M"], ["Psychology", "M"], ["Business Administration", "D"]],
+      "remove": [["52.0201", "A"], ["43.0103", "A"], ["43.0103", "B"], ["52.1002", "M"], ["52.1299", "M"]],
+      "rename": [["54.0108", "Diplomacy and Military Studies"], ["45.0902", "Diplomacy and Global Security"], ["09.0100", "Communication Studies and Practices"], ["50.0102", "Cinematic Multimedia Arts"], ["03.0205", "Marine Affairs"], ["14.4501", "Biotechnology Engineering"], ["09.0702", "Strategic Communication"], ["50.0701", "Arts and Markets"], ["51.9999", "Health Professions"], ["52.0213", "Supervisory Leadership"], ["30.9999", "Individualized Major"], ["52.1301", "Business Analytics"]]
+    },
+    {
+      "id": 141565,
+      "add": [["Pharmaceutical Sciences", "B"], ["Data Science", "B"]],
+      "remove": [["51.2001", "B"]],
+      "rename": [["26.1302", "Marine Science"], ["49.0102", "Aeronautical Sciences"], ["05.0202", "Hawaiian Studies"], ["31.0505", "Kinesiology and Exercise Sciences"]]
+    },
+    {
+      "id": 230047,
+      "rename": [["30.2301", "Intercultural Peacebuilding"], ["05.0109", "Pacific Island Studies"], ["52.0201", "Business Management"], ["52.0901", "Hospitality and Tourism Management"], ["13.1401", "TESOL"]]
+    },
+    {
+      "id": 141486,
+      "add": [["Data Science", "B"], ["Applied Arts and Digital Media", "B"], ["Marine and Oceanic Sustainability", "B"], ["Nutrition", "B"], ["Public Health", "B"], ["Sport and Event Management", "B"], ["Strategic Marketing", "B"], ["Ethics and Leadership", "B"], ["Environmental Science", "B"], ["Chemistry", "B"], ["Nursing", "M"], ["Teaching", "M"], ["Writing", "M"], ["Marriage and Family Therapy", "M"], ["Marriage and Family Therapy", "D"], ["Social Work", "D"], ["Organizational Leadership", "D"], ["Educational Psychology", "D"]],
+      "rename": [["43.0104", "Criminology and Criminal Justice"], ["43.0406", "Forensic Sciences"], ["50.0408", "Environmental and Interior Design"], ["43.0103", "Criminal Justice Studies"]]
+    },
+    {
+      "id": 141796,
+      "add": [["Culinary Arts", "A"], ["Baking and Pastry Arts", "A"], ["Radiologic Technology", "A"], ["Accounting", "A"], ["Second Language Teaching", "A"]],
+      "remove": [["12.0500", "A"], ["51.0907", "A"], ["52.0302", "A"]],
+      "rename": [["05.0202", "Hawaiian Studies"], ["10.0399", "New Media Arts"]]
+    },
+    {
+      "id": 141981,
+      "add": [["Cybersecurity", "B"]],
+      "remove": [["43.0403", "B"]],
+      "rename": [["10.0304", "Creative Media"], ["30.9999", "Applied Science"]]
+    },
+    {
+      "id": 141802,
+      "rename": [["05.0202", "Hawaiian Studies"]]
+    },
+    {
+      "id": 141811,
+      "rename": [["05.0202", "Hawaiian Studies"]]
+    },
+    {
+      "id": 141839,
+      "rename": [["05.0202", "Hawaiian Studies"]]
+    },
+    {
+      "id": 141990,
+      "rename": [["05.0202", "Hawaiian Studies"]]
+    },
+    {
+      "id": 383190,
+      "rename": [["05.0202", "Hawaiian Studies"]]
+    }
+  ]
+}

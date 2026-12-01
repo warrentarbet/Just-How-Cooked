@@ -1,0 +1,118 @@
+{
+  "base": 31,
+  "stats": [
+    {
+      "value": "{n:16-31}%",
+      "label": "Est. share of {role} work a model can do",
+      "detail": "A model can take the order and answer the question about closing time. It cannot carry anything, which is most of the job."
+    },
+    {
+      "value": "{n:38-55}%",
+      "label": "Est. orders placed without speaking to a person",
+      "detail": "Kiosks, apps and the QR code on the table took the ordering. Upselling is automatic now, and it never forgets to offer the large."
+    },
+    {
+      "value": "−{n:22-38}%",
+      "label": "Modeled cashier hours per store vs 2019",
+      "detail": "Self-checkout did not remove the cashier. It assigned one to watch six machines and approve the alcohol."
+    },
+    {
+      "value": "{n:14-29}%",
+      "label": "Est. new {role} applicants from office jobs",
+      "detail": "Service work is hard to automate, so it absorbs whoever software displaced elsewhere. Your competition for the weekend shift has a master's degree."
+    },
+    {
+      "value": "−{n:3-9}%",
+      "label": "Modeled real entry-level hourly pay vs 2023",
+      "detail": "More applicants for the same {role} shifts kept the base rate flat. The raise was delegated to the tip screen."
+    },
+    {
+      "value": "−{n:24-41}%",
+      "label": "Modeled cost of a general-purpose service robot vs 2023",
+      "detail": "In hospitality, spills, stairs and crowded floors still defeat the machines. The machines keep getting cheaper while they practice."
+    },
+    {
+      "value": "{n:61-79}%",
+      "label": "Est. shifts now assigned by scheduling software",
+      "detail": "The software does not replace {role} staff. It schedules them for the close and the next open, eight hours apart."
+    },
+    {
+      "value": "{n:3-6} days",
+      "label": "Est. notice before the weekly schedule posts",
+      "detail": "{role} work is safe for years. The schedule is safe until Thursday."
+    },
+    {
+      "value": "{n:30-80}",
+      "label": "Est. applicants per weekday daytime opening",
+      "detail": "Nights, weekends and holidays are wide open. The {role} shifts that fit around a life are spoken for."
+    },
+    {
+      "value": "{n:52-71}%",
+      "label": "Est. entry-level service postings asking for experience",
+      "detail": "Front-line {role} postings now ask for a year of experience. With this many applicants, a posting can ask for anything."
+    },
+    {
+      "value": "{n:31-48}%",
+      "label": "Est. hotel check-ins with no front desk contact",
+      "detail": "Mobile check-in and digital keys took the front desk transaction. The front desk is now staffed for exceptions, and staffed as if exceptions are rare."
+    },
+    {
+      "value": "−{n:14-26}%",
+      "label": "Modeled room attendant hours vs 2019",
+      "detail": "Guests skip daily cleaning for loyalty points. The points cost the guest nothing, and the hours come out of housekeeping."
+    },
+    {
+      "value": "{n:72-88}%",
+      "label": "Est. reservations booked without a phone call",
+      "detail": "The host stand used to answer the phone and keep the book. The book is an app now, and the host apologizes on its behalf."
+    },
+    {
+      "value": "{n:18-34}%",
+      "label": "Est. drive-thru orders taken by a voice model",
+      "detail": "Taking orders on a headset was the classic first job. The voice in the speaker never needed a first job."
+    },
+    {
+      "value": "{n:19-36}%",
+      "label": "Est. store inventory counts done by scanning machines",
+      "detail": "The overnight count was the quiet shift in retail. The machine took the count and left the pallets."
+    },
+    {
+      "value": "+{n:4-11}%",
+      "label": "Modeled pay premium for a degree in {degree}",
+      "detail": "A degree in {degree} gets you into the manager-in-training program. Training starts on the closing shift, next to someone without one."
+    },
+    {
+      "value": "−{n:14-29}%",
+      "label": "Modeled holiday retail hires vs 2019",
+      "detail": "The holiday hire was the first line on a lot of resumes. Self-checkout and a scheduling model now cover December."
+    },
+    {
+      "value": "{n:12-24}%",
+      "label": "Est. event and banquet shifts filled through apps",
+      "detail": "Banquet and event staff now book by the shift through an app. The shift ends, and so does the job, every night."
+    }
+  ],
+  "locked": [
+    "Shifts with the fewest applicants, by daypart",
+    "The {n:3-5} service tasks a machine takes next",
+    "What {role} pays after tips in {n:2028-2030}",
+    "Full-time schedule odds at {company}",
+    "How fast service robots learn stairs, by year",
+    "Where the office crowd applies next, by city",
+    "Roles near {role} that come with benefits",
+    "Shift lead to manager timelines, by employer size",
+    "Certificates that raise hourly pay, ranked",
+    "Tip income after the screen, modeled by region",
+    "Stores where the register outlasts the kiosk"
+  ],
+  "processing": [
+    "Counting kiosks per remaining cashier",
+    "Scheduling a close and the next open: approved",
+    "Checking whether the job involves stairs: it does",
+    "Routing {n:40-90} kiosk complaints to a person",
+    "Simulating a Saturday rush {n:2-4} people short",
+    "Confirming the model cannot carry a tray",
+    "Presenting the tip screen: 18%, 22%, 25%",
+    "Posting next week's schedule on Thursday night"
+  ]
+}

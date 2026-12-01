@@ -1,0 +1,113 @@
+{
+  "base": 71,
+  "stats": [
+    {
+      "value": "{n:58-76}%",
+      "label": "Est. first-draft {role} slides made by a model",
+      "detail": "The first draft of the deck now comes from a model. It already has action titles, which took the last intern class all summer."
+    },
+    {
+      "value": "−{n:29-44}%",
+      "label": "Modeled undergrad {role} offers vs 2021",
+      "detail": "The pyramid needed a wide base of analysts to hold up the partners. The partners found a cheaper base."
+    },
+    {
+      "value": "{n:300-750}",
+      "label": "Est. applicants per undergrad {role} offer",
+      "detail": "Each of them can size the market for anything in two minutes. None of them sized this one."
+    },
+    {
+      "value": "{n:77-93}%",
+      "label": "Est. expert call notes now written by a model",
+      "detail": "Expert call notes now write themselves during the call. The industry knowledge in them belongs to the deck, not to anyone on the {role} team."
+    },
+    {
+      "value": "{n:4-9} min",
+      "label": "Est. time for a model to build a competitor benchmark",
+      "detail": "A forty-company benchmark used to take {role} hires a week of annual reports and footnotes. The week was billed to the client, and the client noticed."
+    },
+    {
+      "value": "{n:44-63}%",
+      "label": "Est. clients drafting their own research with a model",
+      "detail": "Clients used to hire a team to spend six weeks learning their industry. They now arrive with the model's version and ask for a second opinion."
+    },
+    {
+      "value": "−{n:22-39}%",
+      "label": "Modeled junior consultant client-site days vs 2019",
+      "detail": "Showing up at the client site was the one part of {role} work a model cannot do. Clients have stopped requiring it."
+    },
+    {
+      "value": "{n:31-48}%",
+      "label": "Est. analyst class promoted within three years",
+      "detail": "Up or out still applies to {role} hires. The software took most of the up."
+    },
+    {
+      "value": "{n:89-97}%",
+      "label": "Est. case interviews a model would pass today",
+      "detail": "Profitability, market entry, M&A. The model memorized the same frameworks from the same case books."
+    },
+    {
+      "value": "{n:2-4}.{n:1-9}×",
+      "label": "Est. slides per consultant-week vs 2022",
+      "detail": "The decks got longer because pages got cheap. The appendix grew by roughly one analyst class."
+    },
+    {
+      "value": "{n:3-5} hrs",
+      "label": "Est. hours cut from an overnight deck turn",
+      "detail": "The 2 a.m. deck now ships before midnight. The hours saved had a name on the staffing sheet."
+    },
+    {
+      "value": "{n:7-15} wks",
+      "label": "Est. unstaffed weeks per year, junior {role}",
+      "detail": "Time between projects is called the beach. Long enough on the beach, and it becomes the exit."
+    },
+    {
+      "value": "{n:44-61}%",
+      "label": "Est. strategy roles reserved for MBA hires",
+      "detail": "The analyst seat was the way into strategy without an MBA. That door is narrowing, and the other one costs two years and a six-figure loan."
+    },
+    {
+      "value": "{n:51-69}%",
+      "label": "Est. {role} postings wanting model fluency",
+      "detail": "The posting wants someone who can steer a model through a deck. The firm already has that person; it is the manager."
+    },
+    {
+      "value": "{n:62-81}%",
+      "label": "Est. weekly status decks generated from trackers",
+      "detail": "The weekly status deck kept junior {role} hires billable for years. It now writes itself from the tracker and has no utilization target."
+    },
+    {
+      "value": "{n:38-57}%",
+      "label": "Est. strategy engagements sold at a fixed fee",
+      "detail": "A fixed fee pays for the answer, not the hours. Junior {role} hours are now a cost, where they used to be revenue."
+    },
+    {
+      "value": "{n:24-41}%",
+      "label": "Est. {role} postings tied to AI transformation",
+      "detail": "The fastest-growing practice sells AI transformation to clients. The first transformation it sold was its own analyst class."
+    }
+  ],
+  "locked": [
+    "The pyramid at firms like {company}, redrawn",
+    "Your final-round odds, by firm size",
+    "Practice areas still buying junior hours, ranked",
+    "The slides a model drafts next, in order",
+    "Exits from {role} that still pay, ranked",
+    "MBA or no MBA: associate math to {n:2029-2031}",
+    "The last undergrad analyst class, by year",
+    "Modeled weeks on the beach before the exit talk",
+    "{role} work a model still gets wrong",
+    "Alumni from {school} still being staffed",
+    "Practices hiring {degree} majors, ranked"
+  ],
+  "processing": [
+    "Sizing the {role} market: smaller than pitched",
+    "Writing action titles for {n:30-80} slides",
+    "Rerunning the 2 a.m. deck: done by 11",
+    "Benchmarking {n:20-60} competitors in one pass",
+    "Searching the staffing sheet for {role} hires",
+    "Running the case interview on a model: offer extended",
+    "Estimating weeks on the beach",
+    "Moving {n:40-120} pages to the appendix"
+  ]
+}

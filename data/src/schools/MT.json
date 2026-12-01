@@ -1,0 +1,40 @@
+{
+  "state": "MT",
+  "edits": [
+    { "id": 180461, "aliases": ["MSU", "Montana State", "MSU Bozeman", "Montana State Bozeman", "Gallatin College", "Gallatin College MSU", "Jake Jabs College of Business", "MSU College of Nursing"] },
+    { "id": 180489, "name": "University of Montana", "aliases": ["UM", "UMontana", "UM Missoula", "University of Montana Missoula", "Missoula College", "Bitterroot College", "Blewett School of Law", "Montana Law", "UMT", "U of Montana", "Montana", "Alexander Blewett III School of Law"] },
+    { "id": 180179, "aliases": ["MSUB", "MSU Billings", "City College at MSU Billings", "Eastern Montana College"] },
+    { "id": 180692, "name": "University of Montana Western", "aliases": ["UM Western", "UMW", "Montana Western", "Western Montana College"] },
+    { "id": 180416, "aliases": ["Montana Tech", "Montana Tech of the University of Montana", "MTech", "Montana College of Mineral Science and Technology", "Montana School of Mines"] },
+    { "id": 180595, "aliases": ["RMC", "Rocky", "Rocky Mountain"] },
+    { "id": 180106, "aliases": ["Carroll"] },
+    { "id": 180258, "aliases": ["University of Great Falls", "UGF", "College of Great Falls", "UProvidence"] },
+    { "id": 180522, "aliases": ["MSU-Northern", "MSUN", "Northern Montana College"] },
+    { "id": 180197, "aliases": ["FVCC", "Flathead Valley CC"] },
+    { "id": 180249, "aliases": ["Great Falls College", "GFC MSU", "Great Falls College MSU", "MSU Great Falls"] },
+    { "id": 180276, "aliases": ["Helena College", "UM Helena", "University of Montana Helena", "Helena College of Technology"] },
+    { "id": 180647, "aliases": ["SKC"] },
+    { "id": 180373, "aliases": ["MCC", "Miles CC"] },
+    { "id": 180151, "aliases": ["DCC", "Dawson"] },
+    { "id": 180212, "aliases": ["FPCC"] },
+    { "id": 180081, "aliases": ["Highlands College", "Montana Tech Highlands College"] },
+    { "id": 180054, "aliases": ["BCC", "BFCC"] },
+    { "id": 180203, "aliases": ["ANC", "Fort Belknap College"] },
+    { "id": 180160, "aliases": ["CDKC", "Dull Knife Memorial College"] },
+    { "id": 366340, "aliases": ["SCC"] },
+    { "id": 180328, "aliases": ["LBHC"] }
+  ],
+  "add": [
+    { "name": "Rocky Vista University Montana College of Osteopathic Medicine", "city": "Billings", "aliases": ["RVU-MCOM", "RVU Montana", "Rocky Vista Montana", "Rocky Vista University Billings", "Montana College of Osteopathic Medicine"], "programs": [["Osteopathic Medicine", "D"], ["Medical Sciences", "M"]] },
+    { "name": "Touro College of Osteopathic Medicine-Montana", "city": "Great Falls", "aliases": ["TouroCOM Montana", "TouroCOM Great Falls", "Touro Great Falls", "Touro Montana"], "programs": [["Osteopathic Medicine", "D"]] }
+  ],
+  "programEdits": [
+    { "id": 180461, "add": [["Accounting", "B"], ["Management", "B"], ["Marketing", "B"], ["Biological Engineering", "B"], ["Financial Engineering", "B"], ["Human Development and Family Science", "B"], ["Community Health", "B"], ["Sustainable Food and Bioenergy Systems", "B"], ["Music Technology", "B"], ["Biochemistry", "B"], ["Mental Health Counseling", "M"], ["American Studies", "M"], ["American Studies", "D"], ["Graphic Design", "B"]], "rename": [["52.0101", "Business"], ["52.0899", "Finance"], ["26.0401", "Cell Biology and Neuroscience"], ["26.0503", "Microbiology"], ["50.0602", "Film and Photography"], ["04.0902", "Architecture"], ["40.0601", "Earth Sciences"], ["03.0601", "Fish and Wildlife Ecology and Management"], ["03.0104", "Environmental Sciences"], ["31.0505", "Kinesiology"], ["14.3501", "Industrial and Management Systems Engineering"]] },
+    { "id": 180489, "rename": [["03.0601", "Wildlife Biology"], ["03.0506", "Forestry"], ["03.0207", "Parks, Tourism, and Recreation Management"], ["09.0101", "Communication Studies"], ["50.0602", "Media Arts"], ["40.0601", "Geosciences"], ["51.2099", "Pharmaceutical Sciences and Drug Design"]], "add": [["Business Analytics", "M"], ["Data Science", "M"], ["Computer Science", "D"], ["Physician Assistant", "M"], ["Public Health", "B"], ["Special Education", "B"], ["Earth, Water, and Climate Science", "B"], ["Music Education", "B"], ["Music Education", "M"], ["Mental Health Counseling", "M"], ["Pharmaceutical Sciences", "B"], ["Entertainment, Events, and Sports Management", "B"]], "remove": [["51.2001", "B"]] },
+    { "id": 180179, "add": [["Accounting", "B"]], "rename": [["52.0101", "Business Administration"], ["50.1003", "Music Business"], ["09.0901", "Communication"]] },
+    { "id": 180416, "add": [["General Engineering", "B"], ["Professional and Technical Communication", "B"]], "rename": [["52.1299", "Business and Information Technology"], ["51.2206", "Safety, Health, and Industrial Hygiene"], ["14.3901", "Geological Engineering"], ["14.2101", "Mining Engineering"], ["14.2001", "Metallurgical and Materials Engineering"]] },
+    { "id": 180106, "rename": [["51.2313", "Anthrozoology"], ["51.2207", "Public Health"], ["09.0101", "Communication Studies"], ["26.0205", "Biochemistry/Molecular Biology"]] },
+    { "id": 180595, "add": [["Accounting", "M"]] },
+    { "id": 180197, "add": [["Web Development and Design", "A"], ["Medical Laboratory Technician", "A"]], "remove": [["51.1005", "A"]] }
+  ]
+}

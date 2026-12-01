@@ -1,0 +1,146 @@
+{
+  "brand": {
+    "name": "Just How Cooked",
+    "tagline": "Your odds of getting the job before the software does."
+  },
+  "steps": {
+    "company": {
+      "prompt": "Which company are you applying to this time?",
+      "placeholder": "Company name",
+      "hint": "Your first choice. Also everyone else's."
+    },
+    "role": {
+      "prompt": "Which role, assuming it still exists?",
+      "placeholder": "Job title",
+      "hint": "The title you want, not the one you will be offered."
+    },
+    "school": {
+      "prompt": "Which college are you still paying for?",
+      "placeholder": "College or university",
+      "hint": "Current students count. So does not finishing. There is a column for that."
+    },
+    "degree": {
+      "prompt": "What did you major in, exactly?",
+      "placeholder": "Major or program",
+      "hint": "The name on the transcript, not the one on your profile."
+    },
+    "gpa": {
+      "prompt": "Your GPA, unrounded.",
+      "placeholder": "0.00 to 4.00",
+      "hint": "Optional. Skipping it is also an answer."
+    },
+    "past": {
+      "prompt": "What else is on the resume?",
+      "placeholder": "Company, internship or venture",
+      "hint": "Up to six. The dropshipping store counts. Not in your favor."
+    }
+  },
+  "cta": {
+    "next": "Next",
+    "back": "Back",
+    "skip": "Skip",
+    "submit": "Run the numbers",
+    "again": "Try a different job"
+  },
+  "uncooked": {
+    "eyebrow": "Uncooked",
+    "title": "Instant SMS",
+    "pitch": "Your score moves every time AI does. Uncooked texts you the instant your position gets more cooked or less cooked, with the numbers behind the move.",
+    "price": {
+      "intro": "$1",
+      "introLabel": "first month",
+      "then": "then $10/mo"
+    },
+    "features": [
+      {
+        "title": "More cooked, less cooked",
+        "body": "A text the instant the score for your exact company and role moves, in either direction, with the reason attached."
+      },
+      {
+        "title": "Before the crowd",
+        "body": "Every time AI moves, you know first, with real data. Everyone else gets it later, as a headline written to be clicked."
+      },
+      {
+        "title": "Most cooked of the day",
+        "body": "Opt in to one text a day naming the single most cooked position in the market. Some days it will be yours."
+      },
+      {
+        "title": "Mass layoff notices",
+        "body": "Every mass layoff at any corporation: which jobs were cut, and how many people. Read it as a forecast."
+      }
+    ],
+    "form": {
+      "phonePlaceholder": "Mobile number",
+      "emailPlaceholder": "Email address",
+      "usePhone": "Use phone instead",
+      "useEmail": "Use email instead",
+      "submit": "Start for $1",
+      "fineprint": "$1 for the first month, then $10 a month. Cancel any time; it stops the texts, not the trend. Message and data rates may apply."
+    },
+    "done": {
+      "title": "Alert set",
+      "body": "You will hear from us the instant your number moves. At the current pace, that will not take long."
+    }
+  },
+  "landing": {
+    "prompt": "Pick a job to worry about.",
+    "hint": "The one you have or the one you want. The software has applied for both.",
+    "count": "questions",
+    "have": {
+      "label": "Employed",
+      "title": "The job you have",
+      "body": "Employed is not the same as safe.",
+      "turn": "It is the same as expensive.",
+      "cta": "See how long I have"
+    },
+    "want": {
+      "label": "Applying",
+      "title": "The job you want",
+      "body": "The posting is still up.",
+      "turn": "That is a statement about the posting.",
+      "cta": "See my odds"
+    }
+  },
+  "have": {
+    "tagline": "Your odds of keeping the job once the software learns it.",
+    "steps": {
+      "company": {
+        "prompt": "Where do you work, for now?",
+        "placeholder": "Employer",
+        "hint": "The name on your badge. Badges are returned on the last day.",
+        "label": "Employer"
+      },
+      "role": {
+        "prompt": "What is your title this quarter?",
+        "placeholder": "Job title",
+        "hint": "The title on the org chart. The org chart is the document being edited.",
+        "label": "Title"
+      },
+      "years": {
+        "prompt": "How many years have you been doing this?",
+        "placeholder": "Years",
+        "hint": "Whole years in this line of work. Experience helps. It also raises your price.",
+        "label": "Years"
+      },
+      "place": {
+        "prompt": "Where is the desk?",
+        "placeholder": "City or state",
+        "hint": "Optional. City or state. Blank means the national average, where nobody works.",
+        "label": "Location"
+      }
+    },
+    "cta": {
+      "submit": "Run the review",
+      "again": "Check your manager's job"
+    },
+    "runway": {
+      "range": "You probably have {low} to {high} {unit}.",
+      "single": "You probably have about {high} {unit}.",
+      "under": "You probably have under {high} {unit}.",
+      "out": "You have probably already run out of months.",
+      "month": "month",
+      "months": "months",
+      "years": "years"
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "state": "RI",
+  "edits": [
+    { "id": 217484, "aliases": ["URI", "Rhody", "Rhode Island", "U of RI", "University of RI", "URI Providence"] },
+    { "id": 217156, "aliases": ["Alpert Medical School", "Warren Alpert Medical School", "Brown School of Public Health"] },
+    { "id": 217518, "aliases": ["RWU", "Roger Williams College"] },
+    { "id": 217475, "aliases": ["CCRI", "Community College of RI", "CCRI Warwick", "CCRI Lincoln", "CCRI Providence", "CCRI Newport", "Rhode Island Junior College", "RIJC"] },
+    { "id": 217420, "aliases": ["RIC", "RI College"] },
+    { "id": 217235, "name": "Johnson & Wales University", "aliases": ["JWU", "J&W", "JWU Providence", "Johnson & Wales Providence"] },
+    { "id": 217402, "aliases": ["PC"] },
+    { "id": 217165, "aliases": ["Bryant College"] },
+    { "id": 217536, "aliases": ["Salve", "Salve Regina College"] },
+    { "id": 217305, "aliases": ["NEIT", "New England Tech"] },
+    { "id": 460349, "aliases": ["JWU Online"] }
+  ],
+  "add": [
+    { "name": "U.S. Naval War College", "city": "Newport", "aliases": ["Naval War College", "NWC", "USNWC"], "programs": [["National Security and Strategic Studies", "M"], ["Defense and Strategic Studies", "M"]] }
+  ],
+  "programEdits": [
+    {
+      "id": 217518,
+      "add": [["Chinese", "B"], ["Data Science", "B"], ["Entrepreneurship", "B"], ["Finance", "B"], ["Human Resource Management", "B"], ["Information Technology", "B"], ["Management", "B"], ["Music", "B"], ["Security Assurance Studies", "B"], ["Spanish", "B"], ["Sports Management", "B"], ["Sustainability Studies", "B"], ["Visual Arts", "B"], ["Italian", "B"], ["Educational Studies", "B"], ["Biotechnology", "M"], ["Real Estate", "M"], ["STEM Education", "M"], ["Mathematics Education", "M"], ["Business Analytics", "M"]],
+      "rename": [["22.9999", "Legal Studies"]]
+    },
+    {
+      "id": 217475,
+      "add": [["Electrical Engineering", "A"], ["Surgical Technology", "A"], ["Hospitality and Tourism Management", "A"], ["Criminal Justice", "A"], ["Cybersecurity", "A"], ["Early Childhood Education", "A"], ["Culinary Arts", "A"]]
+    },
+    {
+      "id": 217420,
+      "add": [["Artificial Intelligence", "B"], ["Behavioral Health Studies", "B"], ["Computer Information Systems", "B"], ["Justice Studies", "B"], ["Management", "B"], ["Medical Imaging", "B"], ["Modern Languages", "B"], ["Professional Studies", "B"]],
+      "rename": [["44.0702", "Youth Development"]]
+    },
+    {
+      "id": 217156,
+      "add": [["Gender and Sexuality Studies", "B"], ["Business, Entrepreneurship and Organizations", "B"], ["Applied Mathematics-Economics", "B"], ["Cognitive Neuroscience", "B"]],
+      "rename": [
+        ["45.0603", "Economics"],
+        ["45.0901", "International and Public Affairs"],
+        ["09.0102", "Modern Culture and Media"],
+        ["30.2701", "Health and Human Biology"],
+        ["23.1302", "Literary Arts"],
+        ["50.0701", "Visual Art"],
+        ["50.0703", "History of Art and Architecture"],
+        ["50.0501", "Theatre Arts and Performance Studies"],
+        ["05.0101", "Africana Studies"],
+        ["42.2704", "Psychology"],
+        ["11.0101", "Applied Mathematics-Computer Science"],
+        ["51.2208", "Public Health"],
+        ["40.0601", "Earth, Environmental and Planetary Sciences"]
+      ]
+    },
+    {
+      "id": 217484,
+      "add": [["Data Science", "B"], ["Cyber Security", "B"], ["Marine Affairs", "B"], ["Marine Affairs", "M"], ["Marine Affairs", "D"], ["Pharmaceutical Science", "B"], ["Business Studies", "B"], ["Global Business Management", "B"], ["Management", "B"], ["Public Health", "B"], ["Music Education", "B"], ["Music Therapy", "B"], ["Music Performance", "B"], ["Health and Physical Education", "B"], ["Global Language and Area Studies", "B"], ["Environmental Arts and Humanities", "B"]],
+      "rename": [
+        ["09.0101", "Communication Studies"],
+        ["51.0001", "Health Studies"],
+        ["19.0901", "Textiles, Fashion Merchandising and Design"],
+        ["50.0602", "Film Media"],
+        ["45.0401", "Criminology and Criminal Justice"],
+        ["03.0601", "Wildlife and Conservation Biology"],
+        ["23.1303", "Professional and Public Writing"],
+        ["52.1904", "Fashion Business"],
+        ["30.7102", "Business Analytics and Artificial Intelligence"],
+        ["40.0699", "Geology and Geological Oceanography"],
+        ["01.0699", "Plant Sciences"],
+        ["40.0899", "Physics and Physical Oceanography"],
+        ["45.0603", "Economics"],
+        ["09.0906", "Sports Media and Communication"],
+        ["11.0101", "Computer Science"],
+        ["31.0505", "Kinesiology"],
+        ["40.0607", "Oceanography"]
+      ]
+    },
+    {
+      "id": 217493,
+      "add": [["Interior Architecture", "B"], ["Interior Architecture", "M"], ["Landscape Architecture", "B"], ["Landscape Architecture", "M"], ["Glass", "B"], ["Glass", "M"]],
+      "rename": [
+        ["11.0803", "Graphic Design"],
+        ["30.0601", "Industrial Design"],
+        ["04.0902", "Architecture"],
+        ["19.0901", "Apparel Design"],
+        ["50.0699", "Film/Animation/Video"],
+        ["48.0702", "Furniture Design"],
+        ["50.0712", "Textiles"],
+        ["50.0713", "Jewelry and Metalsmithing"],
+        ["50.0711", "Ceramics"]
+      ]
+    },
+    {
+      "id": 217402,
+      "add": [["Management", "B"]],
+      "rename": [
+        ["51.0701", "Health Policy and Management"],
+        ["52.0301", "Accountancy"],
+        ["30.2001", "Global Studies"],
+        ["44.0201", "Public and Community Service Studies"]
+      ]
+    },
+    {
+      "id": 217165,
+      "add": [["Data Science", "B"]],
+      "rename": [
+        ["27.0304", "Actuarial Mathematics"],
+        ["27.0301", "Applied Mathematics and Statistics"],
+        ["52.1301", "Business Analytics"],
+        ["45.0603", "Economics"],
+        ["11.0103", "Computer Information Systems"],
+        ["52.0203", "Global Supply Chain Management"]
+      ]
+    },
+    {
+      "id": 217235,
+      "rename": [
+        ["12.0501", "Baking and Pastry Arts"],
+        ["12.0503", "Culinary Arts"],
+        ["12.0509", "Culinary Science"],
+        ["19.0505", "Food and Beverage Industry Management"],
+        ["31.0301", "Sports, Entertainment and Event Management"],
+        ["52.0901", "Hospitality Management"]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "state": "UT",
+  "edits": [
+    { "id": 433387, "aliases": ["WGU", "Western Governors"] },
+    { "id": 230737, "aliases": ["UVU", "Utah Valley", "Utah Valley State College", "UVSC"] },
+    { "id": 230764, "aliases": ["U of U", "UofU", "U of Utah", "The U", "Utah", "Eccles School of Business", "David Eccles School of Business"] },
+    { "id": 230038, "aliases": ["BYU", "Brigham Young", "BYU Provo", "BYU Marriott", "Marriott School of Business"] },
+    { "id": 230728, "aliases": ["USU", "Utah State", "Huntsman School of Business", "USU Eastern", "Utah State University Eastern", "College of Eastern Utah", "CEU", "USU Blanding"] },
+    { "id": 230782, "aliases": ["WSU", "Weber State", "Weber"] },
+    { "id": 230603, "aliases": ["SUU", "Southern Utah"] },
+    { "id": 230746, "aliases": ["SLCC", "Salt Lake CC"] },
+    { "id": 230171, "aliases": ["Utah Tech", "Dixie", "Dixie State", "Dixie State University", "Dixie State College", "Dixie College"] },
+    { "id": 230597, "aliases": ["Snow"] },
+    { "id": 447263, "aliases": ["Joyce University", "Joyce", "Ameritech College of Healthcare", "Ameritech College"] },
+    { "id": 444787, "aliases": ["Nightingale"] },
+    { "id": 475495, "aliases": ["Rocky Mountain University", "RMUoHP", "RMU"] },
+    { "id": 230418, "aliases": ["Ensign", "LDS Business College", "LDSBC"] },
+    { "id": 230807, "aliases": ["Westminster", "Westminster College Salt Lake City"] },
+    { "id": 445692, "aliases": ["Neumont", "Neumont University"] },
+    { "id": 448239, "name": "Utah College of Dental Hygiene", "aliases": ["UCDH"] },
+    { "id": 499307, "name": "Galen College of Nursing-Salt Lake City", "aliases": ["Galen College of Nursing", "Galen"] },
+    { "id": 230010, "keep": true, "aliases": ["Bridgerland", "BTECH", "Bridgerland Tech", "Bridgerland Applied Technology College", "BATC"] },
+    { "id": 230162, "keep": true, "aliases": ["Davis Tech", "DTC", "Davis Applied Technology College", "DATC"] },
+    { "id": 451583, "keep": true, "aliases": ["Dixie Tech", "Dixie Applied Technology College", "DXATC"] },
+    { "id": 448248, "keep": true, "aliases": ["MTECH", "Mountainland Tech", "Mountainland Applied Technology College", "MATC"] },
+    { "id": 230490, "keep": true, "aliases": ["OTECH", "Ogden-Weber Tech", "Ogden-Weber Tech College", "Ogden-Weber Applied Technology College", "OWATC"] },
+    { "id": 449816, "keep": true, "aliases": ["SWTech", "Southwest Tech", "Southwest Applied Technology College", "SWATC"] },
+    { "id": 475723, "keep": true, "aliases": ["Tooele Tech", "TTECH", "Tooele Applied Technology College", "TATC"] },
+    { "id": 230676, "keep": true, "aliases": ["UBTech", "Uintah Basin Tech", "Uintah Basin Applied Technology College", "UBATC"] }
+  ],
+  "add": [
+    { "name": "Noorda College of Osteopathic Medicine", "city": "Provo", "aliases": ["Noorda", "Noorda-COM", "NCOM"], "weight": 40, "programs": [["Osteopathic Medicine", "D"]] },
+    { "name": "Rocky Vista University Southern Utah", "city": "Ivins", "aliases": ["RVU Southern Utah", "RVU Utah", "RVUCOM-SU", "Rocky Vista Utah", "Rocky Vista University College of Osteopathic Medicine"], "weight": 45, "programs": [["Osteopathic Medicine", "D"], ["Biomedical Sciences", "M"]] },
+    { "name": "Roseman University of Health Sciences-South Jordan", "city": "South Jordan", "aliases": ["Roseman South Jordan", "Roseman Utah"], "weight": 50, "programs": [["Pharmacy", "D"], ["Dental Medicine", "D"], ["Nursing", "B"]] }
+  ],
+  "programEdits": [
+    {
+      "id": 433387,
+      "add": [["Computer Science", "M"], ["Software Engineering", "M"], ["Educational Studies", "B"]],
+      "rename": [
+        ["11.1003", "Cybersecurity and Information Assurance"],
+        ["11.1002", "Network Engineering and Security"],
+        ["11.0802", "Data Analytics"],
+        ["11.0201", "Software Development"],
+        ["14.0903", "Software Engineering"],
+        ["52.1206", "Information Technology Management"],
+        ["52.1201", "Information Technology Management"],
+        ["52.0201", "Business Administration"],
+        ["52.0213", "Management and Leadership"],
+        ["52.1001", "Human Resource Management"],
+        ["52.0203", "Supply Chain and Operations Management"],
+        ["51.0706", "Health Information Management"],
+        ["51.0701", "Healthcare Administration"],
+        ["51.3801", "Nursing"],
+        ["51.3802", "Nursing Leadership and Management"],
+        ["51.3805", "Family Nurse Practitioner"],
+        ["13.1401", "English Language Learning"]
+      ]
+    },
+    {
+      "id": 230764,
+      "add": [["Data Science", "B"], ["Quantitative Analysis of Markets and Organizations", "B"], ["Architecture", "M"], ["Artificial Intelligence", "B"], ["Diplomacy", "B"], ["Geographic Information Science", "B"], ["Health, Society, and Policy", "B"], ["Medical Humanities", "B"], ["Neuroscience", "B"], ["Operations and Supply Chain", "B"], ["Urban Ecology", "B"]],
+      "rename": [
+        ["42.2799", "Psychology"],
+        ["45.0603", "Economics"],
+        ["45.1001", "Political Science"],
+        ["26.0908", "Kinesiology"],
+        ["11.0204", "Games"],
+        ["11.0401", "Information Systems"],
+        ["11.0899", "Entertainment Arts and Engineering"],
+        ["30.3301", "Environmental and Sustainability Studies"],
+        ["05.0207", "Gender Studies"],
+        ["05.0299", "Ethnic Studies"],
+        ["50.0601", "Film and Media Arts"],
+        ["04.0902", "Architectural Studies"],
+        ["51.3801", "Nursing"],
+        ["45.0702", "Geography"],
+        ["31.0101", "Parks, Recreation, and Tourism"],
+        ["51.1005", "Medical Laboratory Science"],
+        ["14.0501", "Biomedical Engineering"],
+        ["14.1001", "Electrical Engineering"],
+        ["23.0101", "English"],
+        ["11.0201", "Software Development"],
+        ["22.0001", "Legal Studies"],
+        ["50.0499", "Graphic Design"],
+        ["40.0699", "Geoscience"],
+        ["23.1304", "Writing and Rhetoric Studies"],
+        ["11.0101", "Computer Science"]
+      ],
+      "remove": [
+        ["51.1101", "B"],
+        ["51.1102", "B"],
+        ["51.1103", "B"],
+        ["51.1105", "B"],
+        ["40.9999", "*"]
+      ]
+    },
+    {
+      "id": 230038,
+      "add": [["Strategic Management", "B"]],
+      "rename": [
+        ["42.2799", "Psychology"],
+        ["26.0908", "Exercise Science"],
+        ["31.0101", "Experience Design and Management"],
+        ["51.0204", "Communication Disorders"],
+        ["26.1399", "Biology"],
+        ["27.0599", "Statistics"],
+        ["27.0304", "Applied and Computational Mathematics"],
+        ["11.1099", "Information Systems"],
+        ["09.0102", "Communications"],
+        ["09.0499", "Journalism"],
+        ["09.0902", "Public Relations"],
+        ["09.1001", "Editing and Publishing"],
+        ["52.0201", "Business Administration"],
+        ["52.0203", "Global Supply Chain Management"],
+        ["52.0701", "Entrepreneurial Management"],
+        ["52.0301", "Accountancy"],
+        ["51.3801", "Nursing"],
+        ["26.0901", "Physiology and Developmental Biology"],
+        ["10.0304", "Animation"],
+        ["23.0101", "English"]
+      ]
+    },
+    {
+      "id": 230728,
+      "add": [["Aerospace Engineering", "B"], ["Information Systems", "B"], ["Wildlife Ecology and Management", "B"], ["Forestry", "B"], ["Veterinary Medicine", "D"]],
+      "rename": [
+        ["45.0603", "Economics"],
+        ["45.1001", "Political Science"],
+        ["11.0101", "Computer Science"],
+        ["51.0201", "Communicative Disorders and Deaf Education"],
+        ["31.0505", "Kinesiology"],
+        ["49.0101", "Aviation Technology"],
+        ["51.3801", "Nursing"],
+        ["04.0501", "Interior Design"],
+        ["13.0501", "Instructional Technology and Learning Sciences"],
+        ["11.0802", "Data Analytics"],
+        ["52.0201", "Business Administration"],
+        ["14.1001", "Electrical Engineering"],
+        ["23.0101", "English"]
+      ]
+    },
+    {
+      "id": 230737,
+      "add": [["Cybersecurity", "B"], ["Digital Media", "B"], ["Exercise Science", "B"], ["Behavioral Science", "B"]],
+      "rename": [
+        ["49.0102", "Aviation Science"],
+        ["43.0103", "Criminal Justice"],
+        ["45.0902", "National Security Studies"],
+        ["11.0401", "Information Systems"],
+        ["14.0903", "Software Engineering"],
+        ["30.9999", "Integrated Studies"],
+        ["51.3801", "Nursing"],
+        ["46.0412", "Construction Management"],
+        ["14.1001", "Electrical Engineering"],
+        ["23.0101", "English"]
+      ]
+    },
+    {
+      "id": 230807,
+      "add": [["Educational Studies", "B"], ["Community and Organizational Leadership", "M"], ["International Development and Service", "M"]],
+      "remove": [["40.0601", "B"], ["13.0101", "B"]],
+      "rename": [
+        ["42.2799", "Psychology"],
+        ["30.4401", "Environmental Studies"],
+        ["05.0107", "Spanish-Latin American Studies"],
+        ["43.0104", "Justice Studies"],
+        ["50.1001", "Arts Administration"],
+        ["11.0101", "Business Computer Information Systems"]
+      ]
+    },
+    {
+      "id": 230746,
+      "add": [["Advanced Manufacturing", "A"], ["Community Health", "A"], ["Geographic Information Systems", "A"], ["Outdoor Adventure, Parks, and Recreation", "A"]],
+      "rename": [["11.0101", "Computer Science"], ["46.0412", "Construction Management"], ["40.0601", "Earth and Environmental Science"]]
+    }
+  ]
+}

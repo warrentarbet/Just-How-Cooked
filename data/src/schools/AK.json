@@ -1,0 +1,132 @@
+{
+  "state": "AK",
+  "edits": [
+    { "id": 102553, "aliases": ["UAA", "UA Anchorage", "Alaska Anchorage", "Alaska", "Kenai Peninsula College", "KPC", "Kachemak Bay Campus", "Matanuska-Susitna College", "Mat-Su College", "MatSu College", "Kodiak College", "Prince William Sound College", "PWSC"] },
+    { "id": 102614, "aliases": ["UAF", "UA Fairbanks", "Alaska Fairbanks", "UAF Community and Technical College", "UAF CTC", "UAF Kuskokwim Campus", "UAF Bristol Bay Campus", "UAF Northwest Campus", "UAF Chukchi Campus", "UAF Interior Alaska Campus", "Alaska", "UAF College of Rural and Community Development", "CRCD"] },
+    { "id": 102632, "aliases": ["UAS", "UA Southeast", "Alaska Southeast", "UAS Juneau", "UAS Ketchikan", "UAS Sitka"] },
+    { "id": 102669, "aliases": ["APU", "Alaska Pacific"] },
+    { "id": 434584, "name": "Iḷisaġvik College", "aliases": ["Ilisagvik"] }
+  ],
+  "add": [],
+  "programEdits": [
+    {
+      "id": 102553,
+      "add": [
+        ["Health Sciences", "B"],
+        ["Nursing", "A"],
+        ["Criminology and Criminal Justice", "A"],
+        ["Paramedicine", "A"],
+        ["Surgical Technology", "A"],
+        ["Apprenticeship Technology", "A"],
+        ["Management", "B"],
+        ["Project Management", "B"],
+        ["Applied Technologies Leadership", "B"],
+        ["Artificial Intelligence, Data Science, and Engineering", "M"],
+        ["Clinical Health Services", "M"],
+        ["School Psychology", "M"],
+        ["Clinical-Community Psychology", "D"],
+        ["Pharmacy", "D"]
+      ],
+      "remove": [["41.9999", "B"], ["42.0101", "D"]],
+      "rename": [
+        ["43.0199", "Criminology and Criminal Justice"],
+        ["15.1102", "Geomatics"],
+        ["51.3801", "Nursing Science"],
+        ["51.1502", "Human Services"],
+        ["52.0203", "Global Logistics and Supply Chain Management"],
+        ["49.0101", "Aviation Technology"],
+        ["05.0202", "Alaska Native Studies"],
+        ["09.0401", "Journalism and Public Communications"],
+        ["16.0101", "Languages"],
+        ["30.0101", "Natural Sciences"],
+        ["14.0901", "Computer Systems Engineering"],
+        ["40.0601", "Geological Sciences"],
+        ["40.0699", "Applied Geological Sciences"],
+        ["52.9999", "General Business"],
+        ["19.0709", "Early Childhood Development"],
+        ["47.0302", "Diesel Power Technology"],
+        ["15.0404", "Industrial Process Instrumentation"],
+        ["15.0699", "Process Technology"],
+        ["31.0601", "Outdoor Leadership"],
+        ["13.1299", "Teaching and Learning"],
+        ["31.0505", "Kinesiology"]
+      ]
+    },
+    {
+      "id": 102614,
+      "add": [
+        ["Fisheries", "B"], ["Fisheries", "M"], ["Fisheries", "D"],
+        ["Fisheries and Marine Sciences", "B"],
+        ["Film and Performing Arts", "B"],
+        ["Tribal Governance", "B"],
+        ["Wildlife Ecology and Society", "B"],
+        ["Climate and Arctic Sustainability", "B"],
+        ["Yup'ik Language and Culture", "B"],
+        ["Applied Management", "B"],
+        ["Applied Arts and Sciences", "B"],
+        ["Clinical Mental Health Counseling", "M"],
+        ["One Health", "M"],
+        ["Marine Policy", "M"],
+        ["Drafting Technology", "A"],
+        ["Fire Science", "A"],
+        ["Apprenticeship Technologies", "A"]
+      ],
+      "rename": [
+        ["43.0302", "Homeland Security and Emergency Management"],
+        ["44.0201", "Rural Development"],
+        ["05.0199", "Arctic and Northern Studies"],
+        ["05.0202", "Alaska Native Studies"],
+        ["43.0199", "Justice"],
+        ["15.0699", "Process Technology"],
+        ["14.4801", "Energy Resource Engineering"],
+        ["44.0501", "Tribal Governance"],
+        ["51.1599", "Human Services"],
+        ["40.0599", "Environmental Chemistry"],
+        ["11.1006", "Information Technology Specialist"],
+        ["43.0103", "Justice Administration"],
+        ["47.0608", "Aviation Maintenance"]
+      ]
+    },
+    {
+      "id": 102632,
+      "rename": [
+        ["31.0101", "Outdoor Studies"],
+        ["05.0202", "Alaska Native Languages and Studies"]
+      ]
+    },
+    {
+      "id": 102669,
+      "add": [
+        ["Environmental Studies", "B"],
+        ["Community and Place-Based Education", "B"]
+      ],
+      "rename": [
+        ["31.0101", "Outdoor Studies"],
+        ["31.0601", "Outdoor and Environmental Education"],
+        ["51.9999", "Health Sciences"],
+        ["30.0101", "Marine and Environmental Sciences"],
+        ["51.2202", "Environmental Public Health"],
+        ["23.1302", "Creative and Professional Writing"],
+        ["05.0202", "Alaska Native Governance and Indigenous Studies"]
+      ]
+    },
+    {
+      "id": 434584,
+      "add": [
+        ["Elementary Education", "A"],
+        ["Early Childhood Education", "A"],
+        ["General Science", "A"]
+      ],
+      "remove": [["13.0203", "A"]],
+      "rename": [
+        ["51.0504", "Dental Health Therapy"],
+        ["44.0000", "Indigenous Human Services"],
+        ["11.1099", "Information Technology"],
+        ["05.0202", "Iñupiaq Studies"],
+        ["51.0000", "Allied Health"],
+        ["52.0302", "Accounting"],
+        ["46.0415", "Construction Technology"]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,424 @@
+{
+ "about": "Common public and health employers that no federal list names the way people type them, and aliases for employers of the site company index (an entry whose name is an index company only adds aliases to it). kind is one of the kinds of scripts/ingest/ent/employers_build.py; it decides the sector and the industry. No fact about an employer comes from this file.",
+ "employers": [
+  {
+   "name": "New York City Police Department",
+   "kind": "local_government",
+   "state": "NY",
+   "aliases": [
+    "NYPD",
+    "New York Police Department"
+   ]
+  },
+  {
+   "name": "Los Angeles Police Department",
+   "kind": "local_government",
+   "state": "CA",
+   "aliases": [
+    "LAPD"
+   ]
+  },
+  {
+   "name": "Chicago Police Department",
+   "kind": "local_government",
+   "state": "IL",
+   "aliases": []
+  },
+  {
+   "name": "New York City Fire Department",
+   "kind": "local_government",
+   "state": "NY",
+   "aliases": [
+    "FDNY",
+    "Fire Department of New York"
+   ]
+  },
+  {
+   "name": "Los Angeles Unified School District",
+   "kind": "school_district",
+   "state": "CA",
+   "aliases": [
+    "LAUSD",
+    "LA Unified"
+   ]
+  },
+  {
+   "name": "Chicago Public Schools",
+   "kind": "school_district",
+   "state": "IL",
+   "aliases": [
+    "City of Chicago School District 299"
+   ]
+  },
+  {
+   "name": "Miami-Dade County Public Schools",
+   "kind": "school_district",
+   "state": "FL",
+   "aliases": [
+    "MDCPS",
+    "Miami-Dade Schools",
+    "Dade County Public Schools"
+   ]
+  },
+  {
+   "name": "Broward County Public Schools",
+   "kind": "school_district",
+   "state": "FL",
+   "aliases": [
+    "BCPS"
+   ]
+  },
+  {
+   "name": "Hillsborough County Public Schools",
+   "kind": "school_district",
+   "state": "FL",
+   "aliases": [
+    "HCPS"
+   ]
+  },
+  {
+   "name": "Orange County Public Schools",
+   "kind": "school_district",
+   "state": "FL",
+   "aliases": [
+    "OCPS"
+   ]
+  },
+  {
+   "name": "School District of Lee County",
+   "kind": "school_district",
+   "state": "FL",
+   "aliases": [
+    "Lee County School District",
+    "Lee County Public Schools",
+    "Lee County Schools",
+    "Lee Schools"
+   ]
+  },
+  {
+   "name": "Collier County Public Schools",
+   "kind": "school_district",
+   "state": "FL",
+   "aliases": [
+    "CCPS",
+    "Collier County School District",
+    "Collier County Schools"
+   ]
+  },
+  {
+   "name": "Charlotte County Public Schools",
+   "kind": "school_district",
+   "state": "FL",
+   "aliases": [
+    "Charlotte County School District"
+   ]
+  },
+  {
+   "name": "Houston Independent School District",
+   "kind": "school_district",
+   "state": "TX",
+   "aliases": [
+    "Houston ISD",
+    "HISD"
+   ]
+  },
+  {
+   "name": "Dallas Independent School District",
+   "kind": "school_district",
+   "state": "TX",
+   "aliases": [
+    "Dallas ISD",
+    "DISD"
+   ]
+  },
+  {
+   "name": "Fairfax County Public Schools",
+   "kind": "school_district",
+   "state": "VA",
+   "aliases": [
+    "FCPS"
+   ]
+  },
+  {
+   "name": "Clark County School District",
+   "kind": "school_district",
+   "state": "NV",
+   "aliases": [
+    "CCSD"
+   ]
+  },
+  {
+   "name": "NCH",
+   "kind": "hospital",
+   "state": "FL",
+   "aliases": [
+    "NCH Healthcare System",
+    "Naples Community Hospital",
+    "Naples Comprehensive Health",
+    "NCH Baker Hospital",
+    "NCH North Naples Hospital"
+   ]
+  },
+  {
+   "name": "Lee Health",
+   "kind": "hospital",
+   "state": "FL",
+   "aliases": [
+    "Lee Memorial Health System",
+    "Lee Memorial Hospital",
+    "Gulf Coast Medical Center",
+    "HealthPark Medical Center",
+    "Cape Coral Hospital",
+    "Golisano Children's Hospital of Southwest Florida"
+   ]
+  },
+  {
+   "name": "Millennium Physician Group",
+   "kind": "health",
+   "state": "FL",
+   "aliases": []
+  },
+  {
+   "name": "Hope Healthcare",
+   "kind": "health",
+   "state": "FL",
+   "aliases": [
+    "Hope Hospice"
+   ]
+  },
+  {
+   "name": "Sarasota Memorial Health Care System",
+   "kind": "hospital",
+   "state": "FL",
+   "aliases": [
+    "Sarasota Memorial Hospital",
+    "SMH"
+   ]
+  },
+  {
+   "name": "Moffitt Cancer Center",
+   "kind": "hospital",
+   "state": "FL",
+   "aliases": [
+    "H. Lee Moffitt Cancer Center"
+   ]
+  },
+  {
+   "name": "Mount Sinai Health System",
+   "kind": "hospital",
+   "state": "NY",
+   "aliases": [
+    "Mount Sinai Hospital",
+    "Mount Sinai",
+    "The Mount Sinai Hospital"
+   ]
+  },
+  {
+   "name": "Johns Hopkins Medicine",
+   "kind": "hospital",
+   "state": "MD",
+   "aliases": [
+    "Johns Hopkins Hospital",
+    "The Johns Hopkins Hospital"
+   ]
+  },
+  {
+   "name": "Veterans Health Administration",
+   "kind": "hospital",
+   "state": "DC",
+   "aliases": [
+    "VA Medical Center",
+    "VA Hospital",
+    "Veterans Affairs Medical Center",
+    "VAMC"
+   ]
+  },
+  {
+   "name": "U.S. Department of Defense",
+   "kind": "federal",
+   "state": "DC",
+   "aliases": [
+    "Department of Defense",
+    "DoD",
+    "Defense Department",
+    "The Pentagon"
+   ]
+  },
+  {
+   "name": "U.S. Department of Veterans Affairs",
+   "kind": "federal",
+   "state": "DC",
+   "aliases": [
+    "Department of Veterans Affairs",
+    "Veterans Affairs",
+    "Veterans Affairs Department",
+    "The VA"
+   ]
+  },
+  {
+   "name": "Federal Bureau of Investigation",
+   "kind": "federal",
+   "state": "DC",
+   "aliases": [
+    "FBI",
+    "The FBI"
+   ]
+  },
+  {
+   "name": "Central Intelligence Agency",
+   "kind": "federal",
+   "state": "VA",
+   "aliases": [
+    "CIA",
+    "The CIA"
+   ]
+  },
+  {
+   "name": "National Security Agency",
+   "kind": "federal",
+   "state": "MD",
+   "aliases": [
+    "NSA"
+   ]
+  },
+  {
+   "name": "Internal Revenue Service",
+   "kind": "federal",
+   "state": "DC",
+   "aliases": [
+    "IRS",
+    "The IRS"
+   ]
+  },
+  {
+   "name": "NASA",
+   "kind": "federal",
+   "state": "DC",
+   "aliases": [
+    "National Aeronautics and Space Administration"
+   ]
+  },
+  {
+   "name": "Centers for Disease Control and Prevention",
+   "kind": "federal",
+   "state": "GA",
+   "aliases": [
+    "CDC",
+    "The CDC",
+    "Centers for Disease Control"
+   ]
+  },
+  {
+   "name": "National Institutes of Health",
+   "kind": "federal",
+   "state": "MD",
+   "aliases": [
+    "NIH",
+    "The NIH"
+   ]
+  },
+  {
+   "name": "Transportation Security Administration",
+   "kind": "federal",
+   "state": "DC",
+   "aliases": [
+    "TSA"
+   ]
+  },
+  {
+   "name": "Environmental Protection Agency",
+   "kind": "federal",
+   "state": "DC",
+   "aliases": [
+    "EPA",
+    "U.S. EPA",
+    "US EPA"
+   ]
+  },
+  {
+   "name": "Social Security Administration",
+   "kind": "federal",
+   "state": "MD",
+   "aliases": [
+    "SSA"
+   ]
+  },
+  {
+   "name": "Federal Aviation Administration",
+   "kind": "federal",
+   "state": "DC",
+   "aliases": [
+    "FAA"
+   ]
+  },
+  {
+   "name": "Food and Drug Administration",
+   "kind": "federal",
+   "state": "MD",
+   "aliases": [
+    "FDA",
+    "U.S. Food and Drug Administration"
+   ]
+  },
+  {
+   "name": "National Park Service",
+   "kind": "federal",
+   "state": "DC",
+   "aliases": [
+    "NPS"
+   ]
+  },
+  {
+   "name": "Peace Corps",
+   "kind": "federal",
+   "state": "DC",
+   "aliases": []
+  },
+  {
+   "name": "AmeriCorps",
+   "kind": "federal",
+   "state": "DC",
+   "aliases": [
+    "Americorps VISTA"
+   ]
+  },
+  {
+   "name": "Federal government",
+   "kind": "federal",
+   "state": "",
+   "aliases": [
+    "The federal government",
+    "U.S. government",
+    "US government",
+    "United States government",
+    "U.S. federal government"
+   ]
+  },
+  {
+   "name": "Florida Department of Transportation",
+   "kind": "state_government",
+   "state": "FL",
+   "aliases": [
+    "FDOT"
+   ]
+  },
+  {
+   "name": "Florida Department of Children and Families",
+   "kind": "state_government",
+   "state": "FL",
+   "aliases": [
+    "Department of Children and Families",
+    "DCF"
+   ]
+  },
+  {
+   "name": "Florida Fish and Wildlife Conservation Commission",
+   "kind": "state_government",
+   "state": "FL",
+   "aliases": [
+    "FWC",
+    "Florida Fish and Wildlife"
+   ]
+  }
+ ]
+}
